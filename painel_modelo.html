@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inflação por item do IPCA | Luan Carvalho</title>
+<meta name="description" content="Painel com a inflação de cada item do IPCA até __ULTIMO_MES__: o que mais subiu, o que mais pesou no orçamento e a comparação entre Brasil e RM de São Paulo.">
+<meta name="theme-color" content="#ECEEE9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='16' width='6' height='12' fill='%2318202D'/%3E%3Crect x='13' y='9' width='6' height='19' fill='%23F2C230'/%3E%3Crect x='22' y='4' width='6' height='24' fill='%2318202D'/%3E%3C/svg%3E">
+<style>
+/* Mesma família visual do portfólio: papel frio, tinta grafite, cobalto para ação
+   e marca-texto amarelo só no dado que importa. */
+:root {
+  --papel: #ECEEE9; --folha: #F7F8F5; --tinta: #18202D; --grafite: #475163;
+  --linha: rgba(24, 32, 45, 0.16); --cobalto: #2B45D8; --marca-texto: #F2C230; --queda: #7D8696;
+  --fonte: "Schibsted Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --margem: clamp(1rem, 0.5rem + 2.6vw, 3rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--fonte);
+  font-size: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem); line-height: 1.6; }
+a { color: var(--cobalto); text-underline-offset: 0.2em; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid var(--cobalto); outline-offset: 2px; }
+.pular { position: absolute; left: -999px; }
+.pular:focus { left: 1rem; top: 1rem; background: var(--folha); padding: 0.5rem 1rem; z-index: 2; }
+main { max-width: 68rem; margin: 0 auto; padding: 2rem var(--margem) 3rem; }
+.sobrelinha { margin: 0; color: var(--grafite); font-size: 0.875rem; font-weight: 600; letter-spacing: 0.02em; }
+h1 { font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem); line-height: 1.15; margin: 0.4rem 0 1rem; max-width: 22ch; }
+h2 { font-size: clamp(1.3rem, 1.1rem + 0.8vw, 1.75rem); line-height: 1.2; margin: 0 0 0.75rem; }
+p { max-width: 68ch; }
+.lide { font-size: 1.125rem; margin: 0 0 1.5rem; }
+.grifo { background: linear-gradient(transparent 55%, var(--marca-texto) 55%); }
+.kpis { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--linha);
+  border: 1px solid var(--linha); border-radius: 6px; overflow: hidden; margin: 0 0 1rem; }
+@media (min-width: 48rem) { .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.kpi { background: var(--folha); padding: 1rem; }
+.kpi b { display: block; font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem); line-height: 1.1; }
+.kpi span { display: block; color: var(--grafite); font-size: 0.875rem; margin-top: 0.3rem; }
+section { margin-top: clamp(2.5rem, 2rem + 3vw, 4.5rem); }
+.achados { padding-left: 1.25rem; margin: 0; }
+.achados li { margin-bottom: 0.75rem; max-width: 75ch; }
+.controles { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.75rem; margin: 1rem 0; }
+.controles label { display: grid; gap: 0.25rem; font-size: 0.875rem; font-weight: 600; color: var(--grafite); }
+select, input { font: inherit; color: var(--tinta); background: var(--folha); padding: 0.5rem 0.65rem;
+  border: 1px solid rgba(24, 32, 45, 0.32); border-radius: 6px; min-height: 44px; width: 100%; }
+.resumo { color: var(--grafite); font-size: 0.875rem; margin: 0 0 0.5rem; }
+.tabela { overflow-x: auto; background: var(--folha); border: 1px solid var(--linha); border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; }
+th, td { text-align: left; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--linha); vertical-align: top; }
+th { color: var(--grafite); font-size: 0.8125rem; font-weight: 700; white-space: nowrap; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td small { display: block; color: var(--grafite); font-size: 0.8125rem; }
+.col-barra { width: 24%; }
+.barra { height: 10px; background: var(--cobalto); border-radius: 0 3px 3px 0; margin-top: 0.45rem; }
+.barra.neg { background: var(--queda); }
+@media (max-width: 30rem) { .col-barra { display: none; } th, td { padding: 0.5rem; } table { font-size: 0.875rem; } }
+.mais { margin-top: 0.75rem; min-height: 44px; padding: 0 1.1rem; font: inherit; font-weight: 600; cursor: pointer;
+  color: var(--tinta); background: transparent; border: 1.5px solid var(--tinta); border-radius: 999px; }
+.mais:hover { background: var(--tinta); color: var(--papel); }
+.graficos { display: grid; gap: 1.5rem; }
+@media (min-width: 56rem) { .graficos { grid-template-columns: 1fr 1fr; } }
+figure { margin: 0; }
+figure img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--linha); border-radius: 6px; }
+figcaption { color: var(--grafite); font-size: 0.875rem; margin-top: 0.4rem; }
+dl { margin: 0; }
+dl > div { display: grid; gap: 0.2rem 2rem; padding: 1rem 0; border-top: 1px solid var(--linha); }
+@media (min-width: 40rem) { dl > div { grid-template-columns: 9rem minmax(0, 1fr); } }
+dt { font-weight: 700; }
+dd { margin: 0; color: var(--grafite); min-width: 0; }
+pre { margin: 0.75rem 0 0; padding: 1rem; overflow-x: auto; background: var(--tinta); color: var(--papel);
+  border-radius: 6px; font-size: 0.8125rem; line-height: 1.5; }
+code { font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+.acoes { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; }
+.botao { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.15rem; border-radius: 999px;
+  border: 1.5px solid var(--tinta); color: var(--tinta); font-weight: 600; font-size: 0.875rem; text-decoration: none; }
+.botao-principal { background: var(--cobalto); border-color: var(--cobalto); color: #fff; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--linha); color: var(--grafite); font-size: 0.8125rem; }
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<main id="conteudo">
+  <p class="sobrelinha">Análise de dados · IBGE, SIDRA tabela 7060 · jan/2020 a __ULTIMO_MES__</p>
+  <h1>Inflação por item do IPCA: o que mais subiu e o que mais pesou</h1>
+  <p class="lide">De __T_periodo_36m__ o IPCA subiu __IPCA_36M__% no Brasil. <span class="grifo">Só 4 itens (__T_contrib_36m_1__, __T_contrib_36m_2__, __T_contrib_36m_3__ e __T_contrib_36m_4__) responderam por __T_contrib_36m_top4_parte__% dessa alta.</span> Pesam porque ocupam uma parte grande do orçamento.</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>__IPCA_36M__%</b><span>IPCA em 36 meses no Brasil (__T_ipca_sp_36m__% na RM de São Paulo)</span></div>
+    <div class="kpi"><b>__T_contrib_36m_top4_parte__%</b><span>da alta veio de 4 itens grandes do orçamento</span></div>
+    <div class="kpi"><b>+__T_alim_dom_br_36m__%</b><span>alimentação no domicílio em 36 meses (__T_alim_dom_sp_36m__% em SP)</span></div>
+    <div class="kpi"><b>__T_rho_min__ a __T_rho_max__</b><span>correlação entre a alta de um ano e a do seguinte (fraca)</span></div>
+  </div>
+
+  <section aria-labelledby="achados">
+    <h2 id="achados">O que os dados mostram</h2>
+    <ol class="achados">
+__ACHADOS__
+    </ol>
+  </section>
+
+  <section aria-labelledby="itens">
+    <h2 id="itens">Todos os itens</h2>
+    <p>Escolha a região e a janela. Peso é a parte do orçamento das famílias no início da janela; contribuição é peso x alta, em pontos percentuais do IPCA.</p>
+    <div class="controles">
+      <label>Região <select id="regiao"><option>Brasil</option><option>RM São Paulo</option></select></label>
+      <label>Janela <select id="janela"><option value="12">12 meses</option><option value="24">24 meses</option><option value="36" selected>36 meses</option></select></label>
+      <label>Ordenar por <select id="ordem"><option value="contribuicao_pp">contribuição</option><option value="acumulado_pct">alta</option><option value="peso_inicio_pct">peso</option></select></label>
+      <label>Buscar item <input id="busca" type="search" placeholder="ex.: arroz"></label>
+    </div>
+    <p id="resumo" class="resumo" aria-live="polite"></p>
+    <div class="tabela">
+      <table>
+        <caption class="pular">Subitens do IPCA com peso, alta e contribuição</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Peso</th><th scope="col" class="n">Alta</th><th scope="col" class="n">Contrib.</th><th scope="col" class="col-barra"><span class="pular">Barra</span></th></tr></thead>
+        <tbody id="linhas"><tr><td colspan="5">A tabela precisa de JavaScript. Todos os itens estão em resultados/08_subitens_completo.csv no repositório.</td></tr></tbody>
+      </table>
+    </div>
+    <button id="mais" class="mais" type="button" hidden></button>
+  </section>
+
+  <section aria-labelledby="graficos">
+    <h2 id="graficos">Gráficos</h2>
+    <div class="graficos">
+      <figure><img src="graficos/contribuicoes_36m.png" alt="Barras com os itens que mais pesaram na inflação de 36 meses" loading="lazy"><figcaption>Quem mais pesou em 36 meses.</figcaption></figure>
+      <figure><img src="graficos/altas_36m.png" alt="Barras com as maiores altas de preço em 36 meses entre itens com peso de pelo menos __T_peso_minimo__% do orçamento" loading="lazy"><figcaption>Quem mais subiu em 36 meses (peso de __T_peso_minimo__% ou mais).</figcaption></figure>
+      <figure><img src="graficos/grupos_36m_brasil_sp.png" alt="Alta por grupo em 36 meses, Brasil e RM de São Paulo" loading="lazy"><figcaption>Grupos em 36 meses, Brasil e RM de São Paulo.</figcaption></figure>
+      <figure><img src="graficos/indice_grupos.png" alt="Linhas com o índice de preços de cada grupo desde jan/2020" loading="lazy"><figcaption>Preços por grupo desde jan/2020 (dez/2019 = 100).</figcaption></figure>
+      <figure><img src="graficos/persistencia.png" alt="Dispersão entre a alta de cada item em dois períodos seguidos de 12 meses" loading="lazy"><figcaption>Quem subiu muito num ano continua subindo? Pouco.</figcaption></figure>
+      <figure><img src="graficos/sao_paulo_vs_brasil.png" alt="Itens em que a RM de São Paulo mais se descolou do Brasil" loading="lazy"><figcaption>Onde a RM de São Paulo se descolou do Brasil.</figcaption></figure>
+    </div>
+  </section>
+
+  <section aria-labelledby="como">
+    <h2 id="como">Como foi feito</h2>
+    <dl>
+      <div><dt>Fonte</dt><dd>IBGE, <a href="https://sidra.ibge.gov.br/tabela/7060">SIDRA, tabela 7060</a>: variação mensal e peso de __T_n_categorias__ categorias do IPCA, Brasil e RM de São Paulo, __T_n_meses__ meses.</dd></div>
+      <div><dt>Licença</dt><dd>Dados abertos federais, de livre reuso citando a fonte (<a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm">Decreto 8.777/2016</a>).</dd></div>
+      <div><dt>Contas</dt><dd>Variação acumulada = produto de (1 + variação mensal), feito em SQL com EXP(SUM(LN(...))). Contribuição = peso no início da janela x alta. Somando todos os subitens dá __T_soma_contrib_br_36m__ pontos para um IPCA de __IPCA_36M__% em 36 meses.</dd></div>
+      <div><dt>SQL</dt><dd>Ranking e soma acumulada da contribuição com CTE e funções de janela:
+<pre><code>ranking AS (
+  SELECT *,
+    ROW_NUMBER() OVER (PARTITION BY janela_meses
+                       ORDER BY contribuicao_pp DESC) AS posicao,
+    SUM(contribuicao_pp) OVER (PARTITION BY janela_meses
+                       ORDER BY contribuicao_pp DESC
+                       ROWS BETWEEN UNBOUNDED PRECEDING
+                       AND CURRENT ROW) AS contribuicao_acumulada_pp
+  FROM contrib
+)</code></pre></dd></div>
+      <div><dt>Estatística</dt><dd>Correlação de postos (Spearman) entre a alta de cada item num ano e no seguinte: __T_rho_recente__ no par mais recente e entre __T_rho_min__ e __T_rho_max__ nos __T_n_pares__ pares de anos de __T_pares_anos__. Associação fraca: a alta passada ajuda pouco a prever a próxima.</dd></div>
+    </dl>
+    <div class="acoes">
+      <a class="botao botao-principal" href="https://github.com/CarvalhoO3/inflacao-por-item-ipca">Ver o código no GitHub</a>
+      <a class="botao" href="https://carvalhoo3.github.io/">Voltar ao portfólio</a>
+    </div>
+  </section>
+
+  <footer>Fonte: IBGE, SIDRA, tabela 7060. Análise de dados históricos, não é recomendação de investimento nem orientação financeira individual. Luan Carvalho.</footer>
+</main>
+<script>
+const DADOS = __DADOS__;
+const fmt = (v, c) => v.toLocaleString("pt-BR", { minimumFractionDigits: c, maximumFractionDigits: c });
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"})[c]);
+const el = id => document.getElementById(id);
+const MESES = "jan fev mar abr mai jun jul ago set out nov dez".split(" ");
+const mes = m => /^\d{4}-\d{2}$/.test(m) ? `${MESES[+m.slice(5) - 1]}/${m.slice(0, 4)}` : m;
+const PASSO = 40;
+let limite = PASSO;
+function desenhar() {
+  const regiao = el("regiao").value, janela = +el("janela").value, ordem = el("ordem").value;
+  const busca = el("busca").value.trim().toLowerCase();
+  const geral = DADOS.geral.find(g => g.regiao === regiao && g.janela_meses === janela);
+  let itens = DADOS.subitens.filter(s => s.regiao === regiao && s.janela_meses === janela);
+  if (busca) itens = itens.filter(s => s.subitem.toLowerCase().includes(busca));
+  itens.sort((a, b) => b[ordem] - a[ordem]);
+  const max = Math.max(...itens.map(s => Math.abs(s[ordem])), 0.0001);
+  el("resumo").textContent = geral
+    ? `IPCA geral: ${fmt(geral.ipca_acumulado_pct, 1)}% de ${mes(geral.inicio)} a ${mes(geral.fim)}. ${itens.length} itens.`
+    : `${itens.length} itens.`;
+  const visiveis = itens.slice(0, limite);
+  el("linhas").innerHTML = visiveis.length ? visiveis.map(s => `<tr>
+    <td>${esc(s.subitem)}<small>${esc(s.grupo)}</small></td>
+    <td class="n">${fmt(s.peso_inicio_pct, 2)}%</td>
+    <td class="n">${fmt(s.acumulado_pct, 1)}%</td>
+    <td class="n">${fmt(s.contribuicao_pp, 2)}</td>
+    <td class="col-barra"><div class="barra${s[ordem] < 0 ? " neg" : ""}" style="width:${100 * Math.abs(s[ordem]) / max}%"></div></td></tr>`).join("")
+    : `<tr><td colspan="5">Nenhum item encontrado.</td></tr>`;
+  const botao = el("mais");
+  botao.hidden = itens.length <= limite;
+  botao.textContent = `Mostrar todos (${itens.length})`;
+}
+["regiao", "janela", "ordem", "busca"].forEach(id => el(id).addEventListener("input", () => { limite = PASSO; desenhar(); }));
+el("mais").addEventListener("click", () => { limite = Infinity; desenhar(); });
+desenhar();
+</script>
+</body>
+</html>

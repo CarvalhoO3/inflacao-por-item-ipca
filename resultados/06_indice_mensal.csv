@@ -1,0 +1,985 @@
+﻿regiao,mes,codigo,categoria,var_mensal,indice_dez2019_100
+Brasil,2020-01,0,Índice geral,0.21,100.21
+Brasil,2020-02,0,Índice geral,0.25,100.46
+Brasil,2020-03,0,Índice geral,0.07,100.53
+Brasil,2020-04,0,Índice geral,-0.31,100.22
+Brasil,2020-05,0,Índice geral,-0.38,99.84
+Brasil,2020-06,0,Índice geral,0.26,100.1
+Brasil,2020-07,0,Índice geral,0.36,100.46
+Brasil,2020-08,0,Índice geral,0.24,100.7
+Brasil,2020-09,0,Índice geral,0.64,101.34
+Brasil,2020-10,0,Índice geral,0.86,102.22
+Brasil,2020-11,0,Índice geral,0.89,103.13
+Brasil,2020-12,0,Índice geral,1.35,104.52
+Brasil,2021-01,0,Índice geral,0.25,104.78
+Brasil,2021-02,0,Índice geral,0.86,105.68
+Brasil,2021-03,0,Índice geral,0.93,106.66
+Brasil,2021-04,0,Índice geral,0.31,106.99
+Brasil,2021-05,0,Índice geral,0.83,107.88
+Brasil,2021-06,0,Índice geral,0.53,108.45
+Brasil,2021-07,0,Índice geral,0.96,109.49
+Brasil,2021-08,0,Índice geral,0.87,110.45
+Brasil,2021-09,0,Índice geral,1.16,111.73
+Brasil,2021-10,0,Índice geral,1.25,113.12
+Brasil,2021-11,0,Índice geral,0.95,114.2
+Brasil,2021-12,0,Índice geral,0.73,115.03
+Brasil,2022-01,0,Índice geral,0.54,115.65
+Brasil,2022-02,0,Índice geral,1.01,116.82
+Brasil,2022-03,0,Índice geral,1.62,118.71
+Brasil,2022-04,0,Índice geral,1.06,119.97
+Brasil,2022-05,0,Índice geral,0.47,120.54
+Brasil,2022-06,0,Índice geral,0.67,121.34
+Brasil,2022-07,0,Índice geral,-0.68,120.52
+Brasil,2022-08,0,Índice geral,-0.36,120.09
+Brasil,2022-09,0,Índice geral,-0.29,119.74
+Brasil,2022-10,0,Índice geral,0.59,120.44
+Brasil,2022-11,0,Índice geral,0.41,120.94
+Brasil,2022-12,0,Índice geral,0.62,121.69
+Brasil,2023-01,0,Índice geral,0.53,122.33
+Brasil,2023-02,0,Índice geral,0.84,123.36
+Brasil,2023-03,0,Índice geral,0.71,124.24
+Brasil,2023-04,0,Índice geral,0.61,124.99
+Brasil,2023-05,0,Índice geral,0.23,125.28
+Brasil,2023-06,0,Índice geral,-0.08,125.18
+Brasil,2023-07,0,Índice geral,0.12,125.33
+Brasil,2023-08,0,Índice geral,0.23,125.62
+Brasil,2023-09,0,Índice geral,0.26,125.95
+Brasil,2023-10,0,Índice geral,0.24,126.25
+Brasil,2023-11,0,Índice geral,0.28,126.6
+Brasil,2023-12,0,Índice geral,0.56,127.31
+Brasil,2024-01,0,Índice geral,0.42,127.85
+Brasil,2024-02,0,Índice geral,0.83,128.91
+Brasil,2024-03,0,Índice geral,0.16,129.11
+Brasil,2024-04,0,Índice geral,0.38,129.6
+Brasil,2024-05,0,Índice geral,0.46,130.2
+Brasil,2024-06,0,Índice geral,0.21,130.47
+Brasil,2024-07,0,Índice geral,0.38,130.97
+Brasil,2024-08,0,Índice geral,-0.02,130.94
+Brasil,2024-09,0,Índice geral,0.44,131.52
+Brasil,2024-10,0,Índice geral,0.56,132.26
+Brasil,2024-11,0,Índice geral,0.39,132.77
+Brasil,2024-12,0,Índice geral,0.52,133.46
+Brasil,2025-01,0,Índice geral,0.16,133.67
+Brasil,2025-02,0,Índice geral,1.31,135.43
+Brasil,2025-03,0,Índice geral,0.56,136.18
+Brasil,2025-04,0,Índice geral,0.43,136.77
+Brasil,2025-05,0,Índice geral,0.26,137.13
+Brasil,2025-06,0,Índice geral,0.24,137.45
+Brasil,2025-07,0,Índice geral,0.26,137.81
+Brasil,2025-08,0,Índice geral,-0.11,137.66
+Brasil,2025-09,0,Índice geral,0.48,138.32
+Brasil,2025-10,0,Índice geral,0.09,138.45
+Brasil,2025-11,0,Índice geral,0.18,138.7
+Brasil,2025-12,0,Índice geral,0.33,139.15
+Brasil,2026-01,0,Índice geral,0.33,139.61
+Brasil,2026-02,0,Índice geral,0.7,140.59
+Brasil,2026-03,0,Índice geral,0.88,141.83
+Brasil,2026-04,0,Índice geral,0.67,142.78
+Brasil,2026-05,0,Índice geral,0.58,143.6
+Brasil,2026-06,0,Índice geral,0.16,143.83
+Brasil,2026-07,0,Índice geral,0.07,143.94
+Brasil,2026-08,0,Índice geral,-0.32,143.47
+Brasil,2026-09,0,Índice geral,0.82,144.65
+Brasil,2026-10,0,Índice geral,0.14,144.85
+Brasil,2020-01,1,Alimentação e bebidas,0.39,100.39
+Brasil,2020-02,1,Alimentação e bebidas,0.11,100.5
+Brasil,2020-03,1,Alimentação e bebidas,1.13,101.64
+Brasil,2020-04,1,Alimentação e bebidas,1.79,103.46
+Brasil,2020-05,1,Alimentação e bebidas,0.24,103.7
+Brasil,2020-06,1,Alimentação e bebidas,0.38,104.1
+Brasil,2020-07,1,Alimentação e bebidas,0.01,104.11
+Brasil,2020-08,1,Alimentação e bebidas,0.78,104.92
+Brasil,2020-09,1,Alimentação e bebidas,2.28,107.31
+Brasil,2020-10,1,Alimentação e bebidas,1.93,109.38
+Brasil,2020-11,1,Alimentação e bebidas,2.54,112.16
+Brasil,2020-12,1,Alimentação e bebidas,1.74,114.11
+Brasil,2021-01,1,Alimentação e bebidas,1.02,115.28
+Brasil,2021-02,1,Alimentação e bebidas,0.27,115.59
+Brasil,2021-03,1,Alimentação e bebidas,0.13,115.74
+Brasil,2021-04,1,Alimentação e bebidas,0.4,116.2
+Brasil,2021-05,1,Alimentação e bebidas,0.44,116.71
+Brasil,2021-06,1,Alimentação e bebidas,0.43,117.22
+Brasil,2021-07,1,Alimentação e bebidas,0.6,117.92
+Brasil,2021-08,1,Alimentação e bebidas,1.39,119.56
+Brasil,2021-09,1,Alimentação e bebidas,1.02,120.78
+Brasil,2021-10,1,Alimentação e bebidas,1.17,122.19
+Brasil,2021-11,1,Alimentação e bebidas,-0.04,122.14
+Brasil,2021-12,1,Alimentação e bebidas,0.84,123.17
+Brasil,2022-01,1,Alimentação e bebidas,1.11,124.53
+Brasil,2022-02,1,Alimentação e bebidas,1.28,126.13
+Brasil,2022-03,1,Alimentação e bebidas,2.42,129.18
+Brasil,2022-04,1,Alimentação e bebidas,2.06,131.84
+Brasil,2022-05,1,Alimentação e bebidas,0.48,132.47
+Brasil,2022-06,1,Alimentação e bebidas,0.8,133.53
+Brasil,2022-07,1,Alimentação e bebidas,1.3,135.27
+Brasil,2022-08,1,Alimentação e bebidas,0.24,135.59
+Brasil,2022-09,1,Alimentação e bebidas,-0.51,134.9
+Brasil,2022-10,1,Alimentação e bebidas,0.72,135.87
+Brasil,2022-11,1,Alimentação e bebidas,0.53,136.59
+Brasil,2022-12,1,Alimentação e bebidas,0.66,137.5
+Brasil,2023-01,1,Alimentação e bebidas,0.59,138.31
+Brasil,2023-02,1,Alimentação e bebidas,0.16,138.53
+Brasil,2023-03,1,Alimentação e bebidas,0.05,138.6
+Brasil,2023-04,1,Alimentação e bebidas,0.71,139.58
+Brasil,2023-05,1,Alimentação e bebidas,0.16,139.81
+Brasil,2023-06,1,Alimentação e bebidas,-0.66,138.88
+Brasil,2023-07,1,Alimentação e bebidas,-0.46,138.24
+Brasil,2023-08,1,Alimentação e bebidas,-0.85,137.07
+Brasil,2023-09,1,Alimentação e bebidas,-0.71,136.1
+Brasil,2023-10,1,Alimentação e bebidas,0.31,136.52
+Brasil,2023-11,1,Alimentação e bebidas,0.63,137.38
+Brasil,2023-12,1,Alimentação e bebidas,1.11,138.9
+Brasil,2024-01,1,Alimentação e bebidas,1.38,140.82
+Brasil,2024-02,1,Alimentação e bebidas,0.95,142.16
+Brasil,2024-03,1,Alimentação e bebidas,0.53,142.91
+Brasil,2024-04,1,Alimentação e bebidas,0.7,143.91
+Brasil,2024-05,1,Alimentação e bebidas,0.62,144.8
+Brasil,2024-06,1,Alimentação e bebidas,0.44,145.44
+Brasil,2024-07,1,Alimentação e bebidas,-1.0,143.99
+Brasil,2024-08,1,Alimentação e bebidas,-0.44,143.35
+Brasil,2024-09,1,Alimentação e bebidas,0.5,144.07
+Brasil,2024-10,1,Alimentação e bebidas,1.06,145.6
+Brasil,2024-11,1,Alimentação e bebidas,1.55,147.85
+Brasil,2024-12,1,Alimentação e bebidas,1.18,149.6
+Brasil,2025-01,1,Alimentação e bebidas,0.96,151.03
+Brasil,2025-02,1,Alimentação e bebidas,0.7,152.09
+Brasil,2025-03,1,Alimentação e bebidas,1.17,153.87
+Brasil,2025-04,1,Alimentação e bebidas,0.82,155.13
+Brasil,2025-05,1,Alimentação e bebidas,0.17,155.4
+Brasil,2025-06,1,Alimentação e bebidas,-0.18,155.12
+Brasil,2025-07,1,Alimentação e bebidas,-0.27,154.7
+Brasil,2025-08,1,Alimentação e bebidas,-0.46,153.99
+Brasil,2025-09,1,Alimentação e bebidas,-0.26,153.59
+Brasil,2025-10,1,Alimentação e bebidas,0.01,153.6
+Brasil,2025-11,1,Alimentação e bebidas,-0.01,153.59
+Brasil,2025-12,1,Alimentação e bebidas,0.27,154.0
+Brasil,2026-01,1,Alimentação e bebidas,0.23,154.35
+Brasil,2026-02,1,Alimentação e bebidas,0.26,154.76
+Brasil,2026-03,1,Alimentação e bebidas,1.56,157.17
+Brasil,2026-04,1,Alimentação e bebidas,1.34,159.28
+Brasil,2026-05,1,Alimentação e bebidas,1.33,161.39
+Brasil,2026-06,1,Alimentação e bebidas,-0.24,161.01
+Brasil,2026-07,1,Alimentação e bebidas,-0.67,159.93
+Brasil,2026-08,1,Alimentação e bebidas,-0.34,159.38
+Brasil,2026-09,1,Alimentação e bebidas,0.83,160.71
+Brasil,2026-10,1,Alimentação e bebidas,1.04,162.38
+Brasil,2020-01,11,Alimentação no domicílio,0.2,100.2
+Brasil,2020-02,11,Alimentação no domicílio,0.06,100.26
+Brasil,2020-03,11,Alimentação no domicílio,1.4,101.66
+Brasil,2020-04,11,Alimentação no domicílio,2.24,103.94
+Brasil,2020-05,11,Alimentação no domicílio,0.33,104.28
+Brasil,2020-06,11,Alimentação no domicílio,0.45,104.75
+Brasil,2020-07,11,Alimentação no domicílio,0.14,104.9
+Brasil,2020-08,11,Alimentação no domicílio,1.15,106.11
+Brasil,2020-09,11,Alimentação no domicílio,2.89,109.17
+Brasil,2020-10,11,Alimentação no domicílio,2.57,111.98
+Brasil,2020-11,11,Alimentação no domicílio,3.33,115.71
+Brasil,2020-12,11,Alimentação no domicílio,2.12,118.16
+Brasil,2021-01,11,Alimentação no domicílio,1.06,119.41
+Brasil,2021-02,11,Alimentação no domicílio,0.28,119.75
+Brasil,2021-03,11,Alimentação no domicílio,-0.17,119.54
+Brasil,2021-04,11,Alimentação no domicílio,0.47,120.11
+Brasil,2021-05,11,Alimentação no domicílio,0.23,120.38
+Brasil,2021-06,11,Alimentação no domicílio,0.33,120.78
+Brasil,2021-07,11,Alimentação no domicílio,0.78,121.72
+Brasil,2021-08,11,Alimentação no domicílio,1.63,123.71
+Brasil,2021-09,11,Alimentação no domicílio,1.19,125.18
+Brasil,2021-10,11,Alimentação no domicílio,1.32,126.83
+Brasil,2021-11,11,Alimentação no domicílio,0.04,126.88
+Brasil,2021-12,11,Alimentação no domicílio,0.79,127.88
+Brasil,2022-01,11,Alimentação no domicílio,1.44,129.72
+Brasil,2022-02,11,Alimentação no domicílio,1.65,131.86
+Brasil,2022-03,11,Alimentação no domicílio,3.09,135.94
+Brasil,2022-04,11,Alimentação no domicílio,2.59,139.46
+Brasil,2022-05,11,Alimentação no domicílio,0.43,140.06
+Brasil,2022-06,11,Alimentação no domicílio,0.63,140.94
+Brasil,2022-07,11,Alimentação no domicílio,1.47,143.01
+Brasil,2022-08,11,Alimentação no domicílio,0.01,143.03
+Brasil,2022-09,11,Alimentação no domicílio,-0.86,141.8
+Brasil,2022-10,11,Alimentação no domicílio,0.8,142.93
+Brasil,2022-11,11,Alimentação no domicílio,0.58,143.76
+Brasil,2022-12,11,Alimentação no domicílio,0.71,144.78
+Brasil,2023-01,11,Alimentação no domicílio,0.6,145.65
+Brasil,2023-02,11,Alimentação no domicílio,0.04,145.71
+Brasil,2023-03,11,Alimentação no domicílio,-0.14,145.51
+Brasil,2023-04,11,Alimentação no domicílio,0.73,146.57
+Brasil,2023-05,11,Alimentação no domicílio,0.0,146.57
+Brasil,2023-06,11,Alimentação no domicílio,-1.07,145.0
+Brasil,2023-07,11,Alimentação no domicílio,-0.72,143.96
+Brasil,2023-08,11,Alimentação no domicílio,-1.26,142.14
+Brasil,2023-09,11,Alimentação no domicílio,-1.02,140.69
+Brasil,2023-10,11,Alimentação no domicílio,0.27,141.07
+Brasil,2023-11,11,Alimentação no domicílio,0.75,142.13
+Brasil,2023-12,11,Alimentação no domicílio,1.34,144.03
+Brasil,2024-01,11,Alimentação no domicílio,1.81,146.64
+Brasil,2024-02,11,Alimentação no domicílio,1.12,148.28
+Brasil,2024-03,11,Alimentação no domicílio,0.59,149.16
+Brasil,2024-04,11,Alimentação no domicílio,0.81,150.37
+Brasil,2024-05,11,Alimentação no domicílio,0.66,151.36
+Brasil,2024-06,11,Alimentação no domicílio,0.47,152.07
+Brasil,2024-07,11,Alimentação no domicílio,-1.51,149.77
+Brasil,2024-08,11,Alimentação no domicílio,-0.73,148.68
+Brasil,2024-09,11,Alimentação no domicílio,0.56,149.51
+Brasil,2024-10,11,Alimentação no domicílio,1.22,151.34
+Brasil,2024-11,11,Alimentação no domicílio,1.81,154.08
+Brasil,2024-12,11,Alimentação no domicílio,1.17,155.88
+Brasil,2025-01,11,Alimentação no domicílio,1.07,157.55
+Brasil,2025-02,11,Alimentação no domicílio,0.79,158.79
+Brasil,2025-03,11,Alimentação no domicílio,1.31,160.87
+Brasil,2025-04,11,Alimentação no domicílio,0.83,162.21
+Brasil,2025-05,11,Alimentação no domicílio,0.02,162.24
+Brasil,2025-06,11,Alimentação no domicílio,-0.43,161.54
+Brasil,2025-07,11,Alimentação no domicílio,-0.69,160.43
+Brasil,2025-08,11,Alimentação no domicílio,-0.83,159.1
+Brasil,2025-09,11,Alimentação no domicílio,-0.41,158.44
+Brasil,2025-10,11,Alimentação no domicílio,-0.16,158.19
+Brasil,2025-11,11,Alimentação no domicílio,-0.2,157.87
+Brasil,2025-12,11,Alimentação no domicílio,0.14,158.09
+Brasil,2026-01,11,Alimentação no domicílio,0.1,158.25
+Brasil,2026-02,11,Alimentação no domicílio,0.23,158.62
+Brasil,2026-03,11,Alimentação no domicílio,1.94,161.69
+Brasil,2026-04,11,Alimentação no domicílio,1.64,164.35
+Brasil,2026-05,11,Alimentação no domicílio,1.65,167.06
+Brasil,2026-06,11,Alimentação no domicílio,-0.39,166.41
+Brasil,2026-07,11,Alimentação no domicílio,-1.14,164.51
+Brasil,2026-08,11,Alimentação no domicílio,-0.61,163.51
+Brasil,2026-09,11,Alimentação no domicílio,0.96,165.07
+Brasil,2026-10,11,Alimentação no domicílio,1.31,167.24
+Brasil,2020-01,12,Alimentação fora do domicílio,0.82,100.82
+Brasil,2020-02,12,Alimentação fora do domicílio,0.22,101.04
+Brasil,2020-03,12,Alimentação fora do domicílio,0.51,101.56
+Brasil,2020-04,12,Alimentação fora do domicílio,0.76,102.33
+Brasil,2020-05,12,Alimentação fora do domicílio,0.04,102.37
+Brasil,2020-06,12,Alimentação fora do domicílio,0.22,102.6
+Brasil,2020-07,12,Alimentação fora do domicílio,-0.29,102.3
+Brasil,2020-08,12,Alimentação fora do domicílio,-0.11,102.19
+Brasil,2020-09,12,Alimentação fora do domicílio,0.82,103.02
+Brasil,2020-10,12,Alimentação fora do domicílio,0.36,103.39
+Brasil,2020-11,12,Alimentação fora do domicílio,0.57,103.98
+Brasil,2020-12,12,Alimentação fora do domicílio,0.77,104.78
+Brasil,2021-01,12,Alimentação fora do domicílio,0.91,105.74
+Brasil,2021-02,12,Alimentação fora do domicílio,0.27,106.02
+Brasil,2021-03,12,Alimentação fora do domicílio,0.89,106.97
+Brasil,2021-04,12,Alimentação fora do domicílio,0.23,107.21
+Brasil,2021-05,12,Alimentação fora do domicílio,0.98,108.26
+Brasil,2021-06,12,Alimentação fora do domicílio,0.66,108.98
+Brasil,2021-07,12,Alimentação fora do domicílio,0.14,109.13
+Brasil,2021-08,12,Alimentação fora do domicílio,0.76,109.96
+Brasil,2021-09,12,Alimentação fora do domicílio,0.59,110.61
+Brasil,2021-10,12,Alimentação fora do domicílio,0.78,111.47
+Brasil,2021-11,12,Alimentação fora do domicílio,-0.25,111.19
+Brasil,2021-12,12,Alimentação fora do domicílio,0.98,112.28
+Brasil,2022-01,12,Alimentação fora do domicílio,0.25,112.56
+Brasil,2022-02,12,Alimentação fora do domicílio,0.3,112.9
+Brasil,2022-03,12,Alimentação fora do domicílio,0.65,113.63
+Brasil,2022-04,12,Alimentação fora do domicílio,0.62,114.34
+Brasil,2022-05,12,Alimentação fora do domicílio,0.61,115.04
+Brasil,2022-06,12,Alimentação fora do domicílio,1.26,116.49
+Brasil,2022-07,12,Alimentação fora do domicílio,0.82,117.44
+Brasil,2022-08,12,Alimentação fora do domicílio,0.89,118.49
+Brasil,2022-09,12,Alimentação fora do domicílio,0.47,119.04
+Brasil,2022-10,12,Alimentação fora do domicílio,0.49,119.63
+Brasil,2022-11,12,Alimentação fora do domicílio,0.39,120.09
+Brasil,2022-12,12,Alimentação fora do domicílio,0.51,120.71
+Brasil,2023-01,12,Alimentação fora do domicílio,0.57,121.39
+Brasil,2023-02,12,Alimentação fora do domicílio,0.5,122.0
+Brasil,2023-03,12,Alimentação fora do domicílio,0.6,122.73
+Brasil,2023-04,12,Alimentação fora do domicílio,0.66,123.54
+Brasil,2023-05,12,Alimentação fora do domicílio,0.58,124.26
+Brasil,2023-06,12,Alimentação fora do domicílio,0.46,124.83
+Brasil,2023-07,12,Alimentação fora do domicílio,0.21,125.09
+Brasil,2023-08,12,Alimentação fora do domicílio,0.22,125.37
+Brasil,2023-09,12,Alimentação fora do domicílio,0.12,125.52
+Brasil,2023-10,12,Alimentação fora do domicílio,0.42,126.05
+Brasil,2023-11,12,Alimentação fora do domicílio,0.32,126.45
+Brasil,2023-12,12,Alimentação fora do domicílio,0.53,127.12
+Brasil,2024-01,12,Alimentação fora do domicílio,0.25,127.44
+Brasil,2024-02,12,Alimentação fora do domicílio,0.49,128.06
+Brasil,2024-03,12,Alimentação fora do domicílio,0.35,128.51
+Brasil,2024-04,12,Alimentação fora do domicílio,0.39,129.01
+Brasil,2024-05,12,Alimentação fora do domicílio,0.5,129.66
+Brasil,2024-06,12,Alimentação fora do domicílio,0.37,130.14
+Brasil,2024-07,12,Alimentação fora do domicílio,0.39,130.64
+Brasil,2024-08,12,Alimentação fora do domicílio,0.33,131.07
+Brasil,2024-09,12,Alimentação fora do domicílio,0.34,131.52
+Brasil,2024-10,12,Alimentação fora do domicílio,0.65,132.37
+Brasil,2024-11,12,Alimentação fora do domicílio,0.88,133.54
+Brasil,2024-12,12,Alimentação fora do domicílio,1.19,135.13
+Brasil,2025-01,12,Alimentação fora do domicílio,0.67,136.03
+Brasil,2025-02,12,Alimentação fora do domicílio,0.47,136.67
+Brasil,2025-03,12,Alimentação fora do domicílio,0.77,137.73
+Brasil,2025-04,12,Alimentação fora do domicílio,0.8,138.83
+Brasil,2025-05,12,Alimentação fora do domicílio,0.58,139.63
+Brasil,2025-06,12,Alimentação fora do domicílio,0.46,140.28
+Brasil,2025-07,12,Alimentação fora do domicílio,0.87,141.5
+Brasil,2025-08,12,Alimentação fora do domicílio,0.5,142.2
+Brasil,2025-09,12,Alimentação fora do domicílio,0.11,142.36
+Brasil,2025-10,12,Alimentação fora do domicílio,0.46,143.01
+Brasil,2025-11,12,Alimentação fora do domicílio,0.46,143.67
+Brasil,2025-12,12,Alimentação fora do domicílio,0.6,144.53
+Brasil,2026-01,12,Alimentação fora do domicílio,0.55,145.33
+Brasil,2026-02,12,Alimentação fora do domicílio,0.34,145.82
+Brasil,2026-03,12,Alimentação fora do domicílio,0.61,146.71
+Brasil,2026-04,12,Alimentação fora do domicílio,0.59,147.58
+Brasil,2026-05,12,Alimentação fora do domicílio,0.49,148.3
+Brasil,2026-06,12,Alimentação fora do domicílio,0.15,148.52
+Brasil,2026-07,12,Alimentação fora do domicílio,0.55,149.34
+Brasil,2026-08,12,Alimentação fora do domicílio,0.36,149.88
+Brasil,2026-09,12,Alimentação fora do domicílio,0.48,150.6
+Brasil,2026-10,12,Alimentação fora do domicílio,0.36,151.14
+Brasil,2020-01,2,Habitação,0.55,100.55
+Brasil,2020-02,2,Habitação,-0.39,100.16
+Brasil,2020-03,2,Habitação,0.13,100.29
+Brasil,2020-04,2,Habitação,-0.1,100.19
+Brasil,2020-05,2,Habitação,-0.25,99.94
+Brasil,2020-06,2,Habitação,0.04,99.98
+Brasil,2020-07,2,Habitação,0.8,100.78
+Brasil,2020-08,2,Habitação,0.36,101.14
+Brasil,2020-09,2,Habitação,0.37,101.51
+Brasil,2020-10,2,Habitação,0.36,101.88
+Brasil,2020-11,2,Habitação,0.44,102.33
+Brasil,2020-12,2,Habitação,2.88,105.27
+Brasil,2021-01,2,Habitação,-1.07,104.15
+Brasil,2021-02,2,Habitação,0.4,104.57
+Brasil,2021-03,2,Habitação,0.81,105.41
+Brasil,2021-04,2,Habitação,0.22,105.64
+Brasil,2021-05,2,Habitação,1.78,107.52
+Brasil,2021-06,2,Habitação,1.1,108.71
+Brasil,2021-07,2,Habitação,3.1,112.08
+Brasil,2021-08,2,Habitação,0.68,112.84
+Brasil,2021-09,2,Habitação,2.56,115.73
+Brasil,2021-10,2,Habitação,1.04,116.93
+Brasil,2021-11,2,Habitação,1.03,118.14
+Brasil,2021-12,2,Habitação,0.74,119.01
+Brasil,2022-01,2,Habitação,0.16,119.2
+Brasil,2022-02,2,Habitação,0.54,119.84
+Brasil,2022-03,2,Habitação,1.15,121.22
+Brasil,2022-04,2,Habitação,-1.14,119.84
+Brasil,2022-05,2,Habitação,-1.7,117.8
+Brasil,2022-06,2,Habitação,0.41,118.29
+Brasil,2022-07,2,Habitação,-1.05,117.04
+Brasil,2022-08,2,Habitação,0.1,117.16
+Brasil,2022-09,2,Habitação,0.6,117.86
+Brasil,2022-10,2,Habitação,0.34,118.26
+Brasil,2022-11,2,Habitação,0.51,118.87
+Brasil,2022-12,2,Habitação,0.2,119.11
+Brasil,2023-01,2,Habitação,0.33,119.5
+Brasil,2023-02,2,Habitação,0.82,120.48
+Brasil,2023-03,2,Habitação,0.57,121.17
+Brasil,2023-04,2,Habitação,0.48,121.75
+Brasil,2023-05,2,Habitação,0.67,122.56
+Brasil,2023-06,2,Habitação,0.69,123.41
+Brasil,2023-07,2,Habitação,-1.01,122.16
+Brasil,2023-08,2,Habitação,1.11,123.52
+Brasil,2023-09,2,Habitação,0.47,124.1
+Brasil,2023-10,2,Habitação,0.02,124.12
+Brasil,2023-11,2,Habitação,0.48,124.72
+Brasil,2023-12,2,Habitação,0.34,125.14
+Brasil,2024-01,2,Habitação,0.25,125.46
+Brasil,2024-02,2,Habitação,0.27,125.79
+Brasil,2024-03,2,Habitação,0.19,126.03
+Brasil,2024-04,2,Habitação,-0.01,126.02
+Brasil,2024-05,2,Habitação,0.67,126.87
+Brasil,2024-06,2,Habitação,0.25,127.18
+Brasil,2024-07,2,Habitação,0.77,128.16
+Brasil,2024-08,2,Habitação,-0.51,127.51
+Brasil,2024-09,2,Habitação,1.8,129.8
+Brasil,2024-10,2,Habitação,1.49,131.74
+Brasil,2024-11,2,Habitação,-1.53,129.72
+Brasil,2024-12,2,Habitação,-0.56,129.0
+Brasil,2025-01,2,Habitação,-3.08,125.02
+Brasil,2025-02,2,Habitação,4.44,130.57
+Brasil,2025-03,2,Habitação,0.24,130.89
+Brasil,2025-04,2,Habitação,0.14,131.07
+Brasil,2025-05,2,Habitação,1.19,132.63
+Brasil,2025-06,2,Habitação,0.99,133.94
+Brasil,2025-07,2,Habitação,0.91,135.16
+Brasil,2025-08,2,Habitação,-0.9,133.95
+Brasil,2025-09,2,Habitação,2.97,137.92
+Brasil,2025-10,2,Habitação,-0.3,137.51
+Brasil,2025-11,2,Habitação,0.52,138.22
+Brasil,2025-12,2,Habitação,-0.33,137.77
+Brasil,2026-01,2,Habitação,-0.11,137.62
+Brasil,2026-02,2,Habitação,0.3,138.03
+Brasil,2026-03,2,Habitação,0.22,138.33
+Brasil,2026-04,2,Habitação,0.63,139.21
+Brasil,2026-05,2,Habitação,1.22,140.9
+Brasil,2026-06,2,Habitação,0.63,141.79
+Brasil,2026-07,2,Habitação,0.99,143.19
+Brasil,2026-08,2,Habitação,-1.87,140.52
+Brasil,2026-09,2,Habitação,2.31,143.76
+Brasil,2026-10,2,Habitação,-0.51,143.03
+Brasil,2020-01,3,Artigos de residência,-0.07,99.93
+Brasil,2020-02,3,Artigos de residência,-0.08,99.85
+Brasil,2020-03,3,Artigos de residência,-1.08,98.77
+Brasil,2020-04,3,Artigos de residência,-1.37,97.42
+Brasil,2020-05,3,Artigos de residência,0.58,97.98
+Brasil,2020-06,3,Artigos de residência,1.3,99.26
+Brasil,2020-07,3,Artigos de residência,0.9,100.15
+Brasil,2020-08,3,Artigos de residência,0.56,100.71
+Brasil,2020-09,3,Artigos de residência,1.0,101.72
+Brasil,2020-10,3,Artigos de residência,1.53,103.27
+Brasil,2020-11,3,Artigos de residência,0.86,104.16
+Brasil,2020-12,3,Artigos de residência,1.76,106.0
+Brasil,2021-01,3,Artigos de residência,0.86,106.91
+Brasil,2021-02,3,Artigos de residência,0.66,107.61
+Brasil,2021-03,3,Artigos de residência,0.69,108.36
+Brasil,2021-04,3,Artigos de residência,0.57,108.97
+Brasil,2021-05,3,Artigos de residência,1.25,110.34
+Brasil,2021-06,3,Artigos de residência,1.09,111.54
+Brasil,2021-07,3,Artigos de residência,0.78,112.41
+Brasil,2021-08,3,Artigos de residência,0.99,113.52
+Brasil,2021-09,3,Artigos de residência,0.9,114.54
+Brasil,2021-10,3,Artigos de residência,1.27,116.0
+Brasil,2021-11,3,Artigos de residência,1.03,117.19
+Brasil,2021-12,3,Artigos de residência,1.37,118.8
+Brasil,2022-01,3,Artigos de residência,1.82,120.96
+Brasil,2022-02,3,Artigos de residência,1.76,123.09
+Brasil,2022-03,3,Artigos de residência,0.57,123.79
+Brasil,2022-04,3,Artigos de residência,1.53,125.68
+Brasil,2022-05,3,Artigos de residência,0.66,126.51
+Brasil,2022-06,3,Artigos de residência,0.55,127.21
+Brasil,2022-07,3,Artigos de residência,0.12,127.36
+Brasil,2022-08,3,Artigos de residência,0.42,127.9
+Brasil,2022-09,3,Artigos de residência,-0.13,127.73
+Brasil,2022-10,3,Artigos de residência,0.39,128.23
+Brasil,2022-11,3,Artigos de residência,-0.68,127.36
+Brasil,2022-12,3,Artigos de residência,0.64,128.17
+Brasil,2023-01,3,Artigos de residência,0.7,129.07
+Brasil,2023-02,3,Artigos de residência,0.11,129.21
+Brasil,2023-03,3,Artigos de residência,-0.27,128.86
+Brasil,2023-04,3,Artigos de residência,0.17,129.08
+Brasil,2023-05,3,Artigos de residência,-0.23,128.79
+Brasil,2023-06,3,Artigos de residência,-0.42,128.24
+Brasil,2023-07,3,Artigos de residência,0.04,128.3
+Brasil,2023-08,3,Artigos de residência,-0.04,128.24
+Brasil,2023-09,3,Artigos de residência,-0.58,127.5
+Brasil,2023-10,3,Artigos de residência,0.46,128.09
+Brasil,2023-11,3,Artigos de residência,-0.42,127.55
+Brasil,2023-12,3,Artigos de residência,0.76,128.52
+Brasil,2024-01,3,Artigos de residência,0.22,128.8
+Brasil,2024-02,3,Artigos de residência,-0.07,128.71
+Brasil,2024-03,3,Artigos de residência,-0.04,128.66
+Brasil,2024-04,3,Artigos de residência,-0.26,128.32
+Brasil,2024-05,3,Artigos de residência,-0.53,127.64
+Brasil,2024-06,3,Artigos de residência,0.19,127.89
+Brasil,2024-07,3,Artigos de residência,0.48,128.5
+Brasil,2024-08,3,Artigos de residência,0.74,129.45
+Brasil,2024-09,3,Artigos de residência,-0.19,129.21
+Brasil,2024-10,3,Artigos de residência,0.43,129.76
+Brasil,2024-11,3,Artigos de residência,-0.31,129.36
+Brasil,2024-12,3,Artigos de residência,0.65,130.2
+Brasil,2025-01,3,Artigos de residência,-0.09,130.08
+Brasil,2025-02,3,Artigos de residência,0.44,130.66
+Brasil,2025-03,3,Artigos de residência,0.13,130.83
+Brasil,2025-04,3,Artigos de residência,0.53,131.52
+Brasil,2025-05,3,Artigos de residência,-0.27,131.16
+Brasil,2025-06,3,Artigos de residência,0.08,131.27
+Brasil,2025-07,3,Artigos de residência,0.09,131.39
+Brasil,2025-08,3,Artigos de residência,-0.09,131.27
+Brasil,2025-09,3,Artigos de residência,-0.4,130.74
+Brasil,2025-10,3,Artigos de residência,-0.34,130.3
+Brasil,2025-11,3,Artigos de residência,-1.0,129.0
+Brasil,2025-12,3,Artigos de residência,0.64,129.82
+Brasil,2026-01,3,Artigos de residência,0.2,130.08
+Brasil,2026-02,3,Artigos de residência,0.13,130.25
+Brasil,2026-03,3,Artigos de residência,0.51,130.91
+Brasil,2026-04,3,Artigos de residência,0.65,131.77
+Brasil,2026-05,3,Artigos de residência,0.08,131.87
+Brasil,2026-06,3,Artigos de residência,0.23,132.17
+Brasil,2026-07,3,Artigos de residência,0.07,132.27
+Brasil,2026-08,3,Artigos de residência,0.64,133.11
+Brasil,2026-09,3,Artigos de residência,0.27,133.47
+Brasil,2026-10,3,Artigos de residência,0.44,134.06
+Brasil,2020-01,4,Vestuário,-0.48,99.52
+Brasil,2020-02,4,Vestuário,-0.73,98.79
+Brasil,2020-03,4,Vestuário,0.21,99.0
+Brasil,2020-04,4,Vestuário,0.1,99.1
+Brasil,2020-05,4,Vestuário,-0.58,98.53
+Brasil,2020-06,4,Vestuário,-0.46,98.07
+Brasil,2020-07,4,Vestuário,-0.52,97.56
+Brasil,2020-08,4,Vestuário,-0.78,96.8
+Brasil,2020-09,4,Vestuário,0.37,97.16
+Brasil,2020-10,4,Vestuário,1.11,98.24
+Brasil,2020-11,4,Vestuário,0.07,98.31
+Brasil,2020-12,4,Vestuário,0.59,98.89
+Brasil,2021-01,4,Vestuário,-0.07,98.82
+Brasil,2021-02,4,Vestuário,0.38,99.19
+Brasil,2021-03,4,Vestuário,0.29,99.48
+Brasil,2021-04,4,Vestuário,0.47,99.95
+Brasil,2021-05,4,Vestuário,0.92,100.87
+Brasil,2021-06,4,Vestuário,1.21,102.09
+Brasil,2021-07,4,Vestuário,0.53,102.63
+Brasil,2021-08,4,Vestuário,1.02,103.68
+Brasil,2021-09,4,Vestuário,0.31,104.0
+Brasil,2021-10,4,Vestuário,1.8,105.87
+Brasil,2021-11,4,Vestuário,0.95,106.87
+Brasil,2021-12,4,Vestuário,2.06,109.08
+Brasil,2022-01,4,Vestuário,1.07,110.24
+Brasil,2022-02,4,Vestuário,0.88,111.21
+Brasil,2022-03,4,Vestuário,1.82,113.24
+Brasil,2022-04,4,Vestuário,1.26,114.66
+Brasil,2022-05,4,Vestuário,2.11,117.08
+Brasil,2022-06,4,Vestuário,1.67,119.04
+Brasil,2022-07,4,Vestuário,0.58,119.73
+Brasil,2022-08,4,Vestuário,1.69,121.75
+Brasil,2022-09,4,Vestuário,1.77,123.91
+Brasil,2022-10,4,Vestuário,1.22,125.42
+Brasil,2022-11,4,Vestuário,1.1,126.8
+Brasil,2022-12,4,Vestuário,1.52,128.73
+Brasil,2023-01,4,Vestuário,-0.27,128.38
+Brasil,2023-02,4,Vestuário,-0.24,128.07
+Brasil,2023-03,4,Vestuário,0.31,128.47
+Brasil,2023-04,4,Vestuário,0.79,129.48
+Brasil,2023-05,4,Vestuário,0.47,130.09
+Brasil,2023-06,4,Vestuário,0.35,130.55
+Brasil,2023-07,4,Vestuário,-0.24,130.23
+Brasil,2023-08,4,Vestuário,0.54,130.94
+Brasil,2023-09,4,Vestuário,0.38,131.43
+Brasil,2023-10,4,Vestuário,0.45,132.03
+Brasil,2023-11,4,Vestuário,-0.35,131.56
+Brasil,2023-12,4,Vestuário,0.7,132.48
+Brasil,2024-01,4,Vestuário,0.14,132.67
+Brasil,2024-02,4,Vestuário,-0.44,132.09
+Brasil,2024-03,4,Vestuário,0.03,132.13
+Brasil,2024-04,4,Vestuário,0.55,132.85
+Brasil,2024-05,4,Vestuário,0.5,133.52
+Brasil,2024-06,4,Vestuário,0.02,133.54
+Brasil,2024-07,4,Vestuário,-0.02,133.52
+Brasil,2024-08,4,Vestuário,0.39,134.04
+Brasil,2024-09,4,Vestuário,0.18,134.28
+Brasil,2024-10,4,Vestuário,0.37,134.78
+Brasil,2024-11,4,Vestuário,-0.12,134.61
+Brasil,2024-12,4,Vestuário,1.14,136.15
+Brasil,2025-01,4,Vestuário,-0.14,135.96
+Brasil,2025-02,4,Vestuário,0.0,135.96
+Brasil,2025-03,4,Vestuário,0.59,136.76
+Brasil,2025-04,4,Vestuário,1.02,138.16
+Brasil,2025-05,4,Vestuário,0.41,138.72
+Brasil,2025-06,4,Vestuário,0.75,139.76
+Brasil,2025-07,4,Vestuário,-0.54,139.01
+Brasil,2025-08,4,Vestuário,0.72,140.01
+Brasil,2025-09,4,Vestuário,0.63,140.89
+Brasil,2025-10,4,Vestuário,0.51,141.61
+Brasil,2025-11,4,Vestuário,0.49,142.3
+Brasil,2025-12,4,Vestuário,0.45,142.94
+Brasil,2026-01,4,Vestuário,-0.25,142.59
+Brasil,2026-02,4,Vestuário,0.16,142.81
+Brasil,2026-03,4,Vestuário,0.46,143.47
+Brasil,2026-04,4,Vestuário,0.52,144.22
+Brasil,2026-05,4,Vestuário,0.62,145.11
+Brasil,2026-06,4,Vestuário,0.17,145.36
+Brasil,2026-07,4,Vestuário,-0.66,144.4
+Brasil,2026-08,4,Vestuário,0.12,144.57
+Brasil,2026-09,4,Vestuário,0.71,145.6
+Brasil,2026-10,4,Vestuário,0.38,146.15
+Brasil,2020-01,5,Transportes,0.32,100.32
+Brasil,2020-02,5,Transportes,-0.23,100.09
+Brasil,2020-03,5,Transportes,-0.9,99.19
+Brasil,2020-04,5,Transportes,-2.66,96.55
+Brasil,2020-05,5,Transportes,-1.9,94.72
+Brasil,2020-06,5,Transportes,0.31,95.01
+Brasil,2020-07,5,Transportes,0.78,95.75
+Brasil,2020-08,5,Transportes,0.82,96.54
+Brasil,2020-09,5,Transportes,0.7,97.21
+Brasil,2020-10,5,Transportes,1.19,98.37
+Brasil,2020-11,5,Transportes,1.33,99.68
+Brasil,2020-12,5,Transportes,1.36,101.03
+Brasil,2021-01,5,Transportes,0.41,101.45
+Brasil,2021-02,5,Transportes,2.28,103.76
+Brasil,2021-03,5,Transportes,3.81,107.71
+Brasil,2021-04,5,Transportes,-0.08,107.63
+Brasil,2021-05,5,Transportes,1.15,108.86
+Brasil,2021-06,5,Transportes,0.41,109.31
+Brasil,2021-07,5,Transportes,1.52,110.97
+Brasil,2021-08,5,Transportes,1.46,112.59
+Brasil,2021-09,5,Transportes,1.82,114.64
+Brasil,2021-10,5,Transportes,2.62,117.64
+Brasil,2021-11,5,Transportes,3.35,121.59
+Brasil,2021-12,5,Transportes,0.58,122.29
+Brasil,2022-01,5,Transportes,-0.11,122.16
+Brasil,2022-02,5,Transportes,0.46,122.72
+Brasil,2022-03,5,Transportes,3.02,126.42
+Brasil,2022-04,5,Transportes,1.91,128.84
+Brasil,2022-05,5,Transportes,1.34,130.57
+Brasil,2022-06,5,Transportes,0.57,131.31
+Brasil,2022-07,5,Transportes,-4.51,125.39
+Brasil,2022-08,5,Transportes,-3.37,121.16
+Brasil,2022-09,5,Transportes,-1.98,118.76
+Brasil,2022-10,5,Transportes,0.58,119.45
+Brasil,2022-11,5,Transportes,0.83,120.44
+Brasil,2022-12,5,Transportes,0.21,120.7
+Brasil,2023-01,5,Transportes,0.55,121.36
+Brasil,2023-02,5,Transportes,0.37,121.81
+Brasil,2023-03,5,Transportes,2.11,124.38
+Brasil,2023-04,5,Transportes,0.56,125.08
+Brasil,2023-05,5,Transportes,-0.57,124.36
+Brasil,2023-06,5,Transportes,-0.41,123.85
+Brasil,2023-07,5,Transportes,1.5,125.71
+Brasil,2023-08,5,Transportes,0.34,126.14
+Brasil,2023-09,5,Transportes,1.4,127.9
+Brasil,2023-10,5,Transportes,0.35,128.35
+Brasil,2023-11,5,Transportes,0.27,128.7
+Brasil,2023-12,5,Transportes,0.48,129.32
+Brasil,2024-01,5,Transportes,-0.65,128.48
+Brasil,2024-02,5,Transportes,0.72,129.4
+Brasil,2024-03,5,Transportes,-0.33,128.97
+Brasil,2024-04,5,Transportes,0.14,129.15
+Brasil,2024-05,5,Transportes,0.44,129.72
+Brasil,2024-06,5,Transportes,-0.19,129.48
+Brasil,2024-07,5,Transportes,1.82,131.83
+Brasil,2024-08,5,Transportes,0.0,131.83
+Brasil,2024-09,5,Transportes,0.14,132.02
+Brasil,2024-10,5,Transportes,-0.38,131.52
+Brasil,2024-11,5,Transportes,0.89,132.69
+Brasil,2024-12,5,Transportes,0.67,133.57
+Brasil,2025-01,5,Transportes,1.3,135.31
+Brasil,2025-02,5,Transportes,0.61,136.14
+Brasil,2025-03,5,Transportes,0.46,136.76
+Brasil,2025-04,5,Transportes,-0.38,136.24
+Brasil,2025-05,5,Transportes,-0.37,135.74
+Brasil,2025-06,5,Transportes,0.27,136.11
+Brasil,2025-07,5,Transportes,0.35,136.58
+Brasil,2025-08,5,Transportes,-0.27,136.21
+Brasil,2025-09,5,Transportes,0.01,136.23
+Brasil,2025-10,5,Transportes,0.11,136.38
+Brasil,2025-11,5,Transportes,0.22,136.68
+Brasil,2025-12,5,Transportes,0.74,137.69
+Brasil,2026-01,5,Transportes,0.6,138.51
+Brasil,2026-02,5,Transportes,0.74,139.54
+Brasil,2026-03,5,Transportes,1.64,141.83
+Brasil,2026-04,5,Transportes,0.06,141.91
+Brasil,2026-05,5,Transportes,-0.46,141.26
+Brasil,2026-06,5,Transportes,0.17,141.5
+Brasil,2026-07,5,Transportes,0.05,141.57
+Brasil,2026-08,5,Transportes,-0.86,140.35
+Brasil,2026-09,5,Transportes,0.89,141.6
+Brasil,2026-10,5,Transportes,-0.59,140.77
+Brasil,2020-01,6,Saúde e cuidados pessoais,-0.32,99.68
+Brasil,2020-02,6,Saúde e cuidados pessoais,0.73,100.41
+Brasil,2020-03,6,Saúde e cuidados pessoais,0.21,100.62
+Brasil,2020-04,6,Saúde e cuidados pessoais,-0.22,100.4
+Brasil,2020-05,6,Saúde e cuidados pessoais,-0.1,100.3
+Brasil,2020-06,6,Saúde e cuidados pessoais,0.35,100.65
+Brasil,2020-07,6,Saúde e cuidados pessoais,0.44,101.09
+Brasil,2020-08,6,Saúde e cuidados pessoais,0.5,101.6
+Brasil,2020-09,6,Saúde e cuidados pessoais,-0.64,100.95
+Brasil,2020-10,6,Saúde e cuidados pessoais,0.28,101.23
+Brasil,2020-11,6,Saúde e cuidados pessoais,-0.13,101.1
+Brasil,2020-12,6,Saúde e cuidados pessoais,0.4,101.5
+Brasil,2021-01,6,Saúde e cuidados pessoais,0.32,101.83
+Brasil,2021-02,6,Saúde e cuidados pessoais,0.62,102.46
+Brasil,2021-03,6,Saúde e cuidados pessoais,-0.02,102.44
+Brasil,2021-04,6,Saúde e cuidados pessoais,1.19,103.66
+Brasil,2021-05,6,Saúde e cuidados pessoais,0.76,104.44
+Brasil,2021-06,6,Saúde e cuidados pessoais,0.51,104.98
+Brasil,2021-07,6,Saúde e cuidados pessoais,-0.65,104.29
+Brasil,2021-08,6,Saúde e cuidados pessoais,-0.04,104.25
+Brasil,2021-09,6,Saúde e cuidados pessoais,0.39,104.66
+Brasil,2021-10,6,Saúde e cuidados pessoais,0.39,105.07
+Brasil,2021-11,6,Saúde e cuidados pessoais,-0.57,104.47
+Brasil,2021-12,6,Saúde e cuidados pessoais,0.75,105.25
+Brasil,2022-01,6,Saúde e cuidados pessoais,0.36,105.63
+Brasil,2022-02,6,Saúde e cuidados pessoais,0.47,106.13
+Brasil,2022-03,6,Saúde e cuidados pessoais,0.88,107.06
+Brasil,2022-04,6,Saúde e cuidados pessoais,1.77,108.96
+Brasil,2022-05,6,Saúde e cuidados pessoais,1.01,110.06
+Brasil,2022-06,6,Saúde e cuidados pessoais,1.24,111.42
+Brasil,2022-07,6,Saúde e cuidados pessoais,0.49,111.97
+Brasil,2022-08,6,Saúde e cuidados pessoais,1.31,113.43
+Brasil,2022-09,6,Saúde e cuidados pessoais,0.57,114.08
+Brasil,2022-10,6,Saúde e cuidados pessoais,1.16,115.4
+Brasil,2022-11,6,Saúde e cuidados pessoais,0.02,115.43
+Brasil,2022-12,6,Saúde e cuidados pessoais,1.6,117.27
+Brasil,2023-01,6,Saúde e cuidados pessoais,0.16,117.46
+Brasil,2023-02,6,Saúde e cuidados pessoais,1.26,118.94
+Brasil,2023-03,6,Saúde e cuidados pessoais,0.82,119.92
+Brasil,2023-04,6,Saúde e cuidados pessoais,1.49,121.7
+Brasil,2023-05,6,Saúde e cuidados pessoais,0.93,122.84
+Brasil,2023-06,6,Saúde e cuidados pessoais,0.11,122.97
+Brasil,2023-07,6,Saúde e cuidados pessoais,0.26,123.29
+Brasil,2023-08,6,Saúde e cuidados pessoais,0.58,124.01
+Brasil,2023-09,6,Saúde e cuidados pessoais,0.04,124.05
+Brasil,2023-10,6,Saúde e cuidados pessoais,0.32,124.45
+Brasil,2023-11,6,Saúde e cuidados pessoais,0.08,124.55
+Brasil,2023-12,6,Saúde e cuidados pessoais,0.35,124.99
+Brasil,2024-01,6,Saúde e cuidados pessoais,0.83,126.02
+Brasil,2024-02,6,Saúde e cuidados pessoais,0.65,126.84
+Brasil,2024-03,6,Saúde e cuidados pessoais,0.43,127.39
+Brasil,2024-04,6,Saúde e cuidados pessoais,1.16,128.87
+Brasil,2024-05,6,Saúde e cuidados pessoais,0.69,129.76
+Brasil,2024-06,6,Saúde e cuidados pessoais,0.54,130.46
+Brasil,2024-07,6,Saúde e cuidados pessoais,0.22,130.74
+Brasil,2024-08,6,Saúde e cuidados pessoais,0.25,131.07
+Brasil,2024-09,6,Saúde e cuidados pessoais,0.46,131.67
+Brasil,2024-10,6,Saúde e cuidados pessoais,0.38,132.17
+Brasil,2024-11,6,Saúde e cuidados pessoais,-0.06,132.09
+Brasil,2024-12,6,Saúde e cuidados pessoais,0.38,132.6
+Brasil,2025-01,6,Saúde e cuidados pessoais,0.7,133.52
+Brasil,2025-02,6,Saúde e cuidados pessoais,0.49,134.18
+Brasil,2025-03,6,Saúde e cuidados pessoais,0.43,134.76
+Brasil,2025-04,6,Saúde e cuidados pessoais,1.18,136.35
+Brasil,2025-05,6,Saúde e cuidados pessoais,0.54,137.08
+Brasil,2025-06,6,Saúde e cuidados pessoais,0.07,137.18
+Brasil,2025-07,6,Saúde e cuidados pessoais,0.45,137.8
+Brasil,2025-08,6,Saúde e cuidados pessoais,0.54,138.54
+Brasil,2025-09,6,Saúde e cuidados pessoais,0.17,138.78
+Brasil,2025-10,6,Saúde e cuidados pessoais,0.41,139.34
+Brasil,2025-11,6,Saúde e cuidados pessoais,-0.04,139.29
+Brasil,2025-12,6,Saúde e cuidados pessoais,0.52,140.01
+Brasil,2026-01,6,Saúde e cuidados pessoais,0.7,140.99
+Brasil,2026-02,6,Saúde e cuidados pessoais,0.59,141.82
+Brasil,2026-03,6,Saúde e cuidados pessoais,0.42,142.42
+Brasil,2026-04,6,Saúde e cuidados pessoais,1.16,144.07
+Brasil,2026-05,6,Saúde e cuidados pessoais,0.9,145.37
+Brasil,2026-06,6,Saúde e cuidados pessoais,0.23,145.7
+Brasil,2026-07,6,Saúde e cuidados pessoais,0.4,146.29
+Brasil,2026-08,6,Saúde e cuidados pessoais,0.23,146.62
+Brasil,2026-09,6,Saúde e cuidados pessoais,0.08,146.74
+Brasil,2026-10,6,Saúde e cuidados pessoais,0.09,146.87
+Brasil,2020-01,7,Despesas pessoais,0.35,100.35
+Brasil,2020-02,7,Despesas pessoais,0.31,100.66
+Brasil,2020-03,7,Despesas pessoais,-0.23,100.43
+Brasil,2020-04,7,Despesas pessoais,-0.14,100.29
+Brasil,2020-05,7,Despesas pessoais,-0.04,100.25
+Brasil,2020-06,7,Despesas pessoais,-0.05,100.2
+Brasil,2020-07,7,Despesas pessoais,-0.11,100.09
+Brasil,2020-08,7,Despesas pessoais,-0.01,100.08
+Brasil,2020-09,7,Despesas pessoais,0.09,100.17
+Brasil,2020-10,7,Despesas pessoais,0.19,100.36
+Brasil,2020-11,7,Despesas pessoais,0.01,100.37
+Brasil,2020-12,7,Despesas pessoais,0.65,101.02
+Brasil,2021-01,7,Despesas pessoais,0.39,101.42
+Brasil,2021-02,7,Despesas pessoais,0.17,101.59
+Brasil,2021-03,7,Despesas pessoais,0.04,101.63
+Brasil,2021-04,7,Despesas pessoais,0.01,101.64
+Brasil,2021-05,7,Despesas pessoais,0.21,101.85
+Brasil,2021-06,7,Despesas pessoais,0.29,102.15
+Brasil,2021-07,7,Despesas pessoais,0.45,102.61
+Brasil,2021-08,7,Despesas pessoais,0.64,103.26
+Brasil,2021-09,7,Despesas pessoais,0.56,103.84
+Brasil,2021-10,7,Despesas pessoais,0.75,104.62
+Brasil,2021-11,7,Despesas pessoais,0.57,105.22
+Brasil,2021-12,7,Despesas pessoais,0.56,105.81
+Brasil,2022-01,7,Despesas pessoais,0.78,106.63
+Brasil,2022-02,7,Despesas pessoais,0.64,107.31
+Brasil,2022-03,7,Despesas pessoais,0.59,107.95
+Brasil,2022-04,7,Despesas pessoais,0.48,108.47
+Brasil,2022-05,7,Despesas pessoais,0.52,109.03
+Brasil,2022-06,7,Despesas pessoais,0.49,109.56
+Brasil,2022-07,7,Despesas pessoais,1.13,110.8
+Brasil,2022-08,7,Despesas pessoais,0.54,111.4
+Brasil,2022-09,7,Despesas pessoais,0.95,112.46
+Brasil,2022-10,7,Despesas pessoais,0.57,113.1
+Brasil,2022-11,7,Despesas pessoais,0.21,113.34
+Brasil,2022-12,7,Despesas pessoais,0.62,114.04
+Brasil,2023-01,7,Despesas pessoais,0.76,114.91
+Brasil,2023-02,7,Despesas pessoais,0.44,115.41
+Brasil,2023-03,7,Despesas pessoais,0.38,115.85
+Brasil,2023-04,7,Despesas pessoais,0.18,116.06
+Brasil,2023-05,7,Despesas pessoais,0.64,116.8
+Brasil,2023-06,7,Despesas pessoais,0.36,117.22
+Brasil,2023-07,7,Despesas pessoais,0.38,117.67
+Brasil,2023-08,7,Despesas pessoais,0.38,118.11
+Brasil,2023-09,7,Despesas pessoais,0.45,118.65
+Brasil,2023-10,7,Despesas pessoais,0.27,118.97
+Brasil,2023-11,7,Despesas pessoais,0.58,119.66
+Brasil,2023-12,7,Despesas pessoais,0.48,120.23
+Brasil,2024-01,7,Despesas pessoais,0.82,121.22
+Brasil,2024-02,7,Despesas pessoais,0.05,121.28
+Brasil,2024-03,7,Despesas pessoais,0.33,121.68
+Brasil,2024-04,7,Despesas pessoais,0.1,121.8
+Brasil,2024-05,7,Despesas pessoais,0.22,122.07
+Brasil,2024-06,7,Despesas pessoais,0.29,122.42
+Brasil,2024-07,7,Despesas pessoais,0.52,123.06
+Brasil,2024-08,7,Despesas pessoais,0.25,123.37
+Brasil,2024-09,7,Despesas pessoais,-0.31,122.98
+Brasil,2024-10,7,Despesas pessoais,0.7,123.84
+Brasil,2024-11,7,Despesas pessoais,1.43,125.61
+Brasil,2024-12,7,Despesas pessoais,0.62,126.39
+Brasil,2025-01,7,Despesas pessoais,0.51,127.04
+Brasil,2025-02,7,Despesas pessoais,0.13,127.2
+Brasil,2025-03,7,Despesas pessoais,0.7,128.09
+Brasil,2025-04,7,Despesas pessoais,0.54,128.79
+Brasil,2025-05,7,Despesas pessoais,0.35,129.24
+Brasil,2025-06,7,Despesas pessoais,0.23,129.53
+Brasil,2025-07,7,Despesas pessoais,0.76,130.52
+Brasil,2025-08,7,Despesas pessoais,0.4,131.04
+Brasil,2025-09,7,Despesas pessoais,0.51,131.71
+Brasil,2025-10,7,Despesas pessoais,0.45,132.3
+Brasil,2025-11,7,Despesas pessoais,0.77,133.32
+Brasil,2025-12,7,Despesas pessoais,0.36,133.8
+Brasil,2026-01,7,Despesas pessoais,0.41,134.35
+Brasil,2026-02,7,Despesas pessoais,0.33,134.79
+Brasil,2026-03,7,Despesas pessoais,0.65,135.67
+Brasil,2026-04,7,Despesas pessoais,0.35,136.14
+Brasil,2026-05,7,Despesas pessoais,0.41,136.7
+Brasil,2026-06,7,Despesas pessoais,0.25,137.04
+Brasil,2026-07,7,Despesas pessoais,0.22,137.34
+Brasil,2026-08,7,Despesas pessoais,1.3,139.13
+Brasil,2026-09,7,Despesas pessoais,0.26,139.49
+Brasil,2026-10,7,Despesas pessoais,0.36,139.99
+Brasil,2020-01,8,Educação,0.16,100.16
+Brasil,2020-02,8,Educação,3.7,103.87
+Brasil,2020-03,8,Educação,0.59,104.48
+Brasil,2020-04,8,Educação,0.0,104.48
+Brasil,2020-05,8,Educação,0.02,104.5
+Brasil,2020-06,8,Educação,0.05,104.55
+Brasil,2020-07,8,Educação,-0.12,104.43
+Brasil,2020-08,8,Educação,-3.47,100.8
+Brasil,2020-09,8,Educação,-0.09,100.71
+Brasil,2020-10,8,Educação,-0.04,100.67
+Brasil,2020-11,8,Educação,-0.02,100.65
+Brasil,2020-12,8,Educação,0.48,101.13
+Brasil,2021-01,8,Educação,0.13,101.27
+Brasil,2021-02,8,Educação,2.48,103.78
+Brasil,2021-03,8,Educação,-0.52,103.24
+Brasil,2021-04,8,Educação,0.04,103.28
+Brasil,2021-05,8,Educação,0.06,103.34
+Brasil,2021-06,8,Educação,0.05,103.39
+Brasil,2021-07,8,Educação,0.18,103.58
+Brasil,2021-08,8,Educação,0.28,103.87
+Brasil,2021-09,8,Educação,-0.01,103.86
+Brasil,2021-10,8,Educação,0.06,103.92
+Brasil,2021-11,8,Educação,0.02,103.94
+Brasil,2021-12,8,Educação,0.05,103.99
+Brasil,2022-01,8,Educação,0.25,104.25
+Brasil,2022-02,8,Educação,5.61,110.1
+Brasil,2022-03,8,Educação,0.15,110.27
+Brasil,2022-04,8,Educação,0.06,110.33
+Brasil,2022-05,8,Educação,0.04,110.38
+Brasil,2022-06,8,Educação,0.09,110.48
+Brasil,2022-07,8,Educação,0.06,110.54
+Brasil,2022-08,8,Educação,0.61,111.22
+Brasil,2022-09,8,Educação,0.12,111.35
+Brasil,2022-10,8,Educação,0.18,111.55
+Brasil,2022-11,8,Educação,0.02,111.57
+Brasil,2022-12,8,Educação,0.19,111.79
+Brasil,2023-01,8,Educação,0.36,112.19
+Brasil,2023-02,8,Educação,6.28,119.23
+Brasil,2023-03,8,Educação,0.1,119.35
+Brasil,2023-04,8,Educação,0.09,119.46
+Brasil,2023-05,8,Educação,0.05,119.52
+Brasil,2023-06,8,Educação,0.06,119.59
+Brasil,2023-07,8,Educação,0.13,119.75
+Brasil,2023-08,8,Educação,0.69,120.57
+Brasil,2023-09,8,Educação,0.05,120.63
+Brasil,2023-10,8,Educação,0.05,120.69
+Brasil,2023-11,8,Educação,0.02,120.72
+Brasil,2023-12,8,Educação,0.24,121.01
+Brasil,2024-01,8,Educação,0.33,121.41
+Brasil,2024-02,8,Educação,4.98,127.45
+Brasil,2024-03,8,Educação,0.14,127.63
+Brasil,2024-04,8,Educação,0.05,127.7
+Brasil,2024-05,8,Educação,0.09,127.81
+Brasil,2024-06,8,Educação,0.06,127.89
+Brasil,2024-07,8,Educação,0.08,127.99
+Brasil,2024-08,8,Educação,0.73,128.92
+Brasil,2024-09,8,Educação,0.05,128.99
+Brasil,2024-10,8,Educação,0.04,129.04
+Brasil,2024-11,8,Educação,-0.04,128.99
+Brasil,2024-12,8,Educação,0.11,129.13
+Brasil,2025-01,8,Educação,0.26,129.47
+Brasil,2025-02,8,Educação,4.7,135.55
+Brasil,2025-03,8,Educação,0.1,135.69
+Brasil,2025-04,8,Educação,0.05,135.75
+Brasil,2025-05,8,Educação,0.05,135.82
+Brasil,2025-06,8,Educação,0.0,135.82
+Brasil,2025-07,8,Educação,0.02,135.85
+Brasil,2025-08,8,Educação,0.75,136.87
+Brasil,2025-09,8,Educação,0.07,136.96
+Brasil,2025-10,8,Educação,0.06,137.05
+Brasil,2025-11,8,Educação,0.01,137.06
+Brasil,2025-12,8,Educação,0.08,137.17
+Brasil,2026-01,8,Educação,0.02,137.2
+Brasil,2026-02,8,Educação,5.21,144.35
+Brasil,2026-03,8,Educação,0.02,144.37
+Brasil,2026-04,8,Educação,0.06,144.46
+Brasil,2026-05,8,Educação,0.0,144.46
+Brasil,2026-06,8,Educação,-0.02,144.43
+Brasil,2026-07,8,Educação,-0.03,144.39
+Brasil,2026-08,8,Educação,0.47,145.07
+Brasil,2026-09,8,Educação,0.04,145.13
+Brasil,2026-10,8,Educação,0.07,145.23
+Brasil,2020-01,9,Comunicação,0.12,100.12
+Brasil,2020-02,9,Comunicação,0.21,100.33
+Brasil,2020-03,9,Comunicação,0.04,100.37
+Brasil,2020-04,9,Comunicação,-0.2,100.17
+Brasil,2020-05,9,Comunicação,0.24,100.41
+Brasil,2020-06,9,Comunicação,0.75,101.16
+Brasil,2020-07,9,Comunicação,0.51,101.68
+Brasil,2020-08,9,Comunicação,0.67,102.36
+Brasil,2020-09,9,Comunicação,0.15,102.51
+Brasil,2020-10,9,Comunicação,0.21,102.73
+Brasil,2020-11,9,Comunicação,0.29,103.03
+Brasil,2020-12,9,Comunicação,0.39,103.43
+Brasil,2021-01,9,Comunicação,0.02,103.45
+Brasil,2021-02,9,Comunicação,-0.13,103.32
+Brasil,2021-03,9,Comunicação,-0.07,103.24
+Brasil,2021-04,9,Comunicação,0.08,103.33
+Brasil,2021-05,9,Comunicação,0.21,103.54
+Brasil,2021-06,9,Comunicação,-0.12,103.42
+Brasil,2021-07,9,Comunicação,0.12,103.54
+Brasil,2021-08,9,Comunicação,0.23,103.78
+Brasil,2021-09,9,Comunicação,0.07,103.85
+Brasil,2021-10,9,Comunicação,0.54,104.41
+Brasil,2021-11,9,Comunicação,0.09,104.51
+Brasil,2021-12,9,Comunicação,0.34,104.86
+Brasil,2022-01,9,Comunicação,1.05,105.96
+Brasil,2022-02,9,Comunicação,0.29,106.27
+Brasil,2022-03,9,Comunicação,-0.05,106.22
+Brasil,2022-04,9,Comunicação,0.08,106.3
+Brasil,2022-05,9,Comunicação,0.72,107.07
+Brasil,2022-06,9,Comunicação,0.16,107.24
+Brasil,2022-07,9,Comunicação,0.07,107.32
+Brasil,2022-08,9,Comunicação,-1.1,106.13
+Brasil,2022-09,9,Comunicação,-2.08,103.93
+Brasil,2022-10,9,Comunicação,-0.48,103.43
+Brasil,2022-11,9,Comunicação,-0.14,103.28
+Brasil,2022-12,9,Comunicação,0.5,103.8
+Brasil,2023-01,9,Comunicação,2.09,105.97
+Brasil,2023-02,9,Comunicação,0.98,107.01
+Brasil,2023-03,9,Comunicação,0.5,107.54
+Brasil,2023-04,9,Comunicação,0.08,107.63
+Brasil,2023-05,9,Comunicação,0.21,107.85
+Brasil,2023-06,9,Comunicação,-0.14,107.7
+Brasil,2023-07,9,Comunicação,0.0,107.7
+Brasil,2023-08,9,Comunicação,-0.09,107.61
+Brasil,2023-09,9,Comunicação,-0.11,107.49
+Brasil,2023-10,9,Comunicação,-0.19,107.28
+Brasil,2023-11,9,Comunicação,-0.5,106.75
+Brasil,2023-12,9,Comunicação,0.04,106.79
+Brasil,2024-01,9,Comunicação,-0.08,106.71
+Brasil,2024-02,9,Comunicação,1.56,108.37
+Brasil,2024-03,9,Comunicação,-0.13,108.23
+Brasil,2024-04,9,Comunicação,0.48,108.75
+Brasil,2024-05,9,Comunicação,0.14,108.9
+Brasil,2024-06,9,Comunicação,-0.08,108.81
+Brasil,2024-07,9,Comunicação,0.18,109.01
+Brasil,2024-08,9,Comunicação,0.1,109.12
+Brasil,2024-09,9,Comunicação,-0.05,109.06
+Brasil,2024-10,9,Comunicação,0.52,109.63
+Brasil,2024-11,9,Comunicação,-0.1,109.52
+Brasil,2024-12,9,Comunicação,0.37,109.93
+Brasil,2025-01,9,Comunicação,-0.17,109.74
+Brasil,2025-02,9,Comunicação,0.17,109.93
+Brasil,2025-03,9,Comunicação,0.24,110.19
+Brasil,2025-04,9,Comunicação,0.69,110.95
+Brasil,2025-05,9,Comunicação,0.07,111.03
+Brasil,2025-06,9,Comunicação,0.11,111.15
+Brasil,2025-07,9,Comunicação,-0.09,111.05
+Brasil,2025-08,9,Comunicação,-0.09,110.95
+Brasil,2025-09,9,Comunicação,-0.17,110.76
+Brasil,2025-10,9,Comunicação,-0.16,110.58
+Brasil,2025-11,9,Comunicação,-0.2,110.36
+Brasil,2025-12,9,Comunicação,0.37,110.77
+Brasil,2026-01,9,Comunicação,0.82,111.68
+Brasil,2026-02,9,Comunicação,0.15,111.85
+Brasil,2026-03,9,Comunicação,0.19,112.06
+Brasil,2026-04,9,Comunicação,0.57,112.7
+Brasil,2026-05,9,Comunicação,0.23,112.96
+Brasil,2026-06,9,Comunicação,0.19,113.17
+Brasil,2026-07,9,Comunicação,0.04,113.22
+Brasil,2026-08,9,Comunicação,-0.09,113.12
+Brasil,2026-09,9,Comunicação,0.64,113.84
+Brasil,2026-10,9,Comunicação,0.71,114.65

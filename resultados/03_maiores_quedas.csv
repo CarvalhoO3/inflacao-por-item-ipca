@@ -1,0 +1,41 @@
+﻿janela_meses,inicio,fim,posicao,codigo,subitem,grupo,peso_inicio_pct,acumulado_pct
+12,2025-11,2026-10,1,1114022,Café moído,Alimentação e bebidas,0.66,-18.4
+12,2025-11,2026-10,2,1107018,Carne de porco,Alimentação e bebidas,0.34,-7.2
+12,2025-11,2026-10,3,1110010,Frango em pedaços,Alimentação e bebidas,0.66,-5.6
+12,2025-11,2026-10,4,3201001,Refrigerador,Artigos de residência,0.33,-4.7
+12,2025-11,2026-10,5,1113013,Óleo de soja,Alimentação e bebidas,0.27,-4.2
+12,2025-11,2026-10,6,1110044,Ovo de galinha,Alimentação e bebidas,0.25,-4.0
+12,2025-11,2026-10,7,5102010,Pneu,Transportes,0.22,-3.9
+12,2025-11,2026-10,8,1109008,Linguiça,Alimentação e bebidas,0.31,-3.8
+12,2025-11,2026-10,9,5102020,Automóvel usado,Transportes,1.55,-3.3
+12,2025-11,2026-10,10,5104002,Etanol,Transportes,0.66,-3.0
+24,2024-11,2026-10,1,1101002,Arroz,Alimentação e bebidas,0.76,-20.3
+24,2024-11,2026-10,2,3201001,Refrigerador,Artigos de residência,0.35,-7.8
+24,2024-11,2026-10,3,5102005,Seguro voluntário de veículo,Transportes,0.81,-5.0
+24,2024-11,2026-10,4,5102020,Automóvel usado,Transportes,1.65,-5.0
+24,2024-11,2026-10,5,7201020,Alimento para animais,Despesas pessoais,0.38,-4.2
+24,2024-11,2026-10,6,3201006,Máquina de lavar roupa,Artigos de residência,0.23,-2.9
+24,2024-11,2026-10,7,5102010,Pneu,Transportes,0.22,-1.8
+24,2024-11,2026-10,8,9101019,Aparelho telefônico,Comunicação,0.77,-1.3
+24,2024-11,2026-10,9,1109008,Linguiça,Alimentação e bebidas,0.31,-0.4
+24,2024-11,2026-10,10,1106008,Banana - prata,Alimentação e bebidas,0.21,0.5
+36,2023-11,2026-10,1,3201001,Refrigerador,Artigos de residência,0.38,-9.5
+36,2023-11,2026-10,2,5102020,Automóvel usado,Transportes,1.77,-6.9
+36,2023-11,2026-10,3,9101019,Aparelho telefônico,Comunicação,0.85,-6.5
+36,2023-11,2026-10,4,5102010,Pneu,Transportes,0.24,-5.3
+36,2023-11,2026-10,5,7201020,Alimento para animais,Despesas pessoais,0.4,-4.8
+36,2023-11,2026-10,6,3201006,Máquina de lavar roupa,Artigos de residência,0.25,-4.7
+36,2023-11,2026-10,7,1110044,Ovo de galinha,Alimentação e bebidas,0.28,-4.3
+36,2023-11,2026-10,8,1101002,Arroz,Alimentação e bebidas,0.66,-4.1
+36,2023-11,2026-10,9,9101002,Plano de telefonia fixa,Comunicação,0.24,-3.8
+36,2023-11,2026-10,10,2104009,Sabão em pó,Habitação,0.26,-2.8
+82,2020-01,2026-10,1,9101019,Aparelho telefônico,Comunicação,1.02,-2.0
+82,2020-01,2026-10,2,9101018,Acesso à internet,Comunicação,0.55,2.8
+82,2020-01,2026-10,3,8101006,Pós-graduação,Educação,0.3,8.1
+82,2020-01,2026-10,4,5102020,Automóvel usado,Transportes,1.91,8.8
+82,2020-01,2026-10,5,6102012,Óculos de grau,Saúde e cuidados pessoais,0.31,12.6
+82,2020-01,2026-10,6,9101008,Plano de telefonia móvel,Comunicação,1.64,12.7
+82,2020-01,2026-10,7,9101002,Plano de telefonia fixa,Comunicação,0.26,13.6
+82,2020-01,2026-10,8,5101001,Ônibus urbano,Transportes,1.35,17.9
+82,2020-01,2026-10,9,3202001,Televisor,Artigos de residência,0.44,18.9
+82,2020-01,2026-10,10,9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,1.7,21.1

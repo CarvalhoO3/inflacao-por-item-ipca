@@ -1,0 +1,89 @@
+﻿regiao,janela_meses,inicio,fim,codigo,categoria,nivel,peso_inicio_pct,acumulado_pct,ipca_geral_pct,diferenca_pp,contribuicao_pp
+Brasil,12,2025-11,2026-10,1,Alimentação e bebidas,grupo,21.47,5.7,4.6,1.1,1.23
+Brasil,12,2025-11,2026-10,11,Alimentação no domicílio,subgrupo,15.41,5.7,4.6,1.1,0.88
+Brasil,12,2025-11,2026-10,12,Alimentação fora do domicílio,subgrupo,6.06,5.7,4.6,1.1,0.34
+Brasil,12,2025-11,2026-10,2,Habitação,grupo,15.48,4.0,4.6,-0.6,0.62
+Brasil,12,2025-11,2026-10,3,Artigos de residência,grupo,3.53,2.9,4.6,-1.7,0.1
+Brasil,12,2025-11,2026-10,4,Vestuário,grupo,4.68,3.2,4.6,-1.4,0.15
+Brasil,12,2025-11,2026-10,5,Transportes,grupo,20.3,3.2,4.6,-1.4,0.65
+Brasil,12,2025-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.63,5.4,4.6,0.8,0.74
+Brasil,12,2025-11,2026-10,7,Despesas pessoais,grupo,10.26,5.8,4.6,1.2,0.6
+Brasil,12,2025-11,2026-10,8,Educação,grupo,6.08,6.0,4.6,1.3,0.36
+Brasil,12,2025-11,2026-10,9,Comunicação,grupo,4.57,3.7,4.6,-1.0,0.17
+Brasil,24,2024-11,2026-10,1,Alimentação e bebidas,grupo,21.31,11.5,9.5,2.0,2.46
+Brasil,24,2024-11,2026-10,11,Alimentação no domicílio,subgrupo,15.43,10.5,9.5,1.0,1.62
+Brasil,24,2024-11,2026-10,12,Alimentação fora do domicílio,subgrupo,5.87,14.2,9.5,4.7,0.83
+Brasil,24,2024-11,2026-10,2,Habitação,grupo,15.53,8.6,9.5,-1.0,1.33
+Brasil,24,2024-11,2026-10,3,Artigos de residência,grupo,3.68,3.3,9.5,-6.2,0.12
+Brasil,24,2024-11,2026-10,4,Vestuário,grupo,4.67,8.4,9.5,-1.1,0.39
+Brasil,24,2024-11,2026-10,5,Transportes,grupo,20.49,7.0,9.5,-2.5,1.44
+Brasil,24,2024-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.54,11.1,9.5,1.6,1.51
+Brasil,24,2024-11,2026-10,7,Despesas pessoais,grupo,10.05,13.0,9.5,3.5,1.31
+Brasil,24,2024-11,2026-10,8,Educação,grupo,5.99,12.5,9.5,3.0,0.75
+Brasil,24,2024-11,2026-10,9,Comunicação,grupo,4.74,4.6,9.5,-4.9,0.22
+Brasil,36,2023-11,2026-10,1,Alimentação e bebidas,grupo,20.93,18.9,14.7,4.2,3.96
+Brasil,36,2023-11,2026-10,11,Alimentação no domicílio,subgrupo,15.07,18.5,14.7,3.8,2.8
+Brasil,36,2023-11,2026-10,12,Alimentação fora do domicílio,subgrupo,5.86,19.9,14.7,5.2,1.17
+Brasil,36,2023-11,2026-10,2,Habitação,grupo,15.33,15.2,14.7,0.5,2.33
+Brasil,36,2023-11,2026-10,3,Artigos de residência,grupo,3.81,4.7,14.7,-10.1,0.18
+Brasil,36,2023-11,2026-10,4,Vestuário,grupo,4.79,10.7,14.7,-4.0,0.51
+Brasil,36,2023-11,2026-10,5,Transportes,grupo,20.94,9.7,14.7,-5.1,2.03
+Brasil,36,2023-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.35,18.0,14.7,3.3,2.41
+Brasil,36,2023-11,2026-10,7,Despesas pessoais,grupo,10.12,17.7,14.7,2.9,1.79
+Brasil,36,2023-11,2026-10,8,Educação,grupo,5.88,20.3,14.7,5.6,1.19
+Brasil,36,2023-11,2026-10,9,Comunicação,grupo,4.86,6.9,14.7,-7.9,0.33
+Brasil,82,2020-01,2026-10,1,Alimentação e bebidas,grupo,19.35,62.4,44.9,17.5,12.07
+Brasil,82,2020-01,2026-10,11,Alimentação no domicílio,subgrupo,13.48,67.2,44.9,22.4,9.06
+Brasil,82,2020-01,2026-10,12,Alimentação fora do domicílio,subgrupo,5.87,51.1,44.9,6.3,3.0
+Brasil,82,2020-01,2026-10,2,Habitação,grupo,15.59,43.0,44.9,-1.8,6.71
+Brasil,82,2020-01,2026-10,3,Artigos de residência,grupo,3.75,34.1,44.9,-10.8,1.28
+Brasil,82,2020-01,2026-10,4,Vestuário,grupo,4.58,46.2,44.9,1.3,2.11
+Brasil,82,2020-01,2026-10,5,Transportes,grupo,20.6,40.8,44.9,-4.1,8.4
+Brasil,82,2020-01,2026-10,6,Saúde e cuidados pessoais,grupo,13.53,46.9,44.9,2.0,6.34
+Brasil,82,2020-01,2026-10,7,Despesas pessoais,grupo,10.73,40.0,44.9,-4.9,4.29
+Brasil,82,2020-01,2026-10,8,Educação,grupo,6.15,45.2,44.9,0.4,2.78
+Brasil,82,2020-01,2026-10,9,Comunicação,grupo,5.71,14.6,44.9,-30.2,0.84
+RM São Paulo,12,2025-11,2026-10,1,Alimentação e bebidas,grupo,20.64,6.3,4.9,1.3,1.29
+RM São Paulo,12,2025-11,2026-10,11,Alimentação no domicílio,subgrupo,14.26,6.4,4.9,1.5,0.92
+RM São Paulo,12,2025-11,2026-10,12,Alimentação fora do domicílio,subgrupo,6.38,5.9,4.9,0.9,0.37
+RM São Paulo,12,2025-11,2026-10,2,Habitação,grupo,16.53,3.7,4.9,-1.3,0.61
+RM São Paulo,12,2025-11,2026-10,3,Artigos de residência,grupo,3.36,3.5,4.9,-1.4,0.12
+RM São Paulo,12,2025-11,2026-10,4,Vestuário,grupo,4.06,2.9,4.9,-2.0,0.12
+RM São Paulo,12,2025-11,2026-10,5,Transportes,grupo,19.53,4.0,4.9,-0.9,0.78
+RM São Paulo,12,2025-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.21,6.3,4.9,1.4,0.83
+RM São Paulo,12,2025-11,2026-10,7,Despesas pessoais,grupo,11.12,5.6,4.9,0.6,0.62
+RM São Paulo,12,2025-11,2026-10,8,Educação,grupo,6.98,6.3,4.9,1.4,0.44
+RM São Paulo,12,2025-11,2026-10,9,Comunicação,grupo,4.56,3.0,4.9,-2.0,0.13
+RM São Paulo,24,2024-11,2026-10,1,Alimentação e bebidas,grupo,20.42,12.9,10.4,2.6,2.64
+RM São Paulo,24,2024-11,2026-10,11,Alimentação no domicílio,subgrupo,14.2,12.4,10.4,2.0,1.76
+RM São Paulo,24,2024-11,2026-10,12,Alimentação fora do domicílio,subgrupo,6.22,14.1,10.4,3.7,0.88
+RM São Paulo,24,2024-11,2026-10,2,Habitação,grupo,16.53,9.0,10.4,-1.4,1.49
+RM São Paulo,24,2024-11,2026-10,3,Artigos de residência,grupo,3.52,4.0,10.4,-6.4,0.14
+RM São Paulo,24,2024-11,2026-10,4,Vestuário,grupo,4.07,7.9,10.4,-2.4,0.32
+RM São Paulo,24,2024-11,2026-10,5,Transportes,grupo,19.69,8.5,10.4,-1.9,1.67
+RM São Paulo,24,2024-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.22,11.8,10.4,1.4,1.56
+RM São Paulo,24,2024-11,2026-10,7,Despesas pessoais,grupo,10.91,13.2,10.4,2.8,1.44
+RM São Paulo,24,2024-11,2026-10,8,Educação,grupo,6.89,13.3,10.4,2.9,0.92
+RM São Paulo,24,2024-11,2026-10,9,Comunicação,grupo,4.75,4.0,10.4,-6.4,0.19
+RM São Paulo,36,2023-11,2026-10,1,Alimentação e bebidas,grupo,19.95,21.5,15.9,5.5,4.29
+RM São Paulo,36,2023-11,2026-10,11,Alimentação no domicílio,subgrupo,13.73,22.1,15.9,6.2,3.04
+RM São Paulo,36,2023-11,2026-10,12,Alimentação fora do domicílio,subgrupo,6.23,19.8,15.9,3.9,1.23
+RM São Paulo,36,2023-11,2026-10,2,Habitação,grupo,16.38,15.5,15.9,-0.4,2.55
+RM São Paulo,36,2023-11,2026-10,3,Artigos de residência,grupo,3.64,5.6,15.9,-10.3,0.21
+RM São Paulo,36,2023-11,2026-10,4,Vestuário,grupo,4.2,9.8,15.9,-6.2,0.41
+RM São Paulo,36,2023-11,2026-10,5,Transportes,grupo,20.11,11.6,15.9,-4.4,2.33
+RM São Paulo,36,2023-11,2026-10,6,Saúde e cuidados pessoais,grupo,13.01,19.3,15.9,3.4,2.51
+RM São Paulo,36,2023-11,2026-10,7,Despesas pessoais,grupo,11.08,17.1,15.9,1.1,1.89
+RM São Paulo,36,2023-11,2026-10,8,Educação,grupo,6.74,21.8,15.9,5.8,1.47
+RM São Paulo,36,2023-11,2026-10,9,Comunicação,grupo,4.89,6.0,15.9,-9.9,0.3
+RM São Paulo,82,2020-01,2026-10,1,Alimentação e bebidas,grupo,18.4,67.1,47.0,20.1,12.35
+RM São Paulo,82,2020-01,2026-10,11,Alimentação no domicílio,subgrupo,12.12,75.4,47.0,28.5,9.14
+RM São Paulo,82,2020-01,2026-10,12,Alimentação fora do domicílio,subgrupo,6.28,50.6,47.0,3.6,3.18
+RM São Paulo,82,2020-01,2026-10,2,Habitação,grupo,16.49,45.6,47.0,-1.4,7.51
+RM São Paulo,82,2020-01,2026-10,3,Artigos de residência,grupo,3.49,40.0,47.0,-7.0,1.39
+RM São Paulo,82,2020-01,2026-10,4,Vestuário,grupo,3.93,49.0,47.0,2.0,1.92
+RM São Paulo,82,2020-01,2026-10,5,Transportes,grupo,20.0,42.3,47.0,-4.7,8.45
+RM São Paulo,82,2020-01,2026-10,6,Saúde e cuidados pessoais,grupo,13.22,48.9,47.0,2.0,6.47
+RM São Paulo,82,2020-01,2026-10,7,Despesas pessoais,grupo,11.68,40.9,47.0,-6.1,4.78
+RM São Paulo,82,2020-01,2026-10,8,Educação,grupo,7.09,46.6,47.0,-0.4,3.31
+RM São Paulo,82,2020-01,2026-10,9,Comunicação,grupo,5.71,15.2,47.0,-31.8,0.87

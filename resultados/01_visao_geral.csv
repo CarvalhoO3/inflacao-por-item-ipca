@@ -1,0 +1,9 @@
+﻿regiao,janela_meses,inicio,fim,ipca_acumulado_pct,subitens,subitens_acima_geral,peso_acima_geral_pct,subitens_em_queda,soma_contribuicoes_pp
+Brasil,12,2025-11,2026-10,4.63,377,168,49.1,78,4.62
+Brasil,24,2024-11,2026-10,9.53,377,168,45.1,60,9.53
+Brasil,36,2023-11,2026-10,14.74,377,162,53.6,47,14.73
+Brasil,82,2020-01,2026-10,44.85,377,200,42.1,5,44.81
+RM São Paulo,12,2025-11,2026-10,4.93,243,115,51.0,52,4.94
+RM São Paulo,24,2024-11,2026-10,10.36,243,114,44.6,34,10.37
+RM São Paulo,36,2023-11,2026-10,15.93,243,114,45.6,28,15.95
+RM São Paulo,82,2020-01,2026-10,46.98,243,129,44.5,5,47.04

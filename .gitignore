@@ -1,0 +1,9 @@
+# respostas da API do SIDRA e o banco SQLite montado a partir delas (grandes)
+dados/
+__pycache__/
+.venv/
+*.sqlite
+linkedin.txt
+linkedin-imagem.png
+prints-v2/
+.playwright-mcp/

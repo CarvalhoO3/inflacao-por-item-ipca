@@ -1,0 +1,2263 @@
+﻿codigo,subitem,grupo,ano,meses,peso_janeiro_pct,variacao_ano_pct
+1101002,Arroz,Alimentação e bebidas,2020,12,0.4753,75.99
+1101002,Arroz,Alimentação e bebidas,2021,12,0.7995,-16.88
+1101002,Arroz,Alimentação e bebidas,2022,12,0.6042,5.99
+1101002,Arroz,Alimentação e bebidas,2023,12,0.6053,24.54
+1101002,Arroz,Alimentação e bebidas,2024,12,0.7214,8.24
+1101002,Arroz,Alimentação e bebidas,2025,12,0.7437,-26.55
+1101051,Feijão - mulatinho,Alimentação e bebidas,2020,12,0.0116,31.24
+1101051,Feijão - mulatinho,Alimentação e bebidas,2021,12,0.0145,7.36
+1101051,Feijão - mulatinho,Alimentação e bebidas,2022,12,0.0141,6.03
+1101051,Feijão - mulatinho,Alimentação e bebidas,2023,12,0.0141,-1.58
+1101051,Feijão - mulatinho,Alimentação e bebidas,2024,12,0.0134,-1.05
+1101051,Feijão - mulatinho,Alimentação e bebidas,2025,12,0.0127,-2.48
+1101052,Feijão - preto,Alimentação e bebidas,2020,12,0.0486,45.38
+1101052,Feijão - preto,Alimentação e bebidas,2021,12,0.0679,-3.17
+1101052,Feijão - preto,Alimentação e bebidas,2022,12,0.0598,-6.01
+1101052,Feijão - preto,Alimentação e bebidas,2023,12,0.0532,13.2
+1101052,Feijão - preto,Alimentação e bebidas,2024,12,0.0577,-1.52
+1101052,Feijão - preto,Alimentação e bebidas,2025,12,0.0544,-32.38
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2020,12,0.0121,68.05
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2021,12,0.0192,10.61
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2022,12,0.0192,-0.63
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2023,12,0.018,8.02
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2024,12,0.0186,12.47
+1101053,Feijão - macáçar (fradinho),Alimentação e bebidas,2025,12,0.0196,-14.42
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2020,12,0.135,16.21
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2021,12,0.15,-8.12
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2022,12,0.1256,27.77
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2023,12,0.1514,-13.78
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2024,12,0.1248,-8.58
+1101073,Feijão - carioca (rajado),Alimentação e bebidas,2025,12,0.1086,-4.21
+1101079,Milho (em grão),Alimentação e bebidas,2020,12,0.01,13.55
+1101079,Milho (em grão),Alimentação e bebidas,2021,12,0.0109,18.61
+1101079,Milho (em grão),Alimentação e bebidas,2022,12,0.0116,35.23
+1101079,Milho (em grão),Alimentação e bebidas,2023,12,0.015,1.53
+1101079,Milho (em grão),Alimentação e bebidas,2024,12,0.0146,-1.66
+1101079,Milho (em grão),Alimentação e bebidas,2025,12,0.0138,-2.26
+1102001,Farinha de arroz,Alimentação e bebidas,2020,12,0.0028,5.93
+1102001,Farinha de arroz,Alimentação e bebidas,2021,12,0.0028,-6.23
+1102001,Farinha de arroz,Alimentação e bebidas,2022,12,0.0023,24.14
+1102001,Farinha de arroz,Alimentação e bebidas,2023,12,0.0027,2.51
+1102001,Farinha de arroz,Alimentação e bebidas,2024,12,0.0027,8.51
+1102001,Farinha de arroz,Alimentação e bebidas,2025,12,0.0028,5.41
+1102006,Macarrão,Alimentação e bebidas,2020,12,0.1467,2.28
+1102006,Macarrão,Alimentação e bebidas,2021,12,0.1434,12.46
+1102006,Macarrão,Alimentação e bebidas,2022,12,0.1465,20.23
+1102006,Macarrão,Alimentação e bebidas,2023,12,0.1666,-2.34
+1102006,Macarrão,Alimentação e bebidas,2024,12,0.1556,-0.15
+1102006,Macarrão,Alimentação e bebidas,2025,12,0.1484,-0.15
+1102008,Fubá de milho,Alimentação e bebidas,2020,12,0.0079,10.78
+1102008,Fubá de milho,Alimentação e bebidas,2021,12,0.0083,32.81
+1102008,Fubá de milho,Alimentação e bebidas,2022,12,0.01,4.92
+1102008,Fubá de milho,Alimentação e bebidas,2023,12,0.0099,-6.93
+1102008,Fubá de milho,Alimentação e bebidas,2024,12,0.0089,-3.37
+1102008,Fubá de milho,Alimentação e bebidas,2025,12,0.0082,-2.42
+1102010,Flocos de milho,Alimentação e bebidas,2020,12,0.0102,2.6
+1102010,Flocos de milho,Alimentação e bebidas,2021,12,0.0099,2.38
+1102010,Flocos de milho,Alimentação e bebidas,2022,12,0.0092,17.06
+1102010,Flocos de milho,Alimentação e bebidas,2023,12,0.0102,-2.09
+1102010,Flocos de milho,Alimentação e bebidas,2024,12,0.0096,0.99
+1102010,Flocos de milho,Alimentação e bebidas,2025,12,0.0093,4.33
+1102012,Farinha de trigo,Alimentação e bebidas,2020,12,0.0459,14.97
+1102012,Farinha de trigo,Alimentação e bebidas,2021,12,0.0505,14.51
+1102012,Farinha de trigo,Alimentação e bebidas,2022,12,0.0523,31.0
+1102012,Farinha de trigo,Alimentação e bebidas,2023,12,0.0651,-9.14
+1102012,Farinha de trigo,Alimentação e bebidas,2024,12,0.0565,-2.75
+1102012,Farinha de trigo,Alimentação e bebidas,2025,12,0.0522,-0.24
+1102023,Farinha de mandioca,Alimentação e bebidas,2020,12,0.0923,11.51
+1102023,Farinha de mandioca,Alimentação e bebidas,2021,12,0.0982,6.13
+1102023,Farinha de mandioca,Alimentação e bebidas,2022,12,0.0952,38.57
+1102023,Farinha de mandioca,Alimentação e bebidas,2023,12,0.1245,5.02
+1102023,Farinha de mandioca,Alimentação e bebidas,2024,12,0.1253,-1.77
+1102023,Farinha de mandioca,Alimentação e bebidas,2025,12,0.1175,-1.35
+1102029,Massa semipreparada,Alimentação e bebidas,2020,12,0.1166,7.62
+1102029,Massa semipreparada,Alimentação e bebidas,2021,12,0.1202,10.87
+1102029,Massa semipreparada,Alimentação e bebidas,2022,12,0.121,10.69
+1102029,Massa semipreparada,Alimentação e bebidas,2023,12,0.1268,4.65
+1102029,Massa semipreparada,Alimentação e bebidas,2024,12,0.1268,1.43
+1102029,Massa semipreparada,Alimentação e bebidas,2025,12,0.1228,5.29
+1102061,Macarrão instantâneo,Alimentação e bebidas,2020,12,0.0271,6.42
+1102061,Macarrão instantâneo,Alimentação e bebidas,2021,12,0.0276,6.81
+1102061,Macarrão instantâneo,Alimentação e bebidas,2022,12,0.0268,27.15
+1102061,Macarrão instantâneo,Alimentação e bebidas,2023,12,0.0321,6.47
+1102061,Macarrão instantâneo,Alimentação e bebidas,2024,12,0.0326,6.72
+1102061,Macarrão instantâneo,Alimentação e bebidas,2025,12,0.0332,-0.94
+1103002,Batata-doce,Alimentação e bebidas,2020,12,0.0207,48.11
+1103002,Batata-doce,Alimentação e bebidas,2021,12,0.0294,18.4
+1103002,Batata-doce,Alimentação e bebidas,2022,12,0.0317,2.79
+1103002,Batata-doce,Alimentação e bebidas,2023,12,0.0306,13.03
+1103002,Batata-doce,Alimentação e bebidas,2024,12,0.0331,4.96
+1103002,Batata-doce,Alimentação e bebidas,2025,12,0.0332,10.91
+1103003,Batata-inglesa,Alimentação e bebidas,2020,12,0.1462,67.25
+1103003,Batata-inglesa,Alimentação e bebidas,2021,12,0.2338,-22.81
+1103003,Batata-inglesa,Alimentação e bebidas,2022,12,0.1639,51.92
+1103003,Batata-inglesa,Alimentação e bebidas,2023,12,0.2357,4.19
+1103003,Batata-inglesa,Alimentação e bebidas,2024,12,0.2347,-12.54
+1103003,Batata-inglesa,Alimentação e bebidas,2025,12,0.1957,-13.65
+1103004,Inhame,Alimentação e bebidas,2020,12,0.0019,-1.77
+1103004,Inhame,Alimentação e bebidas,2021,12,0.0018,-5.25
+1103004,Inhame,Alimentação e bebidas,2022,12,0.0015,62.94
+1103004,Inhame,Alimentação e bebidas,2023,12,0.0023,4.89
+1103004,Inhame,Alimentação e bebidas,2024,12,0.0024,21.39
+1103004,Inhame,Alimentação e bebidas,2025,12,0.0027,-18.66
+1103005,Mandioca (aipim),Alimentação e bebidas,2020,12,0.0135,22.21
+1103005,Mandioca (aipim),Alimentação e bebidas,2021,12,0.0157,48.1
+1103005,Mandioca (aipim),Alimentação e bebidas,2022,12,0.0212,5.47
+1103005,Mandioca (aipim),Alimentação e bebidas,2023,12,0.0212,-7.37
+1103005,Mandioca (aipim),Alimentação e bebidas,2024,12,0.0188,10.51
+1103005,Mandioca (aipim),Alimentação e bebidas,2025,12,0.0198,13.01
+1103020,Abobrinha,Alimentação e bebidas,2020,12,0.0062,34.58
+1103020,Abobrinha,Alimentação e bebidas,2021,12,0.008,18.77
+1103020,Abobrinha,Alimentação e bebidas,2022,12,0.0086,-10.56
+1103020,Abobrinha,Alimentação e bebidas,2023,12,0.0072,44.91
+1103020,Abobrinha,Alimentação e bebidas,2024,12,0.01,-15.4
+1103020,Abobrinha,Alimentação e bebidas,2025,12,0.0081,10.27
+1103025,Pepino,Alimentação e bebidas,2020,12,0.0026,0.37
+1103025,Pepino,Alimentação e bebidas,2021,12,0.0025,26.11
+1103025,Pepino,Alimentação e bebidas,2022,12,0.0028,20.14
+1103025,Pepino,Alimentação e bebidas,2023,12,0.0032,54.44
+1103025,Pepino,Alimentação e bebidas,2024,12,0.0047,-46.77
+1103025,Pepino,Alimentação e bebidas,2025,12,0.0024,5.09
+1103026,Pimentão,Alimentação e bebidas,2020,12,0.0134,34.18
+1103026,Pimentão,Alimentação e bebidas,2021,12,0.0173,39.16
+1103026,Pimentão,Alimentação e bebidas,2022,12,0.0219,14.81
+1103026,Pimentão,Alimentação e bebidas,2023,12,0.0236,3.25
+1103026,Pimentão,Alimentação e bebidas,2024,12,0.0232,-11.54
+1103026,Pimentão,Alimentação e bebidas,2025,12,0.0196,30.93
+1103028,Tomate,Alimentação e bebidas,2020,12,0.1798,52.75
+1103028,Tomate,Alimentação e bebidas,2021,12,0.2625,18.6
+1103028,Tomate,Alimentação e bebidas,2022,12,0.2829,11.87
+1103028,Tomate,Alimentação e bebidas,2023,12,0.2993,-2.9
+1103028,Tomate,Alimentação e bebidas,2024,12,0.2779,-25.87
+1103028,Tomate,Alimentação e bebidas,2025,12,0.1964,4.39
+1103043,Cebola,Alimentação e bebidas,2020,12,0.1027,14.48
+1103043,Cebola,Alimentação e bebidas,2021,12,0.1123,18.3
+1103043,Cebola,Alimentação e bebidas,2022,12,0.1206,130.13
+1103043,Cebola,Alimentação e bebidas,2023,12,0.2628,-25.33
+1103043,Cebola,Alimentação e bebidas,2024,12,0.1879,-35.31
+1103043,Cebola,Alimentação e bebidas,2025,12,0.116,3.14
+1103044,Cenoura,Alimentação e bebidas,2020,12,0.041,45.98
+1103044,Cenoura,Alimentação e bebidas,2021,12,0.0573,-4.75
+1103044,Cenoura,Alimentação e bebidas,2022,12,0.0496,2.53
+1103044,Cenoura,Alimentação e bebidas,2023,12,0.0481,40.17
+1103044,Cenoura,Alimentação e bebidas,2024,12,0.0644,-17.9
+1103044,Cenoura,Alimentação e bebidas,2025,12,0.0505,2.93
+1104003,Açúcar refinado,Alimentação e bebidas,2020,12,0.088,12.08
+1104003,Açúcar refinado,Alimentação e bebidas,2021,12,0.0944,47.87
+1104003,Açúcar refinado,Alimentação e bebidas,2022,12,0.1273,-2.32
+1104003,Açúcar refinado,Alimentação e bebidas,2023,12,0.1171,11.2
+1104003,Açúcar refinado,Alimentação e bebidas,2024,12,0.1245,-0.41
+1104003,Açúcar refinado,Alimentação e bebidas,2025,12,0.1183,-1.55
+1104004,Açúcar cristal,Alimentação e bebidas,2020,12,0.0927,25.23
+1104004,Açúcar cristal,Alimentação e bebidas,2021,12,0.1108,37.56
+1104004,Açúcar cristal,Alimentação e bebidas,2022,12,0.1381,0.91
+1104004,Açúcar cristal,Alimentação e bebidas,2023,12,0.1324,6.17
+1104004,Açúcar cristal,Alimentação e bebidas,2024,12,0.1346,0.34
+1104004,Açúcar cristal,Alimentação e bebidas,2025,12,0.1283,-9.38
+1104018,Balas,Alimentação e bebidas,2020,12,0.017,-3.12
+1104018,Balas,Alimentação e bebidas,2021,12,0.0158,7.9
+1104018,Balas,Alimentação e bebidas,2022,12,0.0153,8.62
+1104018,Balas,Alimentação e bebidas,2023,12,0.0159,7.12
+1104018,Balas,Alimentação e bebidas,2024,12,0.0163,5.31
+1104018,Balas,Alimentação e bebidas,2025,12,0.0165,8.48
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2020,12,0.1816,6.52
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2021,12,0.1853,7.11
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2022,12,0.1802,13.56
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2023,12,0.1934,3.04
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2024,12,0.1903,11.99
+1104023,Chocolate em barra e bombom,Alimentação e bebidas,2025,12,0.2033,27.12
+1104032,Sorvete,Alimentação e bebidas,2020,12,0.1316,11.87
+1104032,Sorvete,Alimentação e bebidas,2021,12,0.1409,7.89
+1104032,Sorvete,Alimentação e bebidas,2022,12,0.1382,20.1
+1104032,Sorvete,Alimentação e bebidas,2023,12,0.1569,11.25
+1104032,Sorvete,Alimentação e bebidas,2024,12,0.1667,4.45
+1104032,Sorvete,Alimentação e bebidas,2025,12,0.1661,3.84
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2020,12,0.1062,6.86
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2021,12,0.1085,7.96
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2022,12,0.1065,22.4
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2023,12,0.1232,6.11
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2024,12,0.1248,9.02
+1104052,Chocolate e achocolatado em pó,Alimentação e bebidas,2025,12,0.1298,21.08
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2020,12,0.0014,12.95
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2021,12,0.0015,1.78
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2022,12,0.0014,24.52
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2023,12,0.0017,-22.53
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2024,12,0.0013,3.26
+1104060,Doce de frutas em pasta,Alimentação e bebidas,2025,12,0.0012,-1.31
+1104067,Açúcar demerara,Alimentação e bebidas,2020,12,0.0005,0.08
+1104067,Açúcar demerara,Alimentação e bebidas,2021,12,0.0004,28.07
+1104067,Açúcar demerara,Alimentação e bebidas,2022,12,0.0005,15.29
+1104067,Açúcar demerara,Alimentação e bebidas,2023,12,0.0006,9.06
+1104067,Açúcar demerara,Alimentação e bebidas,2024,12,0.0006,17.64
+1104067,Açúcar demerara,Alimentação e bebidas,2025,12,0.0007,-9.31
+1105001,Alface,Alimentação e bebidas,2020,12,0.0803,26.42
+1105001,Alface,Alimentação e bebidas,2021,12,0.0972,10.05
+1105001,Alface,Alimentação e bebidas,2022,12,0.0972,16.37
+1105001,Alface,Alimentação e bebidas,2023,12,0.107,30.81
+1105001,Alface,Alimentação e bebidas,2024,12,0.1336,0.39
+1105001,Alface,Alimentação e bebidas,2025,12,0.1279,-5.04
+1105004,Coentro,Alimentação e bebidas,2020,12,0.0076,24.17
+1105004,Coentro,Alimentação e bebidas,2021,12,0.009,-0.01
+1105004,Coentro,Alimentação e bebidas,2022,12,0.0081,7.12
+1105004,Coentro,Alimentação e bebidas,2023,12,0.0082,1.35
+1105004,Coentro,Alimentação e bebidas,2024,12,0.008,3.6
+1105004,Coentro,Alimentação e bebidas,2025,12,0.0079,17.97
+1105005,Couve,Alimentação e bebidas,2020,12,0.0147,6.87
+1105005,Couve,Alimentação e bebidas,2021,12,0.0151,8.23
+1105005,Couve,Alimentação e bebidas,2022,12,0.0149,11.21
+1105005,Couve,Alimentação e bebidas,2023,12,0.0156,20.84
+1105005,Couve,Alimentação e bebidas,2024,12,0.018,4.41
+1105005,Couve,Alimentação e bebidas,2025,12,0.0179,-3.28
+1105006,Couve-flor,Alimentação e bebidas,2020,12,0.0028,1.03
+1105006,Couve-flor,Alimentação e bebidas,2021,12,0.0028,8.85
+1105006,Couve-flor,Alimentação e bebidas,2022,12,0.0028,11.23
+1105006,Couve-flor,Alimentação e bebidas,2023,12,0.0029,24.11
+1105006,Couve-flor,Alimentação e bebidas,2024,12,0.0034,3.08
+1105006,Couve-flor,Alimentação e bebidas,2025,12,0.0034,-3.4
+1105010,Repolho,Alimentação e bebidas,2020,12,0.0131,46.44
+1105010,Repolho,Alimentação e bebidas,2021,12,0.0184,-2.63
+1105010,Repolho,Alimentação e bebidas,2022,12,0.0162,4.24
+1105010,Repolho,Alimentação e bebidas,2023,12,0.016,39.83
+1105010,Repolho,Alimentação e bebidas,2024,12,0.0214,-12.95
+1105010,Repolho,Alimentação e bebidas,2025,12,0.0178,2.01
+1105012,Cheiro-verde,Alimentação e bebidas,2020,12,0.0387,10.79
+1105012,Cheiro-verde,Alimentação e bebidas,2021,12,0.041,7.41
+1105012,Cheiro-verde,Alimentação e bebidas,2022,12,0.04,15.17
+1105012,Cheiro-verde,Alimentação e bebidas,2023,12,0.0436,14.22
+1105012,Cheiro-verde,Alimentação e bebidas,2024,12,0.0476,9.03
+1105012,Cheiro-verde,Alimentação e bebidas,2025,12,0.0495,2.89
+1105019,Brócolis,Alimentação e bebidas,2020,12,0.0237,16.78
+1105019,Brócolis,Alimentação e bebidas,2021,12,0.0265,8.61
+1105019,Brócolis,Alimentação e bebidas,2022,12,0.0262,10.23
+1105019,Brócolis,Alimentação e bebidas,2023,12,0.0273,26.85
+1105019,Brócolis,Alimentação e bebidas,2024,12,0.033,-1.48
+1105019,Brócolis,Alimentação e bebidas,2025,12,0.0311,-3.86
+1106001,Banana-da-terra,Alimentação e bebidas,2020,12,0.0185,-2.96
+1106001,Banana-da-terra,Alimentação e bebidas,2021,12,0.0172,2.21
+1106001,Banana-da-terra,Alimentação e bebidas,2022,12,0.0158,14.85
+1106001,Banana-da-terra,Alimentação e bebidas,2023,12,0.0172,25.25
+1106001,Banana-da-terra,Alimentação e bebidas,2024,12,0.0206,-6.42
+1106001,Banana-da-terra,Alimentação e bebidas,2025,12,0.0184,5.19
+1106003,Abacaxi,Alimentação e bebidas,2020,12,0.0177,7.72
+1106003,Abacaxi,Alimentação e bebidas,2021,12,0.0183,2.41
+1106003,Abacaxi,Alimentação e bebidas,2022,12,0.017,7.21
+1106003,Abacaxi,Alimentação e bebidas,2023,12,0.0173,30.81
+1106003,Abacaxi,Alimentação e bebidas,2024,12,0.0217,11.29
+1106003,Abacaxi,Alimentação e bebidas,2025,12,0.0231,-3.99
+1106004,Abacate,Alimentação e bebidas,2020,12,0.0017,-0.31
+1106004,Abacate,Alimentação e bebidas,2021,12,0.0017,1.09
+1106004,Abacate,Alimentação e bebidas,2022,12,0.0015,-12.36
+1106004,Abacate,Alimentação e bebidas,2023,12,0.0013,-22.7
+1106004,Abacate,Alimentação e bebidas,2024,12,0.0009,174.63
+1106004,Abacate,Alimentação e bebidas,2025,12,0.0025,-42.04
+1106005,Banana - d'água,Alimentação e bebidas,2020,12,0.0953,39.29
+1106005,Banana - d'água,Alimentação e bebidas,2021,12,0.1271,-13.36
+1106005,Banana - d'água,Alimentação e bebidas,2022,12,0.0999,29.08
+1106005,Banana - d'água,Alimentação e bebidas,2023,12,0.1218,-1.63
+1106005,Banana - d'água,Alimentação e bebidas,2024,12,0.1144,9.14
+1106005,Banana - d'água,Alimentação e bebidas,2025,12,0.119,4.6
+1106006,Banana - maçã,Alimentação e bebidas,2020,12,0.004,38.57
+1106006,Banana - maçã,Alimentação e bebidas,2021,12,0.0052,21.65
+1106006,Banana - maçã,Alimentação e bebidas,2022,12,0.0058,28.27
+1106006,Banana - maçã,Alimentação e bebidas,2023,12,0.007,-0.99
+1106006,Banana - maçã,Alimentação e bebidas,2024,12,0.0067,16.95
+1106006,Banana - maçã,Alimentação e bebidas,2025,12,0.0074,-1.43
+1106008,Banana - prata,Alimentação e bebidas,2020,12,0.1488,24.8
+1106008,Banana - prata,Alimentação e bebidas,2021,12,0.1774,13.86
+1106008,Banana - prata,Alimentação e bebidas,2022,12,0.1838,23.6
+1106008,Banana - prata,Alimentação e bebidas,2023,12,0.2148,4.09
+1106008,Banana - prata,Alimentação e bebidas,2024,12,0.2139,1.69
+1106008,Banana - prata,Alimentação e bebidas,2025,12,0.2072,7.55
+1106011,Laranja - baía,Alimentação e bebidas,2020,12,0.0041,44.26
+1106011,Laranja - baía,Alimentação e bebidas,2021,12,0.0057,-3.43
+1106011,Laranja - baía,Alimentação e bebidas,2022,12,0.005,24.62
+1106011,Laranja - baía,Alimentação e bebidas,2023,12,0.006,6.51
+1106011,Laranja - baía,Alimentação e bebidas,2024,12,0.0061,13.19
+1106011,Laranja - baía,Alimentação e bebidas,2025,12,0.0066,0.33
+1106012,Laranja - lima,Alimentação e bebidas,2020,12,0.0047,53.11
+1106012,Laranja - lima,Alimentação e bebidas,2021,12,0.0068,-1.36
+1106012,Laranja - lima,Alimentação e bebidas,2022,12,0.0061,0.54
+1106012,Laranja - lima,Alimentação e bebidas,2023,12,0.0059,19.63
+1106012,Laranja - lima,Alimentação e bebidas,2024,12,0.0067,91.03
+1106012,Laranja - lima,Alimentação e bebidas,2025,12,0.012,-25.46
+1106015,Limão,Alimentação e bebidas,2020,12,0.0265,-14.01
+1106015,Limão,Alimentação e bebidas,2021,12,0.0218,12.68
+1106015,Limão,Alimentação e bebidas,2022,12,0.0225,27.03
+1106015,Limão,Alimentação e bebidas,2023,12,0.0268,-15.99
+1106015,Limão,Alimentação e bebidas,2024,12,0.0215,28.31
+1106015,Limão,Alimentação e bebidas,2025,12,0.0263,-19.22
+1106017,Maçã,Alimentação e bebidas,2020,12,0.1344,42.75
+1106017,Maçã,Alimentação e bebidas,2021,12,0.1835,-23.74
+1106017,Maçã,Alimentação e bebidas,2022,12,0.1271,52.03
+1106017,Maçã,Alimentação e bebidas,2023,12,0.1829,2.01
+1106017,Maçã,Alimentação e bebidas,2024,12,0.1783,11.41
+1106017,Maçã,Alimentação e bebidas,2025,12,0.1897,0.95
+1106018,Mamão,Alimentação e bebidas,2020,12,0.0751,32.86
+1106018,Mamão,Alimentação e bebidas,2021,12,0.0956,36.0
+1106018,Mamão,Alimentação e bebidas,2022,12,0.118,26.71
+1106018,Mamão,Alimentação e bebidas,2023,12,0.1414,-8.07
+1106018,Mamão,Alimentação e bebidas,2024,12,0.1242,-1.85
+1106018,Mamão,Alimentação e bebidas,2025,12,0.1163,14.24
+1106019,Manga,Alimentação e bebidas,2020,12,0.0472,6.19
+1106019,Manga,Alimentação e bebidas,2021,12,0.048,22.38
+1106019,Manga,Alimentação e bebidas,2022,12,0.0534,1.72
+1106019,Manga,Alimentação e bebidas,2023,12,0.0513,30.04
+1106019,Manga,Alimentação e bebidas,2024,12,0.0636,-5.47
+1106019,Manga,Alimentação e bebidas,2025,12,0.0574,21.73
+1106020,Maracujá,Alimentação e bebidas,2020,12,0.0077,17.94
+1106020,Maracujá,Alimentação e bebidas,2021,12,0.0087,8.31
+1106020,Maracujá,Alimentação e bebidas,2022,12,0.0085,25.92
+1106020,Maracujá,Alimentação e bebidas,2023,12,0.0101,23.84
+1106020,Maracujá,Alimentação e bebidas,2024,12,0.012,-13.36
+1106020,Maracujá,Alimentação e bebidas,2025,12,0.0099,2.34
+1106021,Melancia,Alimentação e bebidas,2020,12,0.0287,1.1
+1106021,Melancia,Alimentação e bebidas,2021,12,0.0277,25.53
+1106021,Melancia,Alimentação e bebidas,2022,12,0.0315,22.68
+1106021,Melancia,Alimentação e bebidas,2023,12,0.0367,21.23
+1106021,Melancia,Alimentação e bebidas,2024,12,0.0426,-11.53
+1106021,Melancia,Alimentação e bebidas,2025,12,0.036,6.42
+1106022,Melão,Alimentação e bebidas,2020,12,0.0143,8.96
+1106022,Melão,Alimentação e bebidas,2021,12,0.0149,24.75
+1106022,Melão,Alimentação e bebidas,2022,12,0.0169,34.83
+1106022,Melão,Alimentação e bebidas,2023,12,0.0215,12.83
+1106022,Melão,Alimentação e bebidas,2024,12,0.0233,-4.31
+1106022,Melão,Alimentação e bebidas,2025,12,0.0213,11.29
+1106023,Pera,Alimentação e bebidas,2020,12,0.0194,22.07
+1106023,Pera,Alimentação e bebidas,2021,12,0.0226,29.58
+1106023,Pera,Alimentação e bebidas,2022,12,0.0267,16.31
+1106023,Pera,Alimentação e bebidas,2023,12,0.0292,6.78
+1106023,Pera,Alimentação e bebidas,2024,12,0.0298,-8.41
+1106023,Pera,Alimentação e bebidas,2025,12,0.0259,8.12
+1106027,Tangerina,Alimentação e bebidas,2020,12,0.0279,28.63
+1106027,Tangerina,Alimentação e bebidas,2021,12,0.0344,11.1
+1106027,Tangerina,Alimentação e bebidas,2022,12,0.0346,36.27
+1106027,Tangerina,Alimentação e bebidas,2023,12,0.0444,43.06
+1106027,Tangerina,Alimentação e bebidas,2024,12,0.0606,74.22
+1106027,Tangerina,Alimentação e bebidas,2025,12,0.0999,-2.97
+1106028,Uva,Alimentação e bebidas,2020,12,0.0753,15.0
+1106028,Uva,Alimentação e bebidas,2021,12,0.0828,-2.06
+1106028,Uva,Alimentação e bebidas,2022,12,0.0737,13.74
+1106028,Uva,Alimentação e bebidas,2023,12,0.0792,11.43
+1106028,Uva,Alimentação e bebidas,2024,12,0.0844,9.66
+1106028,Uva,Alimentação e bebidas,2025,12,0.0883,-6.2
+1106039,Laranja - pera,Alimentação e bebidas,2020,12,0.0847,27.7
+1106039,Laranja - pera,Alimentação e bebidas,2021,12,0.1034,1.93
+1106039,Laranja - pera,Alimentação e bebidas,2022,12,0.0959,1.71
+1106039,Laranja - pera,Alimentação e bebidas,2023,12,0.092,25.46
+1106039,Laranja - pera,Alimentação e bebidas,2024,12,0.1103,48.36
+1106039,Laranja - pera,Alimentação e bebidas,2025,12,0.1558,-24.87
+1106051,Morango,Alimentação e bebidas,2020,12,0.0071,36.57
+1106051,Morango,Alimentação e bebidas,2021,12,0.0094,-17.14
+1106051,Morango,Alimentação e bebidas,2022,12,0.007,13.22
+1106051,Morango,Alimentação e bebidas,2023,12,0.0076,75.55
+1106051,Morango,Alimentação e bebidas,2024,12,0.0128,-12.22
+1106051,Morango,Alimentação e bebidas,2025,12,0.0109,-2.02
+1106084,Goiaba,Alimentação e bebidas,2020,12,0.005,8.34
+1106084,Goiaba,Alimentação e bebidas,2021,12,0.0051,0.04
+1106084,Goiaba,Alimentação e bebidas,2022,12,0.0047,23.31
+1106084,Goiaba,Alimentação e bebidas,2023,12,0.0055,1.55
+1106084,Goiaba,Alimentação e bebidas,2024,12,0.0053,8.16
+1106084,Goiaba,Alimentação e bebidas,2025,12,0.0055,-3.6
+1107009,Fígado,Alimentação e bebidas,2020,12,0.0177,27.05
+1107009,Fígado,Alimentação e bebidas,2021,12,0.0215,14.73
+1107009,Fígado,Alimentação e bebidas,2022,12,0.0224,-3.62
+1107009,Fígado,Alimentação e bebidas,2023,12,0.0203,-20.28
+1107009,Fígado,Alimentação e bebidas,2024,12,0.0156,0.49
+1107009,Fígado,Alimentação e bebidas,2025,12,0.015,9.03
+1107018,Carne de porco,Alimentação e bebidas,2020,12,0.3364,29.63
+1107018,Carne de porco,Alimentação e bebidas,2021,12,0.4169,-4.65
+1107018,Carne de porco,Alimentação e bebidas,2022,12,0.3609,-0.25
+1107018,Carne de porco,Alimentação e bebidas,2023,12,0.341,-2.34
+1107018,Carne de porco,Alimentação e bebidas,2024,12,0.3183,20.05
+1107018,Carne de porco,Alimentação e bebidas,2025,12,0.3638,-1.84
+1107031,Carne de carneiro,Alimentação e bebidas,2020,12,0.0026,6.79
+1107031,Carne de carneiro,Alimentação e bebidas,2021,12,0.0027,17.71
+1107031,Carne de carneiro,Alimentação e bebidas,2022,12,0.0028,-10.32
+1107031,Carne de carneiro,Alimentação e bebidas,2023,12,0.0024,2.64
+1107031,Carne de carneiro,Alimentação e bebidas,2024,12,0.0024,3.03
+1107031,Carne de carneiro,Alimentação e bebidas,2025,12,0.0023,1.88
+1107081,Cupim,Alimentação e bebidas,2020,12,0.0088,26.77
+1107081,Cupim,Alimentação e bebidas,2021,12,0.0106,10.42
+1107081,Cupim,Alimentação e bebidas,2022,12,0.0106,5.97
+1107081,Cupim,Alimentação e bebidas,2023,12,0.0107,-6.49
+1107081,Cupim,Alimentação e bebidas,2024,12,0.0097,9.65
+1107081,Cupim,Alimentação e bebidas,2025,12,0.0101,3.61
+1107084,Contrafilé,Alimentação e bebidas,2020,12,0.4514,12.71
+1107084,Contrafilé,Alimentação e bebidas,2021,12,0.4866,11.84
+1107084,Contrafilé,Alimentação e bebidas,2022,12,0.4943,4.28
+1107084,Contrafilé,Alimentação e bebidas,2023,12,0.4877,-9.17
+1107084,Contrafilé,Alimentação e bebidas,2024,12,0.4241,20.05
+1107084,Contrafilé,Alimentação e bebidas,2025,12,0.4849,1.3
+1107085,Filé-mignon,Alimentação e bebidas,2020,12,0.0302,-6.28
+1107085,Filé-mignon,Alimentação e bebidas,2021,12,0.0272,30.92
+1107085,Filé-mignon,Alimentação e bebidas,2022,12,0.0324,-10.71
+1107085,Filé-mignon,Alimentação e bebidas,2023,12,0.0273,-10.43
+1107085,Filé-mignon,Alimentação e bebidas,2024,12,0.0234,18.55
+1107085,Filé-mignon,Alimentação e bebidas,2025,12,0.0265,-1.49
+1107087,Chã de dentro,Alimentação e bebidas,2020,12,0.3046,12.61
+1107087,Chã de dentro,Alimentação e bebidas,2021,12,0.3279,11.71
+1107087,Chã de dentro,Alimentação e bebidas,2022,12,0.3325,0.58
+1107087,Chã de dentro,Alimentação e bebidas,2023,12,0.3162,-7.78
+1107087,Chã de dentro,Alimentação e bebidas,2024,12,0.2788,20.08
+1107087,Chã de dentro,Alimentação e bebidas,2025,12,0.3195,2.11
+1107088,Alcatra,Alimentação e bebidas,2020,12,0.3605,5.4
+1107088,Alcatra,Alimentação e bebidas,2021,12,0.3636,10.84
+1107088,Alcatra,Alimentação e bebidas,2022,12,0.3669,4.37
+1107088,Alcatra,Alimentação e bebidas,2023,12,0.3619,-10.73
+1107088,Alcatra,Alimentação e bebidas,2024,12,0.3091,21.13
+1107088,Alcatra,Alimentação e bebidas,2025,12,0.3571,1.55
+1107089,Patinho,Alimentação e bebidas,2020,12,0.1684,11.99
+1107089,Patinho,Alimentação e bebidas,2021,12,0.1802,11.26
+1107089,Patinho,Alimentação e bebidas,2022,12,0.1823,2.68
+1107089,Patinho,Alimentação e bebidas,2023,12,0.1766,-8.09
+1107089,Patinho,Alimentação e bebidas,2024,12,0.1552,24.13
+1107089,Patinho,Alimentação e bebidas,2025,12,0.1834,1.97
+1107090,Lagarto redondo,Alimentação e bebidas,2020,12,0.0082,14.08
+1107090,Lagarto redondo,Alimentação e bebidas,2021,12,0.0089,7.78
+1107090,Lagarto redondo,Alimentação e bebidas,2022,12,0.0089,4.93
+1107090,Lagarto redondo,Alimentação e bebidas,2023,12,0.0089,-9.42
+1107090,Lagarto redondo,Alimentação e bebidas,2024,12,0.0077,11.75
+1107090,Lagarto redondo,Alimentação e bebidas,2025,12,0.0082,6.43
+1107091,Lagarto comum,Alimentação e bebidas,2020,12,0.0686,19.62
+1107091,Lagarto comum,Alimentação e bebidas,2021,12,0.0785,11.59
+1107091,Lagarto comum,Alimentação e bebidas,2022,12,0.0795,0.59
+1107091,Lagarto comum,Alimentação e bebidas,2023,12,0.0755,-9.57
+1107091,Lagarto comum,Alimentação e bebidas,2024,12,0.0652,22.79
+1107091,Lagarto comum,Alimentação e bebidas,2025,12,0.0764,2.65
+1107093,Músculo,Alimentação e bebidas,2020,12,0.1368,27.64
+1107093,Músculo,Alimentação e bebidas,2021,12,0.1671,12.01
+1107093,Músculo,Alimentação e bebidas,2022,12,0.17,-0.64
+1107093,Músculo,Alimentação e bebidas,2023,12,0.1601,-10.38
+1107093,Músculo,Alimentação e bebidas,2024,12,0.1373,19.72
+1107093,Músculo,Alimentação e bebidas,2025,12,0.1569,2.15
+1107094,Pá,Alimentação e bebidas,2020,12,0.1061,20.79
+1107094,Pá,Alimentação e bebidas,2021,12,0.1224,11.77
+1107094,Pá,Alimentação e bebidas,2022,12,0.1244,1.02
+1107094,Pá,Alimentação e bebidas,2023,12,0.1192,-12.58
+1107094,Pá,Alimentação e bebidas,2024,12,0.0996,22.87
+1107094,Pá,Alimentação e bebidas,2025,12,0.1168,2.25
+1107095,Acém,Alimentação e bebidas,2020,12,0.2516,20.74
+1107095,Acém,Alimentação e bebidas,2021,12,0.2906,8.38
+1107095,Acém,Alimentação e bebidas,2022,12,0.2865,1.36
+1107095,Acém,Alimentação e bebidas,2023,12,0.2745,-11.87
+1107095,Acém,Alimentação e bebidas,2024,12,0.2311,25.25
+1107095,Acém,Alimentação e bebidas,2025,12,0.2759,1.55
+1107096,Peito,Alimentação e bebidas,2020,12,0.0135,34.0
+1107096,Peito,Alimentação e bebidas,2021,12,0.0172,6.76
+1107096,Peito,Alimentação e bebidas,2022,12,0.0168,-1.6
+1107096,Peito,Alimentação e bebidas,2023,12,0.0157,-11.38
+1107096,Peito,Alimentação e bebidas,2024,12,0.0133,20.16
+1107096,Peito,Alimentação e bebidas,2025,12,0.0152,2.55
+1107097,Capa de filé,Alimentação e bebidas,2020,12,0.0377,11.79
+1107097,Capa de filé,Alimentação e bebidas,2021,12,0.0403,-1.21
+1107097,Capa de filé,Alimentação e bebidas,2022,12,0.036,-1.73
+1107097,Capa de filé,Alimentação e bebidas,2023,12,0.0335,-9.3
+1107097,Capa de filé,Alimentação e bebidas,2024,12,0.0291,17.82
+1107097,Capa de filé,Alimentação e bebidas,2025,12,0.0328,2.52
+1107099,Costela,Alimentação e bebidas,2020,12,0.323,29.74
+1107099,Costela,Alimentação e bebidas,2021,12,0.4006,6.98
+1107099,Costela,Alimentação e bebidas,2022,12,0.3885,2.87
+1107099,Costela,Alimentação e bebidas,2023,12,0.3789,-12.56
+1107099,Costela,Alimentação e bebidas,2024,12,0.3172,21.33
+1107099,Costela,Alimentação e bebidas,2025,12,0.3676,0.69
+1107208,Picanha,Alimentação e bebidas,2020,12,0.0396,16.98
+1107208,Picanha,Alimentação e bebidas,2021,12,0.0443,17.37
+1107208,Picanha,Alimentação e bebidas,2022,12,0.0472,0.5
+1107208,Picanha,Alimentação e bebidas,2023,12,0.0452,-10.68
+1107208,Picanha,Alimentação e bebidas,2024,12,0.0385,8.75
+1107208,Picanha,Alimentação e bebidas,2025,12,0.0402,2.83
+1108002,Peixe - anchova,Alimentação e bebidas,2020,12,0.0006,9.25
+1108002,Peixe - anchova,Alimentação e bebidas,2021,12,0.0006,1.42
+1108002,Peixe - anchova,Alimentação e bebidas,2022,12,0.0006,1.44
+1108002,Peixe - anchova,Alimentação e bebidas,2023,12,0.0005,-2.37
+1108002,Peixe - anchova,Alimentação e bebidas,2024,12,0.0005,-0.51
+1108002,Peixe - anchova,Alimentação e bebidas,2025,12,0.0005,10.59
+1108004,Peixe - corvina,Alimentação e bebidas,2020,12,0.0212,13.99
+1108004,Peixe - corvina,Alimentação e bebidas,2021,12,0.0231,-2.39
+1108004,Peixe - corvina,Alimentação e bebidas,2022,12,0.0206,2.7
+1108004,Peixe - corvina,Alimentação e bebidas,2023,12,0.0199,2.64
+1108004,Peixe - corvina,Alimentação e bebidas,2024,12,0.0196,6.21
+1108004,Peixe - corvina,Alimentação e bebidas,2025,12,0.0199,-2.34
+1108011,Peixe - tainha,Alimentação e bebidas,2020,12,0.0016,38.97
+1108011,Peixe - tainha,Alimentação e bebidas,2021,12,0.0021,2.35
+1108011,Peixe - tainha,Alimentação e bebidas,2022,12,0.002,12.81
+1108011,Peixe - tainha,Alimentação e bebidas,2023,12,0.0021,9.91
+1108011,Peixe - tainha,Alimentação e bebidas,2024,12,0.0023,-15.3
+1108011,Peixe - tainha,Alimentação e bebidas,2025,12,0.0018,0.93
+1108012,Peixe - sardinha,Alimentação e bebidas,2020,12,0.0053,-3.87
+1108012,Peixe - sardinha,Alimentação e bebidas,2021,12,0.0049,8.54
+1108012,Peixe - sardinha,Alimentação e bebidas,2022,12,0.0048,5.44
+1108012,Peixe - sardinha,Alimentação e bebidas,2023,12,0.0048,-1.31
+1108012,Peixe - sardinha,Alimentação e bebidas,2024,12,0.0046,-3.89
+1108012,Peixe - sardinha,Alimentação e bebidas,2025,12,0.0045,4.12
+1108013,Camarão,Alimentação e bebidas,2020,12,0.0308,0.37
+1108013,Camarão,Alimentação e bebidas,2021,12,0.0295,-4.17
+1108013,Camarão,Alimentação e bebidas,2022,12,0.0258,3.88
+1108013,Camarão,Alimentação e bebidas,2023,12,0.0253,3.51
+1108013,Camarão,Alimentação e bebidas,2024,12,0.0252,-1.7
+1108013,Camarão,Alimentação e bebidas,2025,12,0.0236,-1.23
+1108019,Peixe - cavala,Alimentação e bebidas,2020,12,0.0008,8.37
+1108019,Peixe - cavala,Alimentação e bebidas,2021,12,0.0008,14.89
+1108019,Peixe - cavala,Alimentação e bebidas,2022,12,0.0009,8.42
+1108019,Peixe - cavala,Alimentação e bebidas,2023,12,0.0009,-10.31
+1108019,Peixe - cavala,Alimentação e bebidas,2024,12,0.0008,3.16
+1108019,Peixe - cavala,Alimentação e bebidas,2025,12,0.0008,0.13
+1108029,Peixe - cação,Alimentação e bebidas,2020,12,0.0067,-2.71
+1108029,Peixe - cação,Alimentação e bebidas,2021,12,0.0063,8.43
+1108029,Peixe - cação,Alimentação e bebidas,2022,12,0.0062,5.21
+1108029,Peixe - cação,Alimentação e bebidas,2023,12,0.0061,3.63
+1108029,Peixe - cação,Alimentação e bebidas,2024,12,0.0061,3.79
+1108029,Peixe - cação,Alimentação e bebidas,2025,12,0.006,-0.52
+1108031,Peixe - merluza,Alimentação e bebidas,2020,12,0.0159,9.08
+1108031,Peixe - merluza,Alimentação e bebidas,2021,12,0.0166,7.26
+1108031,Peixe - merluza,Alimentação e bebidas,2022,12,0.0162,3.92
+1108031,Peixe - merluza,Alimentação e bebidas,2023,12,0.0159,-3.91
+1108031,Peixe - merluza,Alimentação e bebidas,2024,12,0.0146,3.04
+1108031,Peixe - merluza,Alimentação e bebidas,2025,12,0.0143,-1.94
+1108032,Peixe - serra,Alimentação e bebidas,2020,12,0.0012,-7.79
+1108032,Peixe - serra,Alimentação e bebidas,2021,12,0.001,9.35
+1108032,Peixe - serra,Alimentação e bebidas,2022,12,0.001,2.26
+1108032,Peixe - serra,Alimentação e bebidas,2023,12,0.001,-6.8
+1108032,Peixe - serra,Alimentação e bebidas,2024,12,0.0009,2.11
+1108032,Peixe - serra,Alimentação e bebidas,2025,12,0.0009,3.54
+1108038,Peixe - pescada,Alimentação e bebidas,2020,12,0.029,8.93
+1108038,Peixe - pescada,Alimentação e bebidas,2021,12,0.0301,3.59
+1108038,Peixe - pescada,Alimentação e bebidas,2022,12,0.0286,-4.19
+1108038,Peixe - pescada,Alimentação e bebidas,2023,12,0.0259,3.63
+1108038,Peixe - pescada,Alimentação e bebidas,2024,12,0.0257,-5.62
+1108038,Peixe - pescada,Alimentação e bebidas,2025,12,0.0231,0.42
+1108045,Caranguejo,Alimentação e bebidas,2020,12,0.005,6.61
+1108045,Caranguejo,Alimentação e bebidas,2021,12,0.0051,-0.12
+1108045,Caranguejo,Alimentação e bebidas,2022,12,0.0047,2.7
+1108045,Caranguejo,Alimentação e bebidas,2023,12,0.0046,5.38
+1108045,Caranguejo,Alimentação e bebidas,2024,12,0.0046,-1.93
+1108045,Caranguejo,Alimentação e bebidas,2025,12,0.0043,9.84
+1108049,Peixe - castanha,Alimentação e bebidas,2020,12,0.001,2.58
+1108049,Peixe - castanha,Alimentação e bebidas,2021,12,0.001,-1.26
+1108049,Peixe - castanha,Alimentação e bebidas,2022,12,0.0009,1.44
+1108049,Peixe - castanha,Alimentação e bebidas,2023,12,0.0008,2.38
+1108049,Peixe - castanha,Alimentação e bebidas,2024,12,0.0008,3.95
+1108049,Peixe - castanha,Alimentação e bebidas,2025,12,0.0008,4.36
+1108052,Peixe - palombeta,Alimentação e bebidas,2020,12,0.0008,8.62
+1108052,Peixe - palombeta,Alimentação e bebidas,2021,12,0.0008,15.96
+1108052,Peixe - palombeta,Alimentação e bebidas,2022,12,0.0008,-1.32
+1108052,Peixe - palombeta,Alimentação e bebidas,2023,12,0.0008,1.95
+1108052,Peixe - palombeta,Alimentação e bebidas,2024,12,0.0007,-1.13
+1108052,Peixe - palombeta,Alimentação e bebidas,2025,12,0.0007,-11.43
+1108072,Peixe - curimatã,Alimentação e bebidas,2020,12,0.0006,16.05
+1108072,Peixe - curimatã,Alimentação e bebidas,2021,12,0.0007,14.68
+1108072,Peixe - curimatã,Alimentação e bebidas,2022,12,0.0007,5.34
+1108072,Peixe - curimatã,Alimentação e bebidas,2023,12,0.0007,12.47
+1108072,Peixe - curimatã,Alimentação e bebidas,2024,12,0.0007,4.7
+1108072,Peixe - curimatã,Alimentação e bebidas,2025,12,0.0007,1.0
+1108075,Peixe - salmão,Alimentação e bebidas,2020,12,0.0157,4.62
+1108075,Peixe - salmão,Alimentação e bebidas,2021,12,0.0157,4.63
+1108075,Peixe - salmão,Alimentação e bebidas,2022,12,0.015,10.96
+1108075,Peixe - salmão,Alimentação e bebidas,2023,12,0.0156,-0.8
+1108075,Peixe - salmão,Alimentação e bebidas,2024,12,0.0148,6.2
+1108075,Peixe - salmão,Alimentação e bebidas,2025,12,0.015,-6.44
+1108080,Peixe - tilápia,Alimentação e bebidas,2020,12,0.0467,8.98
+1108080,Peixe - tilápia,Alimentação e bebidas,2021,12,0.0486,3.92
+1108080,Peixe - tilápia,Alimentação e bebidas,2022,12,0.0457,4.33
+1108080,Peixe - tilápia,Alimentação e bebidas,2023,12,0.0451,8.04
+1108080,Peixe - tilápia,Alimentação e bebidas,2024,12,0.0466,0.66
+1108080,Peixe - tilápia,Alimentação e bebidas,2025,12,0.0447,-5.18
+1108087,Peixe - tambaqui,Alimentação e bebidas,2020,12,0.0228,0.99
+1108087,Peixe - tambaqui,Alimentação e bebidas,2021,12,0.0219,10.14
+1108087,Peixe - tambaqui,Alimentação e bebidas,2022,12,0.022,-0.64
+1108087,Peixe - tambaqui,Alimentação e bebidas,2023,12,0.0207,4.08
+1108087,Peixe - tambaqui,Alimentação e bebidas,2024,12,0.0208,3.6
+1108087,Peixe - tambaqui,Alimentação e bebidas,2025,12,0.0204,-0.1
+1108088,Peixe - dourada,Alimentação e bebidas,2020,12,0.0072,1.81
+1108088,Peixe - dourada,Alimentação e bebidas,2021,12,0.007,3.46
+1108088,Peixe - dourada,Alimentação e bebidas,2022,12,0.0067,-4.13
+1108088,Peixe - dourada,Alimentação e bebidas,2023,12,0.0061,3.26
+1108088,Peixe - dourada,Alimentação e bebidas,2024,12,0.006,-6.86
+1108088,Peixe - dourada,Alimentação e bebidas,2025,12,0.0053,6.05
+1108092,Peixe - filhote,Alimentação e bebidas,2020,12,0.0032,18.26
+1108092,Peixe - filhote,Alimentação e bebidas,2021,12,0.0036,5.04
+1108092,Peixe - filhote,Alimentação e bebidas,2022,12,0.0035,30.79
+1108092,Peixe - filhote,Alimentação e bebidas,2023,12,0.0044,1.9
+1108092,Peixe - filhote,Alimentação e bebidas,2024,12,0.0042,5.85
+1108092,Peixe - filhote,Alimentação e bebidas,2025,12,0.0043,5.69
+1108096,Peixe - peroá,Alimentação e bebidas,2020,12,0.0007,13.77
+1108096,Peixe - peroá,Alimentação e bebidas,2021,12,0.0007,0.85
+1108096,Peixe - peroá,Alimentação e bebidas,2022,12,0.0006,5.14
+1108096,Peixe - peroá,Alimentação e bebidas,2023,12,0.0006,-0.2
+1108096,Peixe - peroá,Alimentação e bebidas,2024,12,0.0006,47.84
+1108096,Peixe - peroá,Alimentação e bebidas,2025,12,0.0009,-7.36
+1108112,Peixe - pintado,Alimentação e bebidas,2020,12,0.0003,22.36
+1108112,Peixe - pintado,Alimentação e bebidas,2021,12,0.0004,2.42
+1108112,Peixe - pintado,Alimentação e bebidas,2022,12,0.0004,-1.68
+1108112,Peixe - pintado,Alimentação e bebidas,2023,12,0.0003,6.16
+1108112,Peixe - pintado,Alimentação e bebidas,2024,12,0.0003,6.35
+1108112,Peixe - pintado,Alimentação e bebidas,2025,12,0.0003,30.84
+1108125,Peixe - aruanã,Alimentação e bebidas,2020,12,0.0006,5.36
+1108125,Peixe - aruanã,Alimentação e bebidas,2021,12,0.0006,2.4
+1108125,Peixe - aruanã,Alimentação e bebidas,2022,12,0.0006,0.4
+1108125,Peixe - aruanã,Alimentação e bebidas,2023,12,0.0005,6.94
+1108125,Peixe - aruanã,Alimentação e bebidas,2024,12,0.0005,-3.35
+1108125,Peixe - aruanã,Alimentação e bebidas,2025,12,0.0005,-7.46
+1109002,Presunto,Alimentação e bebidas,2020,12,0.0963,9.38
+1109002,Presunto,Alimentação e bebidas,2021,12,0.1009,9.33
+1109002,Presunto,Alimentação e bebidas,2022,12,0.1002,6.71
+1109002,Presunto,Alimentação e bebidas,2023,12,0.1011,1.65
+1109002,Presunto,Alimentação e bebidas,2024,12,0.0981,0.07
+1109002,Presunto,Alimentação e bebidas,2025,12,0.0937,3.8
+1109007,Salsicha,Alimentação e bebidas,2020,12,0.0421,13.43
+1109007,Salsicha,Alimentação e bebidas,2021,12,0.0457,8.16
+1109007,Salsicha,Alimentação e bebidas,2022,12,0.0447,11.66
+1109007,Salsicha,Alimentação e bebidas,2023,12,0.0473,-3.6
+1109007,Salsicha,Alimentação e bebidas,2024,12,0.0436,1.75
+1109007,Salsicha,Alimentação e bebidas,2025,12,0.0424,1.34
+1109008,Linguiça,Alimentação e bebidas,2020,12,0.3004,21.99
+1109008,Linguiça,Alimentação e bebidas,2021,12,0.3507,11.29
+1109008,Linguiça,Alimentação e bebidas,2022,12,0.3544,3.37
+1109008,Linguiça,Alimentação e bebidas,2023,12,0.3463,-2.64
+1109008,Linguiça,Alimentação e bebidas,2024,12,0.3221,1.88
+1109008,Linguiça,Alimentação e bebidas,2025,12,0.3129,1.56
+1109010,Mortadela,Alimentação e bebidas,2020,12,0.0521,3.49
+1109010,Mortadela,Alimentação e bebidas,2021,12,0.0515,7.61
+1109010,Mortadela,Alimentação e bebidas,2022,12,0.0504,8.67
+1109010,Mortadela,Alimentação e bebidas,2023,12,0.0516,-1.47
+1109010,Mortadela,Alimentação e bebidas,2024,12,0.0487,-1.62
+1109010,Mortadela,Alimentação e bebidas,2025,12,0.0456,2.47
+1109012,Salame,Alimentação e bebidas,2020,12,0.0087,17.93
+1109012,Salame,Alimentação e bebidas,2021,12,0.0098,5.71
+1109012,Salame,Alimentação e bebidas,2022,12,0.0093,11.17
+1109012,Salame,Alimentação e bebidas,2023,12,0.01,-5.66
+1109012,Salame,Alimentação e bebidas,2024,12,0.009,0.11
+1109012,Salame,Alimentação e bebidas,2025,12,0.0087,-1.31
+1109023,Bacalhau,Alimentação e bebidas,2020,12,0.0097,1.77
+1109023,Bacalhau,Alimentação e bebidas,2021,12,0.0095,7.13
+1109023,Bacalhau,Alimentação e bebidas,2022,12,0.0093,9.03
+1109023,Bacalhau,Alimentação e bebidas,2023,12,0.0096,2.89
+1109023,Bacalhau,Alimentação e bebidas,2024,12,0.0095,6.98
+1109023,Bacalhau,Alimentação e bebidas,2025,12,0.0096,11.71
+1109056,Carne-seca e de sol,Alimentação e bebidas,2020,12,0.1063,13.83
+1109056,Carne-seca e de sol,Alimentação e bebidas,2021,12,0.1156,5.41
+1109056,Carne-seca e de sol,Alimentação e bebidas,2022,12,0.1108,0.79
+1109056,Carne-seca e de sol,Alimentação e bebidas,2023,12,0.1054,-6.08
+1109056,Carne-seca e de sol,Alimentação e bebidas,2024,12,0.095,9.4
+1109056,Carne-seca e de sol,Alimentação e bebidas,2025,12,0.0993,3.41
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2020,12,0.0088,1.39
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2021,12,0.0085,4.82
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2022,12,0.0081,-2.17
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2023,12,0.0075,-4.74
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2024,12,0.0069,5.58
+1109058,Carne de porco salgada e defumada,Alimentação e bebidas,2025,12,0.0069,7.72
+1110009,Frango inteiro,Alimentação e bebidas,2020,12,0.3388,17.14
+1110009,Frango inteiro,Alimentação e bebidas,2021,12,0.3786,19.9
+1110009,Frango inteiro,Alimentação e bebidas,2022,12,0.4128,7.7
+1110009,Frango inteiro,Alimentação e bebidas,2023,12,0.4205,-7.44
+1110009,Frango inteiro,Alimentação e bebidas,2024,12,0.3731,8.26
+1110009,Frango inteiro,Alimentação e bebidas,2025,12,0.3849,1.6
+1110010,Frango em pedaços,Alimentação e bebidas,2020,12,0.5614,14.08
+1110010,Frango em pedaços,Alimentação e bebidas,2021,12,0.613,29.86
+1110010,Frango em pedaços,Alimentação e bebidas,2022,12,0.7236,4.32
+1110010,Frango em pedaços,Alimentação e bebidas,2023,12,0.7136,-10.12
+1110010,Frango em pedaços,Alimentação e bebidas,2024,12,0.6132,10.34
+1110010,Frango em pedaços,Alimentação e bebidas,2025,12,0.6457,6.14
+1110044,Ovo de galinha,Alimentação e bebidas,2020,12,0.2252,11.44
+1110044,Ovo de galinha,Alimentação e bebidas,2021,12,0.2398,13.24
+1110044,Ovo de galinha,Alimentação e bebidas,2022,12,0.247,18.46
+1110044,Ovo de galinha,Alimentação e bebidas,2023,12,0.2767,2.81
+1110044,Ovo de galinha,Alimentação e bebidas,2024,12,0.2721,-4.53
+1110044,Ovo de galinha,Alimentação e bebidas,2025,12,0.2478,3.98
+1111004,Leite longa vida,Alimentação e bebidas,2020,12,0.6171,26.93
+1111004,Leite longa vida,Alimentação e bebidas,2021,12,0.7496,-3.73
+1111004,Leite longa vida,Alimentação e bebidas,2022,12,0.6553,26.18
+1111004,Leite longa vida,Alimentação e bebidas,2023,12,0.7822,-7.82
+1111004,Leite longa vida,Alimentação e bebidas,2024,12,0.6885,18.83
+1111004,Leite longa vida,Alimentação e bebidas,2025,12,0.7803,-12.87
+1111008,Leite condensado,Alimentação e bebidas,2020,12,0.0192,14.01
+1111008,Leite condensado,Alimentação e bebidas,2021,12,0.021,4.35
+1111008,Leite condensado,Alimentação e bebidas,2022,12,0.02,35.76
+1111008,Leite condensado,Alimentação e bebidas,2023,12,0.0259,-13.61
+1111008,Leite condensado,Alimentação e bebidas,2024,12,0.0214,8.47
+1111008,Leite condensado,Alimentação e bebidas,2025,12,0.0222,2.17
+1111009,Leite em pó,Alimentação e bebidas,2020,12,0.1829,18.3
+1111009,Leite em pó,Alimentação e bebidas,2021,12,0.2063,7.01
+1111009,Leite em pó,Alimentação e bebidas,2022,12,0.2007,21.45
+1111009,Leite em pó,Alimentação e bebidas,2023,12,0.2301,-5.11
+1111009,Leite em pó,Alimentação e bebidas,2024,12,0.2095,9.27
+1111009,Leite em pó,Alimentação e bebidas,2025,12,0.2181,5.35
+1111011,Queijo,Alimentação e bebidas,2020,12,0.4855,9.78
+1111011,Queijo,Alimentação e bebidas,2021,12,0.51,14.89
+1111011,Queijo,Alimentação e bebidas,2022,12,0.5323,17.73
+1111011,Queijo,Alimentação e bebidas,2023,12,0.5926,0.58
+1111011,Queijo,Alimentação e bebidas,2024,12,0.5698,3.75
+1111011,Queijo,Alimentação e bebidas,2025,12,0.5642,1.92
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2020,12,0.149,2.68
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2021,12,0.1464,15.59
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2022,12,0.1537,20.81
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2023,12,0.1757,6.62
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2024,12,0.1791,4.7
+1111019,Iogurte e bebidas lácteas,Alimentação e bebidas,2025,12,0.1789,4.53
+1111021,Requeijão,Alimentação e bebidas,2020,12,0.049,11.37
+1111021,Requeijão,Alimentação e bebidas,2021,12,0.0523,17.49
+1111021,Requeijão,Alimentação e bebidas,2022,12,0.0561,17.29
+1111021,Requeijão,Alimentação e bebidas,2023,12,0.0619,2.56
+1111021,Requeijão,Alimentação e bebidas,2024,12,0.0606,3.85
+1111021,Requeijão,Alimentação e bebidas,2025,12,0.0598,4.67
+1111031,Manteiga,Alimentação e bebidas,2020,12,0.0585,7.56
+1111031,Manteiga,Alimentação e bebidas,2021,12,0.0602,6.66
+1111031,Manteiga,Alimentação e bebidas,2022,12,0.0584,22.37
+1111031,Manteiga,Alimentação e bebidas,2023,12,0.0676,0.34
+1111031,Manteiga,Alimentação e bebidas,2024,12,0.065,6.13
+1111031,Manteiga,Alimentação e bebidas,2025,12,0.0657,-4.48
+1111038,Leite fermentado,Alimentação e bebidas,2020,12,0.0105,8.99
+1111038,Leite fermentado,Alimentação e bebidas,2021,12,0.011,9.39
+1111038,Leite fermentado,Alimentação e bebidas,2022,12,0.0107,12.28
+1111038,Leite fermentado,Alimentação e bebidas,2023,12,0.0114,9.61
+1111038,Leite fermentado,Alimentação e bebidas,2024,12,0.012,3.42
+1111038,Leite fermentado,Alimentação e bebidas,2025,12,0.0119,3.87
+1112003,Biscoito,Alimentação e bebidas,2020,12,0.4291,8.22
+1112003,Biscoito,Alimentação e bebidas,2021,12,0.4441,7.48
+1112003,Biscoito,Alimentação e bebidas,2022,12,0.4337,24.05
+1112003,Biscoito,Alimentação e bebidas,2023,12,0.5089,0.17
+1112003,Biscoito,Alimentação e bebidas,2024,12,0.4874,-0.41
+1112003,Biscoito,Alimentação e bebidas,2025,12,0.4631,8.3
+1112015,Pão francês,Alimentação e bebidas,2020,12,0.7944,4.98
+1112015,Pão francês,Alimentação e bebidas,2021,12,0.7973,6.38
+1112015,Pão francês,Alimentação e bebidas,2022,12,0.7711,18.04
+1112015,Pão francês,Alimentação e bebidas,2023,12,0.8605,3.62
+1112015,Pão francês,Alimentação e bebidas,2024,12,0.8528,3.29
+1112015,Pão francês,Alimentação e bebidas,2025,12,0.8389,5.86
+1112017,Pão doce,Alimentação e bebidas,2020,12,0.0845,1.54
+1112017,Pão doce,Alimentação e bebidas,2021,12,0.0822,6.49
+1112017,Pão doce,Alimentação e bebidas,2022,12,0.0795,17.01
+1112017,Pão doce,Alimentação e bebidas,2023,12,0.0879,8.12
+1112017,Pão doce,Alimentação e bebidas,2024,12,0.0907,2.48
+1112017,Pão doce,Alimentação e bebidas,2025,12,0.0887,5.85
+1112018,Pão de forma,Alimentação e bebidas,2020,12,0.0934,0.83
+1112018,Pão de forma,Alimentação e bebidas,2021,12,0.0903,16.85
+1112018,Pão de forma,Alimentação e bebidas,2022,12,0.0959,29.73
+1112018,Pão de forma,Alimentação e bebidas,2023,12,0.1175,2.62
+1112018,Pão de forma,Alimentação e bebidas,2024,12,0.1151,2.41
+1112018,Pão de forma,Alimentação e bebidas,2025,12,0.1126,2.86
+1112019,Bolo,Alimentação e bebidas,2020,12,0.1363,-0.05
+1112019,Bolo,Alimentação e bebidas,2021,12,0.1303,10.03
+1112019,Bolo,Alimentação e bebidas,2022,12,0.1302,19.84
+1112019,Bolo,Alimentação e bebidas,2023,12,0.1475,6.38
+1112019,Bolo,Alimentação e bebidas,2024,12,0.15,6.15
+1112019,Bolo,Alimentação e bebidas,2025,12,0.152,3.31
+1112025,Pão de queijo,Alimentação e bebidas,2020,12,0.0269,4.32
+1112025,Pão de queijo,Alimentação e bebidas,2021,12,0.0268,9.81
+1112025,Pão de queijo,Alimentação e bebidas,2022,12,0.0268,20.04
+1112025,Pão de queijo,Alimentação e bebidas,2023,12,0.0307,2.67
+1112025,Pão de queijo,Alimentação e bebidas,2024,12,0.0301,6.88
+1112025,Pão de queijo,Alimentação e bebidas,2025,12,0.0305,7.27
+1113013,Óleo de soja,Alimentação e bebidas,2020,12,0.1776,103.78
+1113013,Óleo de soja,Alimentação e bebidas,2021,12,0.3461,4.17
+1113013,Óleo de soja,Alimentação e bebidas,2022,12,0.3275,4.23
+1113013,Óleo de soja,Alimentação e bebidas,2023,12,0.3231,-28.0
+1113013,Óleo de soja,Alimentação e bebidas,2024,12,0.2225,29.22
+1113013,Óleo de soja,Alimentação e bebidas,2025,12,0.274,3.23
+1113014,Azeite de oliva,Alimentação e bebidas,2020,12,0.0611,14.4
+1113014,Azeite de oliva,Alimentação e bebidas,2021,12,0.067,8.45
+1113014,Azeite de oliva,Alimentação e bebidas,2022,12,0.0662,6.2
+1113014,Azeite de oliva,Alimentação e bebidas,2023,12,0.0662,37.12
+1113014,Azeite de oliva,Alimentação e bebidas,2024,12,0.0866,21.52
+1113014,Azeite de oliva,Alimentação e bebidas,2025,12,0.1005,-21.03
+1113040,Margarina,Alimentação e bebidas,2020,12,0.0902,11.1
+1113040,Margarina,Alimentação e bebidas,2021,12,0.0958,23.12
+1113040,Margarina,Alimentação e bebidas,2022,12,0.1073,18.38
+1113040,Margarina,Alimentação e bebidas,2023,12,0.1201,-6.38
+1113040,Margarina,Alimentação e bebidas,2024,12,0.1076,-5.24
+1113040,Margarina,Alimentação e bebidas,2025,12,0.0973,9.9
+1114001,Suco de frutas,Alimentação e bebidas,2020,12,0.1262,5.52
+1114001,Suco de frutas,Alimentação e bebidas,2021,12,0.1275,2.91
+1114001,Suco de frutas,Alimentação e bebidas,2022,12,0.1194,14.18
+1114001,Suco de frutas,Alimentação e bebidas,2023,12,0.1287,6.13
+1114001,Suco de frutas,Alimentação e bebidas,2024,12,0.1305,11.26
+1114001,Suco de frutas,Alimentação e bebidas,2025,12,0.1386,0.63
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2020,12,0.0132,1.46
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2021,12,0.0128,10.76
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2022,12,0.0128,15.61
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2023,12,0.014,7.57
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2024,12,0.0144,6.83
+1114003,Polpa de fruta (congelada),Alimentação e bebidas,2025,12,0.0147,-2.6
+1114004,Açaí (emulsão),Alimentação e bebidas,2020,12,0.0521,30.55
+1114004,Açaí (emulsão),Alimentação e bebidas,2021,12,0.065,-9.97
+1114004,Açaí (emulsão),Alimentação e bebidas,2022,12,0.054,3.42
+1114004,Açaí (emulsão),Alimentação e bebidas,2023,12,0.0529,8.56
+1114004,Açaí (emulsão),Alimentação e bebidas,2024,12,0.0549,24.29
+1114004,Açaí (emulsão),Alimentação e bebidas,2025,12,0.0651,-1.21
+1114022,Café moído,Alimentação e bebidas,2020,12,0.2839,7.71
+1114022,Café moído,Alimentação e bebidas,2021,12,0.2925,50.24
+1114022,Café moído,Alimentação e bebidas,2022,12,0.3993,13.52
+1114022,Café moído,Alimentação e bebidas,2023,12,0.4281,-9.07
+1114022,Café moído,Alimentação e bebidas,2024,12,0.3722,39.6
+1114022,Café moído,Alimentação e bebidas,2025,12,0.4953,35.64
+1114023,Café solúvel,Alimentação e bebidas,2020,12,0.0081,5.34
+1114023,Café solúvel,Alimentação e bebidas,2021,12,0.0082,12.78
+1114023,Café solúvel,Alimentação e bebidas,2022,12,0.0083,18.76
+1114023,Café solúvel,Alimentação e bebidas,2023,12,0.0096,-3.9
+1114023,Café solúvel,Alimentação e bebidas,2024,12,0.0088,8.85
+1114023,Café solúvel,Alimentação e bebidas,2025,12,0.0092,25.47
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2020,12,0.4947,3.55
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2021,12,0.4898,7.28
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2022,12,0.4772,12.37
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2023,12,0.5071,6.74
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2024,12,0.5176,6.92
+1114083,Refrigerante e água mineral,Alimentação e bebidas,2025,12,0.528,5.64
+1114084,Cerveja,Alimentação e bebidas,2020,12,0.4059,1.95
+1114084,Cerveja,Alimentação e bebidas,2021,12,0.3961,8.7
+1114084,Cerveja,Alimentação e bebidas,2022,12,0.391,9.38
+1114084,Cerveja,Alimentação e bebidas,2023,12,0.4048,5.29
+1114084,Cerveja,Alimentação e bebidas,2024,12,0.4074,4.51
+1114084,Cerveja,Alimentação e bebidas,2025,12,0.4061,5.97
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2020,12,0.0334,8.97
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2021,12,0.0349,1.91
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2022,12,0.0325,15.57
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2023,12,0.0357,11.42
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2024,12,0.0379,8.79
+1114085,Outras bebidas alcoólicas,Alimentação e bebidas,2025,12,0.0395,-2.88
+1114087,Vinho,Alimentação e bebidas,2020,12,0.0678,6.71
+1114087,Vinho,Alimentação e bebidas,2021,12,0.0694,2.42
+1114087,Vinho,Alimentação e bebidas,2022,12,0.0646,4.73
+1114087,Vinho,Alimentação e bebidas,2023,12,0.064,3.41
+1114087,Vinho,Alimentação e bebidas,2024,12,0.0633,3.63
+1114087,Vinho,Alimentação e bebidas,2025,12,0.0627,0.8
+1114090,Suco em pó,Alimentação e bebidas,2020,12,0.0495,1.86
+1114090,Suco em pó,Alimentação e bebidas,2021,12,0.0482,2.68
+1114090,Suco em pó,Alimentação e bebidas,2022,12,0.0449,12.52
+1114090,Suco em pó,Alimentação e bebidas,2023,12,0.0478,4.48
+1114090,Suco em pó,Alimentação e bebidas,2024,12,0.0477,0.89
+1114090,Suco em pó,Alimentação e bebidas,2025,12,0.0459,3.07
+1114091,Chá mate (erva mate),Alimentação e bebidas,2020,12,0.0278,7.58
+1114091,Chá mate (erva mate),Alimentação e bebidas,2021,12,0.0286,4.48
+1114091,Chá mate (erva mate),Alimentação e bebidas,2022,12,0.0269,4.53
+1114091,Chá mate (erva mate),Alimentação e bebidas,2023,12,0.027,-0.75
+1114091,Chá mate (erva mate),Alimentação e bebidas,2024,12,0.0256,6.63
+1114091,Chá mate (erva mate),Alimentação e bebidas,2025,12,0.0263,3.66
+1115013,Alimento infantil,Alimentação e bebidas,2020,12,0.0019,8.75
+1115013,Alimento infantil,Alimentação e bebidas,2021,12,0.0019,2.67
+1115013,Alimento infantil,Alimentação e bebidas,2022,12,0.0018,42.13
+1115013,Alimento infantil,Alimentação e bebidas,2023,12,0.0025,2.41
+1115013,Alimento infantil,Alimentação e bebidas,2024,12,0.0024,5.2
+1115013,Alimento infantil,Alimentação e bebidas,2025,12,0.0024,4.09
+1115016,Palmito em conserva,Alimentação e bebidas,2020,12,0.0184,9.92
+1115016,Palmito em conserva,Alimentação e bebidas,2021,12,0.0194,4.95
+1115016,Palmito em conserva,Alimentação e bebidas,2022,12,0.0185,5.88
+1115016,Palmito em conserva,Alimentação e bebidas,2023,12,0.0185,6.94
+1115016,Palmito em conserva,Alimentação e bebidas,2024,12,0.0188,5.24
+1115016,Palmito em conserva,Alimentação e bebidas,2025,12,0.0189,5.96
+1115017,Pepino em conserva,Alimentação e bebidas,2020,12,0.0039,9.08
+1115017,Pepino em conserva,Alimentação e bebidas,2021,12,0.0041,10.23
+1115017,Pepino em conserva,Alimentação e bebidas,2022,12,0.0041,17.26
+1115017,Pepino em conserva,Alimentação e bebidas,2023,12,0.0046,6.87
+1115017,Pepino em conserva,Alimentação e bebidas,2024,12,0.0047,-4.92
+1115017,Pepino em conserva,Alimentação e bebidas,2025,12,0.0043,6.5
+1115039,Sardinha em conserva,Alimentação e bebidas,2020,12,0.0386,17.8
+1115039,Sardinha em conserva,Alimentação e bebidas,2021,12,0.0435,11.92
+1115039,Sardinha em conserva,Alimentação e bebidas,2022,12,0.0442,17.34
+1115039,Sardinha em conserva,Alimentação e bebidas,2023,12,0.049,-3.01
+1115039,Sardinha em conserva,Alimentação e bebidas,2024,12,0.0455,1.11
+1115039,Sardinha em conserva,Alimentação e bebidas,2025,12,0.0439,8.34
+1115050,Salsicha em conserva,Alimentação e bebidas,2020,12,0.0012,33.8
+1115050,Salsicha em conserva,Alimentação e bebidas,2021,12,0.0015,-1.03
+1115050,Salsicha em conserva,Alimentação e bebidas,2022,12,0.0014,11.37
+1115050,Salsicha em conserva,Alimentação e bebidas,2023,12,0.0015,10.81
+1115050,Salsicha em conserva,Alimentação e bebidas,2024,12,0.0016,-0.46
+1115050,Salsicha em conserva,Alimentação e bebidas,2025,12,0.0015,-4.65
+1115056,Sopa desidratada,Alimentação e bebidas,2020,12,0.0019,5.36
+1115056,Sopa desidratada,Alimentação e bebidas,2021,12,0.0019,4.91
+1115056,Sopa desidratada,Alimentação e bebidas,2022,12,0.0018,10.37
+1115056,Sopa desidratada,Alimentação e bebidas,2023,12,0.0019,7.57
+1115056,Sopa desidratada,Alimentação e bebidas,2024,12,0.0019,3.12
+1115056,Sopa desidratada,Alimentação e bebidas,2025,12,0.0019,4.79
+1115057,Azeitona,Alimentação e bebidas,2020,12,0.0314,9.99
+1115057,Azeitona,Alimentação e bebidas,2021,12,0.0331,7.86
+1115057,Azeitona,Alimentação e bebidas,2022,12,0.0324,6.44
+1115057,Azeitona,Alimentação e bebidas,2023,12,0.0326,3.3
+1115057,Azeitona,Alimentação e bebidas,2024,12,0.0322,10.26
+1115057,Azeitona,Alimentação e bebidas,2025,12,0.0338,9.52
+1115058,Milho-verde em conserva,Alimentação e bebidas,2020,12,0.0259,14.65
+1115058,Milho-verde em conserva,Alimentação e bebidas,2021,12,0.0284,9.86
+1115058,Milho-verde em conserva,Alimentação e bebidas,2022,12,0.0283,27.93
+1115058,Milho-verde em conserva,Alimentação e bebidas,2023,12,0.0343,2.13
+1115058,Milho-verde em conserva,Alimentação e bebidas,2024,12,0.0335,-8.01
+1115058,Milho-verde em conserva,Alimentação e bebidas,2025,12,0.0294,0.47
+1115075,Atum em conserva,Alimentação e bebidas,2020,12,0.021,12.32
+1115075,Atum em conserva,Alimentação e bebidas,2021,12,0.0226,1.12
+1115075,Atum em conserva,Alimentação e bebidas,2022,12,0.0208,9.94
+1115075,Atum em conserva,Alimentação e bebidas,2023,12,0.0216,9.23
+1115075,Atum em conserva,Alimentação e bebidas,2024,12,0.0225,4.68
+1115075,Atum em conserva,Alimentação e bebidas,2025,12,0.0225,5.78
+1116001,Leite de coco,Alimentação e bebidas,2020,12,0.002,0.82
+1116001,Leite de coco,Alimentação e bebidas,2021,12,0.002,15.58
+1116001,Leite de coco,Alimentação e bebidas,2022,12,0.0021,14.12
+1116001,Leite de coco,Alimentação e bebidas,2023,12,0.0022,8.39
+1116001,Leite de coco,Alimentação e bebidas,2024,12,0.0023,0.53
+1116001,Leite de coco,Alimentação e bebidas,2025,12,0.0022,14.57
+1116005,Atomatado,Alimentação e bebidas,2020,12,0.1096,8.39
+1116005,Atomatado,Alimentação e bebidas,2021,12,0.1137,7.42
+1116005,Atomatado,Alimentação e bebidas,2022,12,0.1109,16.44
+1116005,Atomatado,Alimentação e bebidas,2023,12,0.1221,6.54
+1116005,Atomatado,Alimentação e bebidas,2024,12,0.1244,6.06
+1116005,Atomatado,Alimentação e bebidas,2025,12,0.1259,2.96
+1116010,Alho,Alimentação e bebidas,2020,12,0.1121,6.61
+1116010,Alho,Alimentação e bebidas,2021,12,0.1143,9.3
+1116010,Alho,Alimentação e bebidas,2022,12,0.1136,3.06
+1116010,Alho,Alimentação e bebidas,2023,12,0.1105,3.15
+1116010,Alho,Alimentação e bebidas,2024,12,0.109,24.71
+1116010,Alho,Alimentação e bebidas,2025,12,0.1295,-15.88
+1116013,Sal,Alimentação e bebidas,2020,12,0.0043,2.98
+1116013,Sal,Alimentação e bebidas,2021,12,0.0042,8.36
+1116013,Sal,Alimentação e bebidas,2022,12,0.0042,15.44
+1116013,Sal,Alimentação e bebidas,2023,12,0.0046,-2.91
+1116013,Sal,Alimentação e bebidas,2024,12,0.0043,3.17
+1116013,Sal,Alimentação e bebidas,2025,12,0.0042,1.9
+1116022,Colorau,Alimentação e bebidas,2020,12,0.0007,7.27
+1116022,Colorau,Alimentação e bebidas,2021,12,0.0007,6.81
+1116022,Colorau,Alimentação e bebidas,2022,12,0.0007,14.76
+1116022,Colorau,Alimentação e bebidas,2023,12,0.0008,-7.93
+1116022,Colorau,Alimentação e bebidas,2024,12,0.0007,11.77
+1116022,Colorau,Alimentação e bebidas,2025,12,0.0007,8.81
+1116023,Caldo de tucupi,Alimentação e bebidas,2020,12,0.001,-5.47
+1116023,Caldo de tucupi,Alimentação e bebidas,2021,12,0.0009,9.27
+1116023,Caldo de tucupi,Alimentação e bebidas,2022,12,0.0009,17.07
+1116023,Caldo de tucupi,Alimentação e bebidas,2023,12,0.001,4.63
+1116023,Caldo de tucupi,Alimentação e bebidas,2024,12,0.001,-3.02
+1116023,Caldo de tucupi,Alimentação e bebidas,2025,12,0.0009,-4.6
+1116026,Fermento,Alimentação e bebidas,2020,12,0.0058,6.97
+1116026,Fermento,Alimentação e bebidas,2021,12,0.0059,6.28
+1116026,Fermento,Alimentação e bebidas,2022,12,0.0056,7.09
+1116026,Fermento,Alimentação e bebidas,2023,12,0.0058,10.74
+1116026,Fermento,Alimentação e bebidas,2024,12,0.0061,2.5
+1116026,Fermento,Alimentação e bebidas,2025,12,0.006,7.81
+1116033,Maionese,Alimentação e bebidas,2020,12,0.0445,6.56
+1116033,Maionese,Alimentação e bebidas,2021,12,0.0454,11.77
+1116033,Maionese,Alimentação e bebidas,2022,12,0.046,33.15
+1116033,Maionese,Alimentação e bebidas,2023,12,0.058,3.72
+1116033,Maionese,Alimentação e bebidas,2024,12,0.0575,-1.46
+1116033,Maionese,Alimentação e bebidas,2025,12,0.0542,7.33
+1116041,Vinagre,Alimentação e bebidas,2020,12,0.0165,5.67
+1116041,Vinagre,Alimentação e bebidas,2021,12,0.0167,5.33
+1116041,Vinagre,Alimentação e bebidas,2022,12,0.016,5.19
+1116041,Vinagre,Alimentação e bebidas,2023,12,0.0159,3.74
+1116041,Vinagre,Alimentação e bebidas,2024,12,0.0158,10.33
+1116041,Vinagre,Alimentação e bebidas,2025,12,0.0166,2.97
+1116048,Caldo concentrado,Alimentação e bebidas,2020,12,0.0093,3.99
+1116048,Caldo concentrado,Alimentação e bebidas,2021,12,0.0092,8.76
+1116048,Caldo concentrado,Alimentação e bebidas,2022,12,0.009,22.48
+1116048,Caldo concentrado,Alimentação e bebidas,2023,12,0.0106,7.4
+1116048,Caldo concentrado,Alimentação e bebidas,2024,12,0.0109,1.63
+1116048,Caldo concentrado,Alimentação e bebidas,2025,12,0.0106,8.74
+1116071,Tempero misto,Alimentação e bebidas,2020,12,0.0521,6.8
+1116071,Tempero misto,Alimentação e bebidas,2021,12,0.0533,4.97
+1116071,Tempero misto,Alimentação e bebidas,2022,12,0.0508,20.13
+1116071,Tempero misto,Alimentação e bebidas,2023,12,0.0577,10.15
+1116071,Tempero misto,Alimentação e bebidas,2024,12,0.0607,1.11
+1116071,Tempero misto,Alimentação e bebidas,2025,12,0.0585,6.41
+1201001,Refeição,Alimentação e bebidas,2020,12,3.7109,2.67
+1201001,Refeição,Alimentação e bebidas,2021,12,3.6465,7.83
+1201001,Refeição,Alimentação e bebidas,2022,12,3.5741,5.86
+1201001,Refeição,Alimentação e bebidas,2023,12,3.5763,4.34
+1201001,Refeição,Alimentação e bebidas,2024,12,3.5655,5.7
+1201001,Refeição,Alimentação e bebidas,2025,12,3.5966,4.96
+1201003,Lanche,Alimentação e bebidas,2020,12,1.6216,10.07
+1201003,Lanche,Alimentação e bebidas,2021,12,1.708,6.33
+1201003,Lanche,Alimentação e bebidas,2022,12,1.6508,10.68
+1201003,Lanche,Alimentação e bebidas,2023,12,1.7266,7.25
+1201003,Lanche,Alimentação e bebidas,2024,12,1.7696,7.55
+1201003,Lanche,Alimentação e bebidas,2025,12,1.8151,11.36
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2020,12,0.1258,2.98
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2021,12,0.1239,5.54
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2022,12,0.1188,8.0
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2023,12,0.1213,4.74
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2024,12,0.1215,5.06
+1201007,Refrigerante e água mineral,Alimentação e bebidas,2025,12,0.1217,4.91
+1201009,Cafezinho,Alimentação e bebidas,2020,12,0.0405,8.05
+1201009,Cafezinho,Alimentação e bebidas,2021,12,0.0419,4.37
+1201009,Cafezinho,Alimentação e bebidas,2022,12,0.0398,14.12
+1201009,Cafezinho,Alimentação e bebidas,2023,12,0.0429,5.37
+1201009,Cafezinho,Alimentação e bebidas,2024,12,0.0431,8.72
+1201009,Cafezinho,Alimentação e bebidas,2025,12,0.0448,15.49
+1201048,Cerveja,Alimentação e bebidas,2020,12,0.2963,2.95
+1201048,Cerveja,Alimentação e bebidas,2021,12,0.2919,4.82
+1201048,Cerveja,Alimentação e bebidas,2022,12,0.2778,6.42
+1201048,Cerveja,Alimentação e bebidas,2023,12,0.2794,5.23
+1201048,Cerveja,Alimentação e bebidas,2024,12,0.2812,5.83
+1201048,Cerveja,Alimentação e bebidas,2025,12,0.2841,3.11
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2020,12,0.0077,3.65
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2021,12,0.0076,-1.49
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2022,12,0.0067,6.76
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2023,12,0.0068,7.56
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2024,12,0.0071,3.77
+1201051,Outras bebidas alcoólicas,Alimentação e bebidas,2025,12,0.007,7.23
+1201052,Vinho,Alimentação e bebidas,2020,12,0.0081,8.73
+1201052,Vinho,Alimentação e bebidas,2021,12,0.0084,14.29
+1201052,Vinho,Alimentação e bebidas,2022,12,0.0089,-1.88
+1201052,Vinho,Alimentação e bebidas,2023,12,0.0082,-0.35
+1201052,Vinho,Alimentação e bebidas,2024,12,0.0078,-4.51
+1201052,Vinho,Alimentação e bebidas,2025,12,0.0071,10.94
+1201061,Doces,Alimentação e bebidas,2020,12,0.0045,5.03
+1201061,Doces,Alimentação e bebidas,2021,12,0.0045,8.68
+1201061,Doces,Alimentação e bebidas,2022,12,0.0044,8.85
+1201061,Doces,Alimentação e bebidas,2023,12,0.0046,5.4
+1201061,Doces,Alimentação e bebidas,2024,12,0.0047,4.71
+1201061,Doces,Alimentação e bebidas,2025,12,0.0046,4.89
+1201088,Sorvete,Alimentação e bebidas,2020,12,0.0516,1.85
+1201088,Sorvete,Alimentação e bebidas,2021,12,0.0503,7.97
+1201088,Sorvete,Alimentação e bebidas,2022,12,0.0491,18.28
+1201088,Sorvete,Alimentação e bebidas,2023,12,0.0548,9.67
+1201088,Sorvete,Alimentação e bebidas,2024,12,0.0574,8.9
+1201088,Sorvete,Alimentação e bebidas,2025,12,0.0596,10.23
+2101001,Aluguel residencial,Habitação,2020,12,3.7845,2.77
+2101001,Aluguel residencial,Habitação,2021,12,3.7226,6.97
+2101001,Aluguel residencial,Habitação,2022,12,3.6214,8.68
+2101001,Aluguel residencial,Habitação,2023,12,3.7157,3.2
+2101001,Aluguel residencial,Habitação,2024,12,3.6634,3.44
+2101001,Aluguel residencial,Habitação,2025,12,3.6143,6.04
+2101002,Condomínio,Habitação,2020,12,2.3058,2.59
+2101002,Condomínio,Habitação,2021,12,2.2663,4.31
+2101002,Condomínio,Habitação,2022,12,2.1526,6.8
+2101002,Condomínio,Habitação,2023,12,2.1674,6.74
+2101002,Condomínio,Habitação,2024,12,2.209,6.24
+2101002,Condomínio,Habitação,2025,12,2.2399,5.14
+2101004,Taxa de água e esgoto,Habitação,2020,12,1.8205,2.59
+2101004,Taxa de água e esgoto,Habitação,2021,12,1.7869,5.15
+2101004,Taxa de água e esgoto,Habitação,2022,12,1.7044,9.24
+2101004,Taxa de água e esgoto,Habitação,2023,12,1.7616,10.06
+2101004,Taxa de água e esgoto,Habitação,2024,12,1.8536,5.16
+2101004,Taxa de água e esgoto,Habitação,2025,12,1.8603,4.49
+2101012,Mudança,Habitação,2020,12,0.0016,-7.0
+2101012,Mudança,Habitação,2021,12,0.0014,37.08
+2101012,Mudança,Habitação,2022,12,0.0017,12.53
+2101012,Mudança,Habitação,2023,12,0.0019,0.0
+2101012,Mudança,Habitação,2024,12,0.0018,2.39
+2101012,Mudança,Habitação,2025,12,0.0017,2.55
+2103005,Ferragens,Habitação,2020,12,0.0092,9.46
+2103005,Ferragens,Habitação,2021,12,0.0096,18.88
+2103005,Ferragens,Habitação,2022,12,0.0105,8.51
+2103005,Ferragens,Habitação,2023,12,0.0108,-2.91
+2103005,Ferragens,Habitação,2024,12,0.01,-1.91
+2103005,Ferragens,Habitação,2025,12,0.0094,1.7
+2103008,Material de eletricidade,Habitação,2020,12,0.0149,7.66
+2103008,Material de eletricidade,Habitação,2021,12,0.0155,2.4
+2103008,Material de eletricidade,Habitação,2022,12,0.0143,1.42
+2103008,Material de eletricidade,Habitação,2023,12,0.0137,-2.47
+2103008,Material de eletricidade,Habitação,2024,12,0.0128,1.72
+2103008,Material de eletricidade,Habitação,2025,12,0.0124,0.66
+2103012,Vidro,Habitação,2020,12,0.0031,-1.82
+2103012,Vidro,Habitação,2021,12,0.0029,2.62
+2103012,Vidro,Habitação,2022,12,0.0028,6.68
+2103012,Vidro,Habitação,2023,12,0.0028,1.29
+2103012,Vidro,Habitação,2024,12,0.0027,-1.61
+2103012,Vidro,Habitação,2025,12,0.0025,2.52
+2103014,Tinta,Habitação,2020,12,0.2466,8.18
+2103014,Tinta,Habitação,2021,12,0.2555,18.23
+2103014,Tinta,Habitação,2022,12,0.2744,18.57
+2103014,Tinta,Habitação,2023,12,0.3074,3.65
+2103014,Tinta,Habitação,2024,12,0.3045,0.49
+2103014,Tinta,Habitação,2025,12,0.292,6.45
+2103032,Revestimento de piso e parede,Habitação,2020,12,0.2253,13.39
+2103032,Revestimento de piso e parede,Habitação,2021,12,0.2444,21.2
+2103032,Revestimento de piso e parede,Habitação,2022,12,0.2692,8.01
+2103032,Revestimento de piso e parede,Habitação,2023,12,0.2747,-2.14
+2103032,Revestimento de piso e parede,Habitação,2024,12,0.2569,0.12
+2103032,Revestimento de piso e parede,Habitação,2025,12,0.2454,-0.06
+2103038,Madeira e taco,Habitação,2020,12,0.0158,3.25
+2103038,Madeira e taco,Habitação,2021,12,0.0156,4.72
+2103038,Madeira e taco,Habitação,2022,12,0.0147,-1.55
+2103038,Madeira e taco,Habitação,2023,12,0.0139,1.85
+2103038,Madeira e taco,Habitação,2024,12,0.0135,-2.06
+2103038,Madeira e taco,Habitação,2025,12,0.0127,0.4
+2103039,Cimento,Habitação,2020,12,0.0244,16.99
+2103039,Cimento,Habitação,2021,12,0.0271,2.97
+2103039,Cimento,Habitação,2022,12,0.0254,14.37
+2103039,Cimento,Habitação,2023,12,0.0274,-0.73
+2103039,Cimento,Habitação,2024,12,0.0262,0.81
+2103039,Cimento,Habitação,2025,12,0.0251,4.87
+2103040,Tijolo,Habitação,2020,12,0.0215,29.77
+2103040,Tijolo,Habitação,2021,12,0.0267,-0.18
+2103040,Tijolo,Habitação,2022,12,0.0244,4.31
+2103040,Tijolo,Habitação,2023,12,0.024,-0.85
+2103040,Tijolo,Habitação,2024,12,0.0229,4.02
+2103040,Tijolo,Habitação,2025,12,0.0227,7.33
+2103041,Material hidráulico,Habitação,2020,12,0.0366,18.18
+2103041,Material hidráulico,Habitação,2021,12,0.0415,23.12
+2103041,Material hidráulico,Habitação,2022,12,0.0465,3.58
+2103041,Material hidráulico,Habitação,2023,12,0.0452,-3.4
+2103041,Material hidráulico,Habitação,2024,12,0.0416,-0.76
+2103041,Material hidráulico,Habitação,2025,12,0.0394,4.13
+2103042,Mão de obra,Habitação,2020,12,0.6753,-0.4
+2103042,Mão de obra,Habitação,2021,12,0.6437,1.42
+2103042,Mão de obra,Habitação,2022,12,0.5937,3.78
+2103042,Mão de obra,Habitação,2023,12,0.5815,5.88
+2103042,Mão de obra,Habitação,2024,12,0.5882,7.08
+2103042,Mão de obra,Habitação,2025,12,0.6008,7.42
+2103048,Areia,Habitação,2020,12,0.0136,11.75
+2103048,Areia,Habitação,2021,12,0.0145,10.93
+2103048,Areia,Habitação,2022,12,0.0148,1.4
+2103048,Areia,Habitação,2023,12,0.0141,1.87
+2103048,Areia,Habitação,2024,12,0.0138,5.06
+2103048,Areia,Habitação,2025,12,0.0138,3.11
+2103049,Pedras,Habitação,2020,12,0.0005,0.69
+2103049,Pedras,Habitação,2021,12,0.0005,-6.31
+2103049,Pedras,Habitação,2022,12,0.0004,1.58
+2103049,Pedras,Habitação,2023,12,0.0004,-1.31
+2103049,Pedras,Habitação,2024,12,0.0004,7.38
+2103049,Pedras,Habitação,2025,12,0.0004,0.97
+2103055,Telha,Habitação,2020,12,0.0384,14.65
+2103055,Telha,Habitação,2021,12,0.0422,8.22
+2103055,Telha,Habitação,2022,12,0.0412,8.05
+2103055,Telha,Habitação,2023,12,0.0425,0.56
+2103055,Telha,Habitação,2024,12,0.041,2.76
+2103055,Telha,Habitação,2025,12,0.0402,2.04
+2104003,Saco para lixo,Habitação,2020,12,0.0054,-2.67
+2104003,Saco para lixo,Habitação,2021,12,0.005,0.14
+2104003,Saco para lixo,Habitação,2022,12,0.0045,-1.85
+2104003,Saco para lixo,Habitação,2023,12,0.0043,3.87
+2104003,Saco para lixo,Habitação,2024,12,0.0043,-3.22
+2104003,Saco para lixo,Habitação,2025,12,0.004,-0.24
+2104005,Água sanitária,Habitação,2020,12,0.0628,5.76
+2104005,Água sanitária,Habitação,2021,12,0.0635,8.41
+2104005,Água sanitária,Habitação,2022,12,0.0627,8.75
+2104005,Água sanitária,Habitação,2023,12,0.0644,0.61
+2104005,Água sanitária,Habitação,2024,12,0.062,0.33
+2104005,Água sanitária,Habitação,2025,12,0.0592,5.48
+2104008,Detergente,Habitação,2020,12,0.1464,9.76
+2104008,Detergente,Habitação,2021,12,0.1537,8.36
+2104008,Detergente,Habitação,2022,12,0.1513,17.48
+2104008,Detergente,Habitação,2023,12,0.1682,-0.6
+2104008,Detergente,Habitação,2024,12,0.1597,-0.28
+2104008,Detergente,Habitação,2025,12,0.1519,5.74
+2104009,Sabão em pó,Habitação,2020,12,0.2284,1.81
+2104009,Sabão em pó,Habitação,2021,12,0.2223,6.87
+2104009,Sabão em pó,Habitação,2022,12,0.2158,28.61
+2104009,Sabão em pó,Habitação,2023,12,0.2624,0.51
+2104009,Sabão em pó,Habitação,2024,12,0.2523,-3.86
+2104009,Sabão em pó,Habitação,2025,12,0.2312,2.21
+2104012,Desinfetante,Habitação,2020,12,0.0596,0.6
+2104012,Desinfetante,Habitação,2021,12,0.0573,3.4
+2104012,Desinfetante,Habitação,2022,12,0.0539,14.42
+2104012,Desinfetante,Habitação,2023,12,0.0583,6.41
+2104012,Desinfetante,Habitação,2024,12,0.0594,1.61
+2104012,Desinfetante,Habitação,2025,12,0.0575,7.6
+2104015,Sabão em barra,Habitação,2020,12,0.0297,9.13
+2104015,Sabão em barra,Habitação,2021,12,0.0309,8.52
+2104015,Sabão em barra,Habitação,2022,12,0.0305,11.44
+2104015,Sabão em barra,Habitação,2023,12,0.0321,-5.37
+2104015,Sabão em barra,Habitação,2024,12,0.0292,-5.2
+2104015,Sabão em barra,Habitação,2025,12,0.0263,3.44
+2104016,Esponja de limpeza,Habitação,2020,12,0.0042,1.42
+2104016,Esponja de limpeza,Habitação,2021,12,0.0041,20.0
+2104016,Esponja de limpeza,Habitação,2022,12,0.0043,14.95
+2104016,Esponja de limpeza,Habitação,2023,12,0.0047,1.41
+2104016,Esponja de limpeza,Habitação,2024,12,0.0046,-0.34
+2104016,Esponja de limpeza,Habitação,2025,12,0.0044,-5.56
+2104019,Sabão líquido,Habitação,2020,12,0.0061,1.78
+2104019,Sabão líquido,Habitação,2021,12,0.006,14.71
+2104019,Sabão líquido,Habitação,2022,12,0.0061,15.83
+2104019,Sabão líquido,Habitação,2023,12,0.0067,1.5
+2104019,Sabão líquido,Habitação,2024,12,0.0065,-1.37
+2104019,Sabão líquido,Habitação,2025,12,0.0062,1.68
+2104020,Limpador multiuso,Habitação,2020,12,0.0267,5.82
+2104020,Limpador multiuso,Habitação,2021,12,0.0271,5.4
+2104020,Limpador multiuso,Habitação,2022,12,0.0259,16.38
+2104020,Limpador multiuso,Habitação,2023,12,0.0285,7.03
+2104020,Limpador multiuso,Habitação,2024,12,0.0291,5.89
+2104020,Limpador multiuso,Habitação,2025,12,0.0294,0.08
+2104041,Papel toalha,Habitação,2020,12,0.005,-3.57
+2104041,Papel toalha,Habitação,2021,12,0.0046,7.09
+2104041,Papel toalha,Habitação,2022,12,0.0046,4.55
+2104041,Papel toalha,Habitação,2023,12,0.0045,13.64
+2104041,Papel toalha,Habitação,2024,12,0.0049,2.96
+2104041,Papel toalha,Habitação,2025,12,0.0048,-6.19
+2104085,Amaciante e alvejante,Habitação,2020,12,0.1685,4.27
+2104085,Amaciante e alvejante,Habitação,2021,12,0.1681,5.48
+2104085,Amaciante e alvejante,Habitação,2022,12,0.161,18.34
+2104085,Amaciante e alvejante,Habitação,2023,12,0.1803,2.37
+2104085,Amaciante e alvejante,Habitação,2024,12,0.1764,0.79
+2104085,Amaciante e alvejante,Habitação,2025,12,0.1697,1.1
+2201003,Carvão vegetal,Habitação,2020,12,0.006,-0.28
+2201003,Carvão vegetal,Habitação,2021,12,0.0057,7.75
+2201003,Carvão vegetal,Habitação,2022,12,0.0057,8.58
+2201003,Carvão vegetal,Habitação,2023,12,0.0058,-1.08
+2201003,Carvão vegetal,Habitação,2024,12,0.0056,6.7
+2201003,Carvão vegetal,Habitação,2025,12,0.0056,7.93
+2201004,Gás de botijão,Habitação,2020,12,1.0653,9.22
+2201004,Gás de botijão,Habitação,2021,12,1.1123,36.99
+2201004,Gás de botijão,Habitação,2022,12,1.384,6.26
+2201004,Gás de botijão,Habitação,2023,12,1.3921,-6.9
+2201004,Gás de botijão,Habitação,2024,12,1.24,7.03
+2201004,Gás de botijão,Habitação,2025,12,1.2659,2.53
+2201005,Gás encanado,Habitação,2020,12,0.1342,-1.3
+2201005,Gás encanado,Habitação,2021,12,0.1271,28.5
+2201005,Gás encanado,Habitação,2022,12,0.1489,16.57
+2201005,Gás encanado,Habitação,2023,12,0.1632,5.42
+2201005,Gás encanado,Habitação,2024,12,0.1643,-1.27
+2201005,Gás encanado,Habitação,2025,12,0.1547,2.21
+2202003,Energia elétrica residencial,Habitação,2020,12,4.4082,9.13
+2202003,Energia elétrica residencial,Habitação,2021,12,4.6017,21.21
+2202003,Energia elétrica residencial,Habitação,2022,12,5.0706,-19.01
+2202003,Energia elétrica residencial,Habitação,2023,12,3.8808,9.51
+2202003,Energia elétrica residencial,Habitação,2024,12,4.0637,-0.37
+2202003,Energia elétrica residencial,Habitação,2025,12,3.8621,12.33
+3101002,Móvel para sala,Artigos de residência,2020,12,0.3696,-4.56
+3101002,Móvel para sala,Artigos de residência,2021,12,0.3376,12.84
+3101002,Móvel para sala,Artigos de residência,2022,12,0.3463,20.42
+3101002,Móvel para sala,Artigos de residência,2023,12,0.3945,5.05
+3101002,Móvel para sala,Artigos de residência,2024,12,0.3959,3.64
+3101002,Móvel para sala,Artigos de residência,2025,12,0.3914,2.72
+3101003,Móvel para quarto,Artigos de residência,2020,12,0.5002,-1.11
+3101003,Móvel para quarto,Artigos de residência,2021,12,0.4728,17.37
+3101003,Móvel para quarto,Artigos de residência,2022,12,0.5039,16.68
+3101003,Móvel para quarto,Artigos de residência,2023,12,0.556,1.14
+3101003,Móvel para quarto,Artigos de residência,2024,12,0.5376,4.78
+3101003,Móvel para quarto,Artigos de residência,2025,12,0.5371,5.24
+3101015,Móvel para copa e cozinha,Artigos de residência,2020,12,0.2121,-8.03
+3101015,Móvel para copa e cozinha,Artigos de residência,2021,12,0.1866,18.75
+3101015,Móvel para copa e cozinha,Artigos de residência,2022,12,0.201,22.74
+3101015,Móvel para copa e cozinha,Artigos de residência,2023,12,0.2337,8.89
+3101015,Móvel para copa e cozinha,Artigos de residência,2024,12,0.2432,2.32
+3101015,Móvel para copa e cozinha,Artigos de residência,2025,12,0.2375,6.13
+3101016,Móvel infantil,Artigos de residência,2020,12,0.0292,-5.91
+3101016,Móvel infantil,Artigos de residência,2021,12,0.0262,9.35
+3101016,Móvel infantil,Artigos de residência,2022,12,0.0258,2.65
+3101016,Móvel infantil,Artigos de residência,2023,12,0.0251,-0.37
+3101016,Móvel infantil,Artigos de residência,2024,12,0.024,3.28
+3101016,Móvel infantil,Artigos de residência,2025,12,0.0237,-0.74
+3101017,Colchão,Artigos de residência,2020,12,0.014,36.93
+3101017,Colchão,Artigos de residência,2021,12,0.0183,4.7
+3101017,Colchão,Artigos de residência,2022,12,0.0174,-0.12
+3101017,Colchão,Artigos de residência,2023,12,0.0167,-9.95
+3101017,Colchão,Artigos de residência,2024,12,0.0143,2.66
+3101017,Colchão,Artigos de residência,2025,12,0.014,3.1
+3102001,Artigos de iluminação,Artigos de residência,2020,12,0.0826,1.7
+3102001,Artigos de iluminação,Artigos de residência,2021,12,0.0804,4.18
+3102001,Artigos de iluminação,Artigos de residência,2022,12,0.0761,-0.08
+3102001,Artigos de iluminação,Artigos de residência,2023,12,0.0719,-7.02
+3102001,Artigos de iluminação,Artigos de residência,2024,12,0.0639,-8.91
+3102001,Artigos de iluminação,Artigos de residência,2025,12,0.0556,-6.31
+3102005,Tapete,Artigos de residência,2020,12,0.0624,2.02
+3102005,Tapete,Artigos de residência,2021,12,0.061,5.26
+3102005,Tapete,Artigos de residência,2022,12,0.0583,-1.94
+3102005,Tapete,Artigos de residência,2023,12,0.0541,-1.17
+3102005,Tapete,Artigos de residência,2024,12,0.0511,-4.72
+3102005,Tapete,Artigos de residência,2025,12,0.0464,-4.52
+3102006,Cortina,Artigos de residência,2020,12,0.0912,4.53
+3102006,Cortina,Artigos de residência,2021,12,0.0913,3.99
+3102006,Cortina,Artigos de residência,2022,12,0.0861,8.65
+3102006,Cortina,Artigos de residência,2023,12,0.0886,-3.04
+3102006,Cortina,Artigos de residência,2024,12,0.0821,-0.89
+3102006,Cortina,Artigos de residência,2025,12,0.0777,-1.65
+3102007,Utensílios de metal,Artigos de residência,2020,12,0.1617,6.66
+3102007,Utensílios de metal,Artigos de residência,2021,12,0.165,10.93
+3102007,Utensílios de metal,Artigos de residência,2022,12,0.1662,4.34
+3102007,Utensílios de metal,Artigos de residência,2023,12,0.1639,-0.08
+3102007,Utensílios de metal,Artigos de residência,2024,12,0.1566,-0.61
+3102007,Utensílios de metal,Artigos de residência,2025,12,0.1484,0.17
+3102009,Utensílios de vidro e louça,Artigos de residência,2020,12,0.0503,4.87
+3102009,Utensílios de vidro e louça,Artigos de residência,2021,12,0.0505,6.63
+3102009,Utensílios de vidro e louça,Artigos de residência,2022,12,0.0489,7.53
+3102009,Utensílios de vidro e louça,Artigos de residência,2023,12,0.0496,0.72
+3102009,Utensílios de vidro e louça,Artigos de residência,2024,12,0.0478,1.24
+3102009,Utensílios de vidro e louça,Artigos de residência,2025,12,0.0461,-1.49
+3102010,Utensílios de plástico,Artigos de residência,2020,12,0.0095,4.42
+3102010,Utensílios de plástico,Artigos de residência,2021,12,0.0094,4.16
+3102010,Utensílios de plástico,Artigos de residência,2022,12,0.009,8.8
+3102010,Utensílios de plástico,Artigos de residência,2023,12,0.0093,2.87
+3102010,Utensílios de plástico,Artigos de residência,2024,12,0.0092,1.21
+3102010,Utensílios de plástico,Artigos de residência,2025,12,0.0088,-3.61
+3102035,Flores naturais,Artigos de residência,2020,12,0.0056,16.17
+3102035,Flores naturais,Artigos de residência,2021,12,0.0063,5.04
+3102035,Flores naturais,Artigos de residência,2022,12,0.0059,5.46
+3102035,Flores naturais,Artigos de residência,2023,12,0.006,7.36
+3102035,Flores naturais,Artigos de residência,2024,12,0.0062,9.74
+3102035,Flores naturais,Artigos de residência,2025,12,0.0066,0.76
+3102337,Utensílios para bebê,Artigos de residência,2020,12,0.016,5.13
+3102337,Utensílios para bebê,Artigos de residência,2021,12,0.016,5.57
+3102337,Utensílios para bebê,Artigos de residência,2022,12,0.0153,5.3
+3102337,Utensílios para bebê,Artigos de residência,2023,12,0.0154,5.46
+3102337,Utensílios para bebê,Artigos de residência,2024,12,0.0155,-0.17
+3102337,Utensílios para bebê,Artigos de residência,2025,12,0.0147,4.27
+3103001,Roupa de cama,Artigos de residência,2020,12,0.185,10.82
+3103001,Roupa de cama,Artigos de residência,2021,12,0.1962,11.75
+3103001,Roupa de cama,Artigos de residência,2022,12,0.1989,6.15
+3103001,Roupa de cama,Artigos de residência,2023,12,0.2,-1.49
+3103001,Roupa de cama,Artigos de residência,2024,12,0.1883,-0.92
+3103001,Roupa de cama,Artigos de residência,2025,12,0.1779,-1.31
+3103003,Roupa de banho,Artigos de residência,2020,12,0.0054,4.02
+3103003,Roupa de banho,Artigos de residência,2021,12,0.0053,9.37
+3103003,Roupa de banho,Artigos de residência,2022,12,0.0053,7.4
+3103003,Roupa de banho,Artigos de residência,2023,12,0.0054,3.34
+3103003,Roupa de banho,Artigos de residência,2024,12,0.0053,-1.11
+3103003,Roupa de banho,Artigos de residência,2025,12,0.005,1.53
+3201001,Refrigerador,Artigos de residência,2020,12,0.3435,2.31
+3201001,Refrigerador,Artigos de residência,2021,12,0.3362,20.21
+3201001,Refrigerador,Artigos de residência,2022,12,0.367,15.09
+3201001,Refrigerador,Artigos de residência,2023,12,0.3996,-1.9
+3201001,Refrigerador,Artigos de residência,2024,12,0.3749,-1.28
+3201001,Refrigerador,Artigos de residência,2025,12,0.353,-6.79
+3201002,Ar-condicionado,Artigos de residência,2020,12,0.1031,12.53
+3201002,Ar-condicionado,Artigos de residência,2021,12,0.1111,-0.89
+3201002,Ar-condicionado,Artigos de residência,2022,12,0.0999,8.59
+3201002,Ar-condicionado,Artigos de residência,2023,12,0.1027,23.73
+3201002,Ar-condicionado,Artigos de residência,2024,12,0.1215,0.54
+3201002,Ar-condicionado,Artigos de residência,2025,12,0.1172,-9.83
+3201006,Máquina de lavar roupa,Artigos de residência,2020,12,0.2472,3.3
+3201006,Máquina de lavar roupa,Artigos de residência,2021,12,0.2444,14.73
+3201006,Máquina de lavar roupa,Artigos de residência,2022,12,0.2547,8.65
+3201006,Máquina de lavar roupa,Artigos de residência,2023,12,0.262,-1.43
+3201006,Máquina de lavar roupa,Artigos de residência,2024,12,0.2468,-2.28
+3201006,Máquina de lavar roupa,Artigos de residência,2025,12,0.2301,-3.34
+3201013,Ventilador,Artigos de residência,2020,12,0.0194,8.31
+3201013,Ventilador,Artigos de residência,2021,12,0.0199,6.64
+3201013,Ventilador,Artigos de residência,2022,12,0.0193,4.56
+3201013,Ventilador,Artigos de residência,2023,12,0.0191,3.18
+3201013,Ventilador,Artigos de residência,2024,12,0.019,3.81
+3201013,Ventilador,Artigos de residência,2025,12,0.0187,-7.26
+3201021,Fogão,Artigos de residência,2020,12,0.1681,8.82
+3201021,Fogão,Artigos de residência,2021,12,0.175,9.48
+3201021,Fogão,Artigos de residência,2022,12,0.174,15.85
+3201021,Fogão,Artigos de residência,2023,12,0.1907,3.28
+3201021,Fogão,Artigos de residência,2024,12,0.1883,-2.71
+3201021,Fogão,Artigos de residência,2025,12,0.1746,-5.54
+3201050,Chuveiro elétrico,Artigos de residência,2020,12,0.0069,8.45
+3201050,Chuveiro elétrico,Artigos de residência,2021,12,0.0071,11.49
+3201050,Chuveiro elétrico,Artigos de residência,2022,12,0.0072,11.37
+3201050,Chuveiro elétrico,Artigos de residência,2023,12,0.0077,5.63
+3201050,Chuveiro elétrico,Artigos de residência,2024,12,0.0077,9.4
+3201050,Chuveiro elétrico,Artigos de residência,2025,12,0.008,-0.08
+3202001,Televisor,Artigos de residência,2020,12,0.4413,16.63
+3202001,Televisor,Artigos de residência,2021,12,0.4924,19.16
+3202001,Televisor,Artigos de residência,2022,12,0.5334,-8.61
+3202001,Televisor,Artigos de residência,2023,12,0.461,-10.41
+3202001,Televisor,Artigos de residência,2024,12,0.3948,1.8
+3202001,Televisor,Artigos de residência,2025,12,0.3832,-5.96
+3202003,Aparelho de som,Artigos de residência,2020,12,0.0125,5.42
+3202003,Aparelho de som,Artigos de residência,2021,12,0.0126,2.7
+3202003,Aparelho de som,Artigos de residência,2022,12,0.0117,-9.05
+3202003,Aparelho de som,Artigos de residência,2023,12,0.01,-0.7
+3202003,Aparelho de som,Artigos de residência,2024,12,0.0096,4.16
+3202003,Aparelho de som,Artigos de residência,2025,12,0.0096,-3.16
+3202008,Videogame (console),Artigos de residência,2020,12,0.0028,14.31
+3202008,Videogame (console),Artigos de residência,2021,12,0.0031,21.9
+3202008,Videogame (console),Artigos de residência,2022,12,0.0034,-11.48
+3202008,Videogame (console),Artigos de residência,2023,12,0.0028,-1.52
+3202008,Videogame (console),Artigos de residência,2024,12,0.0027,-2.61
+3202008,Videogame (console),Artigos de residência,2025,12,0.0025,8.26
+3202028,Computador pessoal,Artigos de residência,2020,12,0.2983,22.47
+3202028,Computador pessoal,Artigos de residência,2021,12,0.3496,-1.4
+3202028,Computador pessoal,Artigos de residência,2022,12,0.3133,-8.14
+3202028,Computador pessoal,Artigos de residência,2023,12,0.2721,-6.55
+3202028,Computador pessoal,Artigos de residência,2024,12,0.243,1.9
+3202028,Computador pessoal,Artigos de residência,2025,12,0.2362,-0.26
+3301002,Conserto de refrigerador,Artigos de residência,2020,12,0.0161,1.83
+3301002,Conserto de refrigerador,Artigos de residência,2021,12,0.0157,8.69
+3301002,Conserto de refrigerador,Artigos de residência,2022,12,0.0155,12.26
+3301002,Conserto de refrigerador,Artigos de residência,2023,12,0.0165,3.88
+3301002,Conserto de refrigerador,Artigos de residência,2024,12,0.0165,1.43
+3301002,Conserto de refrigerador,Artigos de residência,2025,12,0.016,5.89
+3301006,Conserto de televisor,Artigos de residência,2020,12,0.0021,-5.07
+3301006,Conserto de televisor,Artigos de residência,2021,12,0.0019,-0.11
+3301006,Conserto de televisor,Artigos de residência,2022,12,0.0018,10.99
+3301006,Conserto de televisor,Artigos de residência,2023,12,0.0019,2.32
+3301006,Conserto de televisor,Artigos de residência,2024,12,0.0018,0.49
+3301006,Conserto de televisor,Artigos de residência,2025,12,0.0018,2.24
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2020,12,0.0045,7.65
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2021,12,0.0047,1.67
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2022,12,0.0043,15.29
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2023,12,0.0047,4.08
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2024,12,0.0047,6.42
+3301015,Conserto de máquina de lavar roupa,Artigos de residência,2025,12,0.0048,3.32
+3301022,Reforma de estofado,Artigos de residência,2020,12,0.0459,2.08
+3301022,Reforma de estofado,Artigos de residência,2021,12,0.0449,10.73
+3301022,Reforma de estofado,Artigos de residência,2022,12,0.0452,9.35
+3301022,Reforma de estofado,Artigos de residência,2023,12,0.0467,5.19
+3301022,Reforma de estofado,Artigos de residência,2024,12,0.0469,2.54
+3301022,Reforma de estofado,Artigos de residência,2025,12,0.0459,7.64
+3301088,Conserto de aparelho celular,Artigos de residência,2020,12,0.0676,3.4
+3301088,Conserto de aparelho celular,Artigos de residência,2021,12,0.0668,3.62
+3301088,Conserto de aparelho celular,Artigos de residência,2022,12,0.0628,5.25
+3301088,Conserto de aparelho celular,Artigos de residência,2023,12,0.0627,-0.99
+3301088,Conserto de aparelho celular,Artigos de residência,2024,12,0.0594,-1.55
+3301088,Conserto de aparelho celular,Artigos de residência,2025,12,0.0557,2.12
+3301130,Conserto de bicicleta,Artigos de residência,2020,12,0.1784,15.24
+3301130,Conserto de bicicleta,Artigos de residência,2021,12,0.1969,9.02
+3301130,Conserto de bicicleta,Artigos de residência,2022,12,0.195,10.17
+3301130,Conserto de bicicleta,Artigos de residência,2023,12,0.2027,8.84
+3301130,Conserto de bicicleta,Artigos de residência,2024,12,0.2109,6.51
+3301130,Conserto de bicicleta,Artigos de residência,2025,12,0.2141,8.1
+4101002,Calça comprida masculina,Vestuário,2020,12,0.2978,-0.33
+4101002,Calça comprida masculina,Vestuário,2021,12,0.2838,11.23
+4101002,Calça comprida masculina,Vestuário,2022,12,0.2866,19.39
+4101002,Calça comprida masculina,Vestuário,2023,12,0.3238,2.95
+4101002,Calça comprida masculina,Vestuário,2024,12,0.3187,2.28
+4101002,Calça comprida masculina,Vestuário,2025,12,0.311,4.72
+4101005,Agasalho masculino,Vestuário,2020,12,0.0235,-9.01
+4101005,Agasalho masculino,Vestuário,2021,12,0.0205,12.38
+4101005,Agasalho masculino,Vestuário,2022,12,0.0207,20.15
+4101005,Agasalho masculino,Vestuário,2023,12,0.0238,0.2
+4101005,Agasalho masculino,Vestuário,2024,12,0.0228,-0.49
+4101005,Agasalho masculino,Vestuário,2025,12,0.0219,5.58
+4101006,Bermuda/short masculino,Vestuário,2020,12,0.1781,1.89
+4101006,Bermuda/short masculino,Vestuário,2021,12,0.1734,10.54
+4101006,Bermuda/short masculino,Vestuário,2022,12,0.1742,18.85
+4101006,Bermuda/short masculino,Vestuário,2023,12,0.1957,2.16
+4101006,Bermuda/short masculino,Vestuário,2024,12,0.1915,1.55
+4101006,Bermuda/short masculino,Vestuário,2025,12,0.1854,5.68
+4101008,Cueca,Vestuário,2020,12,0.0073,2.15
+4101008,Cueca,Vestuário,2021,12,0.0071,11.75
+4101008,Cueca,Vestuário,2022,12,0.0073,12.89
+4101008,Cueca,Vestuário,2023,12,0.0078,0.21
+4101008,Cueca,Vestuário,2024,12,0.0075,-0.74
+4101008,Cueca,Vestuário,2025,12,0.0071,2.51
+4101009,Camisa/camiseta masculina,Vestuário,2020,12,0.5847,-0.52
+4101009,Camisa/camiseta masculina,Vestuário,2021,12,0.5563,13.96
+4101009,Camisa/camiseta masculina,Vestuário,2022,12,0.5762,22.15
+4101009,Camisa/camiseta masculina,Vestuário,2023,12,0.6655,4.7
+4101009,Camisa/camiseta masculina,Vestuário,2024,12,0.6662,3.89
+4101009,Camisa/camiseta masculina,Vestuário,2025,12,0.66,5.82
+4102002,Calça comprida feminina,Vestuário,2020,12,0.329,-4.05
+4102002,Calça comprida feminina,Vestuário,2021,12,0.302,8.76
+4102002,Calça comprida feminina,Vestuário,2022,12,0.2982,24.27
+4102002,Calça comprida feminina,Vestuário,2023,12,0.3508,1.09
+4102002,Calça comprida feminina,Vestuário,2024,12,0.3389,1.64
+4102002,Calça comprida feminina,Vestuário,2025,12,0.3286,3.44
+4102003,Agasalho feminino,Vestuário,2020,12,0.0285,-13.79
+4102003,Agasalho feminino,Vestuário,2021,12,0.0235,7.41
+4102003,Agasalho feminino,Vestuário,2022,12,0.0228,24.92
+4102003,Agasalho feminino,Vestuário,2023,12,0.0273,3.8
+4102003,Agasalho feminino,Vestuário,2024,12,0.0271,-2.14
+4102003,Agasalho feminino,Vestuário,2025,12,0.0254,3.99
+4102004,Saia,Vestuário,2020,12,0.0099,-7.38
+4102004,Saia,Vestuário,2021,12,0.0087,3.24
+4102004,Saia,Vestuário,2022,12,0.0082,20.73
+4102004,Saia,Vestuário,2023,12,0.0094,4.15
+4102004,Saia,Vestuário,2024,12,0.0094,4.24
+4102004,Saia,Vestuário,2025,12,0.0094,2.4
+4102005,Vestido,Vestuário,2020,12,0.3089,-4.48
+4102005,Vestido,Vestuário,2021,12,0.2823,8.67
+4102005,Vestido,Vestuário,2022,12,0.2789,25.98
+4102005,Vestido,Vestuário,2023,12,0.3321,-1.81
+4102005,Vestido,Vestuário,2024,12,0.3117,0.7
+4102005,Vestido,Vestuário,2025,12,0.2994,3.24
+4102008,Blusa,Vestuário,2020,12,0.542,-4.74
+4102008,Blusa,Vestuário,2021,12,0.4941,11.5
+4102008,Blusa,Vestuário,2022,12,0.5004,19.76
+4102008,Blusa,Vestuário,2023,12,0.5667,1.24
+4102008,Blusa,Vestuário,2024,12,0.5484,1.86
+4102008,Blusa,Vestuário,2025,12,0.5329,3.74
+4102010,Lingerie,Vestuário,2020,12,0.1133,1.95
+4102010,Lingerie,Vestuário,2021,12,0.1104,7.85
+4102010,Lingerie,Vestuário,2022,12,0.1081,9.9
+4102010,Lingerie,Vestuário,2023,12,0.1124,1.89
+4102010,Lingerie,Vestuário,2024,12,0.1095,4.9
+4102010,Lingerie,Vestuário,2025,12,0.1095,1.88
+4102013,Bermuda/short feminino,Vestuário,2020,12,0.0721,-2.94
+4102013,Bermuda/short feminino,Vestuário,2021,12,0.0668,7.28
+4102013,Bermuda/short feminino,Vestuário,2022,12,0.0651,18.12
+4102013,Bermuda/short feminino,Vestuário,2023,12,0.0728,2.84
+4102013,Bermuda/short feminino,Vestuário,2024,12,0.0718,4.53
+4102013,Bermuda/short feminino,Vestuário,2025,12,0.0715,4.37
+4103001,Uniforme escolar,Vestuário,2020,12,0.0835,5.37
+4103001,Uniforme escolar,Vestuário,2021,12,0.0842,9.57
+4103001,Uniforme escolar,Vestuário,2022,12,0.0838,9.04
+4103001,Uniforme escolar,Vestuário,2023,12,0.0864,5.05
+4103001,Uniforme escolar,Vestuário,2024,12,0.0867,3.76
+4103001,Uniforme escolar,Vestuário,2025,12,0.0857,7.25
+4103002,Calça comprida infantil,Vestuário,2020,12,0.078,-2.43
+4103002,Calça comprida infantil,Vestuário,2021,12,0.0729,8.04
+4103002,Calça comprida infantil,Vestuário,2022,12,0.0713,17.8
+4103002,Calça comprida infantil,Vestuário,2023,12,0.0796,3.02
+4103002,Calça comprida infantil,Vestuário,2024,12,0.0783,-1.2
+4103002,Calça comprida infantil,Vestuário,2025,12,0.0737,4.18
+4103005,Agasalho infantil,Vestuário,2020,12,0.009,-10.53
+4103005,Agasalho infantil,Vestuário,2021,12,0.0077,4.32
+4103005,Agasalho infantil,Vestuário,2022,12,0.0073,25.54
+4103005,Agasalho infantil,Vestuário,2023,12,0.0088,3.8
+4103005,Agasalho infantil,Vestuário,2024,12,0.0087,-1.03
+4103005,Agasalho infantil,Vestuário,2025,12,0.0083,-1.54
+4103007,Vestido infantil,Vestuário,2020,12,0.0572,0.67
+4103007,Vestido infantil,Vestuário,2021,12,0.055,3.45
+4103007,Vestido infantil,Vestuário,2022,12,0.0517,16.73
+4103007,Vestido infantil,Vestuário,2023,12,0.0573,4.49
+4103007,Vestido infantil,Vestuário,2024,12,0.0573,1.65
+4103007,Vestido infantil,Vestuário,2025,12,0.0556,3.22
+4103008,Bermuda/short infantil,Vestuário,2020,12,0.06,-4.26
+4103008,Bermuda/short infantil,Vestuário,2021,12,0.0549,7.77
+4103008,Bermuda/short infantil,Vestuário,2022,12,0.0539,16.83
+4103008,Bermuda/short infantil,Vestuário,2023,12,0.0592,-0.81
+4103008,Bermuda/short infantil,Vestuário,2024,12,0.0562,-1.26
+4103008,Bermuda/short infantil,Vestuário,2025,12,0.0529,-0.99
+4103011,Camisa/camiseta infantil,Vestuário,2020,12,0.1988,-0.15
+4103011,Camisa/camiseta infantil,Vestuário,2021,12,0.19,8.18
+4103011,Camisa/camiseta infantil,Vestuário,2022,12,0.1866,16.51
+4103011,Camisa/camiseta infantil,Vestuário,2023,12,0.2056,-0.66
+4103011,Camisa/camiseta infantil,Vestuário,2024,12,0.1952,1.11
+4103011,Camisa/camiseta infantil,Vestuário,2025,12,0.1884,2.69
+4103031,Conjunto infantil,Vestuário,2020,12,0.1433,-0.0
+4103031,Conjunto infantil,Vestuário,2021,12,0.137,9.26
+4103031,Conjunto infantil,Vestuário,2022,12,0.1359,10.62
+4103031,Conjunto infantil,Vestuário,2023,12,0.1422,2.97
+4103031,Conjunto infantil,Vestuário,2024,12,0.14,2.21
+4103031,Conjunto infantil,Vestuário,2025,12,0.1365,4.51
+4201002,Sapato masculino,Vestuário,2020,12,0.1568,-3.2
+4201002,Sapato masculino,Vestuário,2021,12,0.1451,11.25
+4201002,Sapato masculino,Vestuário,2022,12,0.1467,19.61
+4201002,Sapato masculino,Vestuário,2023,12,0.1661,5.88
+4201002,Sapato masculino,Vestuário,2024,12,0.1682,2.97
+4201002,Sapato masculino,Vestuário,2025,12,0.1653,6.71
+4201003,Sapato feminino,Vestuário,2020,12,0.2791,-2.91
+4201003,Sapato feminino,Vestuário,2021,12,0.2594,10.61
+4201003,Sapato feminino,Vestuário,2022,12,0.2606,15.41
+4201003,Sapato feminino,Vestuário,2023,12,0.2846,5.48
+4201003,Sapato feminino,Vestuário,2024,12,0.2869,3.04
+4201003,Sapato feminino,Vestuário,2025,12,0.2822,5.31
+4201004,Sapato infantil,Vestuário,2020,12,0.0283,-4.66
+4201004,Sapato infantil,Vestuário,2021,12,0.0258,6.12
+4201004,Sapato infantil,Vestuário,2022,12,0.0247,19.12
+4201004,Sapato infantil,Vestuário,2023,12,0.0279,7.61
+4201004,Sapato infantil,Vestuário,2024,12,0.0288,6.24
+4201004,Sapato infantil,Vestuário,2025,12,0.0292,3.28
+4201015,Bolsa,Vestuário,2020,12,0.0629,0.03
+4201015,Bolsa,Vestuário,2021,12,0.0601,9.46
+4201015,Bolsa,Vestuário,2022,12,0.0598,16.22
+4201015,Bolsa,Vestuário,2023,12,0.066,3.12
+4201015,Bolsa,Vestuário,2024,12,0.0652,0.35
+4201015,Bolsa,Vestuário,2025,12,0.0624,2.35
+4201040,Mochila,Vestuário,2020,12,0.0105,-11.79
+4201040,Mochila,Vestuário,2021,12,0.0088,9.31
+4201040,Mochila,Vestuário,2022,12,0.0087,16.44
+4201040,Mochila,Vestuário,2023,12,0.0096,8.17
+4201040,Mochila,Vestuário,2024,12,0.01,2.05
+4201040,Mochila,Vestuário,2025,12,0.0097,0.66
+4201063,Tênis,Vestuário,2020,12,0.4531,-0.28
+4201063,Tênis,Vestuário,2021,12,0.4323,10.62
+4201063,Tênis,Vestuário,2022,12,0.4343,16.8
+4201063,Tênis,Vestuário,2023,12,0.4797,7.14
+4201063,Tênis,Vestuário,2024,12,0.4912,2.15
+4201063,Tênis,Vestuário,2025,12,0.4787,2.84
+4201098,Sandália/chinelo,Vestuário,2020,12,0.2068,-4.14
+4201098,Sandália/chinelo,Vestuário,2021,12,0.1893,6.6
+4201098,Sandália/chinelo,Vestuário,2022,12,0.1834,16.63
+4201098,Sandália/chinelo,Vestuário,2023,12,0.2023,2.77
+4201098,Sandália/chinelo,Vestuário,2024,12,0.199,3.38
+4201098,Sandália/chinelo,Vestuário,2025,12,0.196,5.46
+4301001,Bijuteria,Vestuário,2020,12,0.0171,0.2
+4301001,Bijuteria,Vestuário,2021,12,0.0164,13.91
+4301001,Bijuteria,Vestuário,2022,12,0.017,17.38
+4301001,Bijuteria,Vestuário,2023,12,0.0189,4.75
+4301001,Bijuteria,Vestuário,2024,12,0.0189,2.37
+4301001,Bijuteria,Vestuário,2025,12,0.0184,9.88
+4301002,Joia,Vestuário,2020,12,0.1319,21.33
+4301002,Joia,Vestuário,2021,12,0.153,14.18
+4301002,Joia,Vestuário,2022,12,0.1589,1.04
+4301002,Joia,Vestuário,2023,12,0.152,1.26
+4301002,Joia,Vestuário,2024,12,0.1471,18.6
+4301002,Joia,Vestuário,2025,12,0.1664,25.4
+4301004,Relógio de pulso,Vestuário,2020,12,0.0506,5.36
+4301004,Relógio de pulso,Vestuário,2021,12,0.051,8.1
+4301004,Relógio de pulso,Vestuário,2022,12,0.05,7.39
+4301004,Relógio de pulso,Vestuário,2023,12,0.0508,1.08
+4301004,Relógio de pulso,Vestuário,2024,12,0.0492,1.28
+4301004,Relógio de pulso,Vestuário,2025,12,0.0476,3.03
+4401001,Tecido,Vestuário,2020,12,0.0454,7.67
+4401001,Tecido,Vestuário,2021,12,0.0468,8.3
+4401001,Tecido,Vestuário,2022,12,0.046,9.35
+4401001,Tecido,Vestuário,2023,12,0.0476,-0.12
+4401001,Tecido,Vestuário,2024,12,0.0455,0.62
+4401001,Tecido,Vestuário,2025,12,0.0437,1.52
+4401002,Artigos de armarinho,Vestuário,2020,12,0.0097,6.6
+4401002,Artigos de armarinho,Vestuário,2021,12,0.0099,9.02
+4401002,Artigos de armarinho,Vestuário,2022,12,0.0098,7.05
+4401002,Artigos de armarinho,Vestuário,2023,12,0.0099,2.2
+4401002,Artigos de armarinho,Vestuário,2024,12,0.0097,4.92
+4401002,Artigos de armarinho,Vestuário,2025,12,0.0097,3.37
+5101001,Ônibus urbano,Transportes,2020,12,1.3527,1.32
+5101001,Ônibus urbano,Transportes,2021,12,1.3117,1.2
+5101001,Ônibus urbano,Transportes,2022,12,1.2088,2.77
+5101001,Ônibus urbano,Transportes,2023,12,1.174,0.85
+5101001,Ônibus urbano,Transportes,2024,12,1.1323,0.27
+5101001,Ônibus urbano,Transportes,2025,12,1.083,2.83
+5101002,Táxi,Transportes,2020,12,0.2042,0.01
+5101002,Táxi,Transportes,2021,12,0.1953,0.0
+5101002,Táxi,Transportes,2022,12,0.1781,12.9
+5101002,Táxi,Transportes,2023,12,0.1898,8.86
+5101002,Táxi,Transportes,2024,12,0.1976,2.91
+5101002,Táxi,Transportes,2025,12,0.194,9.46
+5101004,Trem,Transportes,2020,12,0.0379,2.27
+5101004,Trem,Transportes,2021,12,0.0372,2.41
+5101004,Trem,Transportes,2022,12,0.0349,0.0
+5101004,Trem,Transportes,2023,12,0.0327,18.91
+5101004,Trem,Transportes,2024,12,0.0372,4.95
+5101004,Trem,Transportes,2025,12,0.0372,5.37
+5101006,Ônibus intermunicipal,Transportes,2020,12,0.4226,2.26
+5101006,Ônibus intermunicipal,Transportes,2021,12,0.4135,1.55
+5101006,Ônibus intermunicipal,Transportes,2022,12,0.382,8.28
+5101006,Ônibus intermunicipal,Transportes,2023,12,0.391,5.12
+5101006,Ônibus intermunicipal,Transportes,2024,12,0.3929,7.0
+5101006,Ônibus intermunicipal,Transportes,2025,12,0.4012,5.58
+5101007,Ônibus interestadual,Transportes,2020,12,0.1297,-8.33
+5101007,Ônibus interestadual,Transportes,2021,12,0.1138,2.52
+5101007,Ônibus interestadual,Transportes,2022,12,0.106,13.81
+5101007,Ônibus interestadual,Transportes,2023,12,0.114,3.89
+5101007,Ônibus interestadual,Transportes,2024,12,0.1133,9.01
+5101007,Ônibus interestadual,Transportes,2025,12,0.1177,4.04
+5101010,Passagem aérea,Transportes,2020,12,0.6943,-17.15
+5101010,Passagem aérea,Transportes,2021,12,0.5511,17.6
+5101010,Passagem aérea,Transportes,2022,12,0.5889,23.52
+5101010,Passagem aérea,Transportes,2023,12,0.687,47.23
+5101010,Passagem aérea,Transportes,2024,12,0.966,-22.22
+5101010,Passagem aérea,Transportes,2025,12,0.7178,7.86
+5101011,Metrô,Transportes,2020,12,0.0686,4.74
+5101011,Metrô,Transportes,2021,12,0.069,4.67
+5101011,Metrô,Transportes,2022,12,0.0661,3.92
+5101011,Metrô,Transportes,2023,12,0.0644,2.17
+5101011,Metrô,Transportes,2024,12,0.0628,10.75
+5101011,Metrô,Transportes,2025,12,0.0664,2.82
+5101026,Transporte escolar,Transportes,2020,12,0.1357,4.2
+5101026,Transporte escolar,Transportes,2021,12,0.1352,-1.01
+5101026,Transporte escolar,Transportes,2022,12,0.1215,7.22
+5101026,Transporte escolar,Transportes,2023,12,0.1233,5.19
+5101026,Transporte escolar,Transportes,2024,12,0.1238,6.82
+5101026,Transporte escolar,Transportes,2025,12,0.126,4.23
+5101051,Transporte por aplicativo,Transportes,2020,12,0.2177,-5.76
+5101051,Transporte por aplicativo,Transportes,2021,12,0.1962,33.74
+5101051,Transporte por aplicativo,Transportes,2022,12,0.2388,3.21
+5101051,Transporte por aplicativo,Transportes,2023,12,0.2333,1.13
+5101051,Transporte por aplicativo,Transportes,2024,12,0.2255,9.97
+5101051,Transporte por aplicativo,Transportes,2025,12,0.2367,56.09
+5101053,Integração transporte público,Transportes,2020,12,0.0664,2.29
+5101053,Integração transporte público,Transportes,2021,12,0.065,0.0
+5101053,Integração transporte público,Transportes,2022,12,0.0593,0.0
+5101053,Integração transporte público,Transportes,2023,12,0.0557,-6.54
+5101053,Integração transporte público,Transportes,2024,12,0.0496,0.45
+5101053,Integração transporte público,Transportes,2025,12,0.0474,8.18
+5102001,Automóvel novo,Transportes,2020,12,2.9615,4.01
+5102001,Automóvel novo,Transportes,2021,12,2.9484,16.17
+5102001,Automóvel novo,Transportes,2022,12,3.1076,8.18
+5102001,Automóvel novo,Transportes,2023,12,3.1771,2.37
+5102001,Automóvel novo,Transportes,2024,12,3.1088,2.84
+5102001,Automóvel novo,Transportes,2025,12,3.0521,3.05
+5102004,Emplacamento e licença,Transportes,2020,12,2.366,3.66
+5102004,Emplacamento e licença,Transportes,2021,12,2.3488,0.94
+5102004,Emplacamento e licença,Transportes,2022,12,2.1544,22.59
+5102004,Emplacamento e licença,Transportes,2023,12,2.4976,21.21
+5102004,Emplacamento e licença,Transportes,2024,12,2.8938,-1.03
+5102004,Emplacamento e licença,Transportes,2025,12,2.7331,2.43
+5102005,Seguro voluntário de veículo,Transportes,2020,12,0.8315,-7.9
+5102005,Seguro voluntário de veículo,Transportes,2021,12,0.7335,9.06
+5102005,Seguro voluntário de veículo,Transportes,2022,12,0.7273,32.02
+5102005,Seguro voluntário de veículo,Transportes,2023,12,0.9076,-7.08
+5102005,Seguro voluntário de veículo,Transportes,2024,12,0.8055,6.3
+5102005,Seguro voluntário de veículo,Transportes,2025,12,0.8182,-5.66
+5102006,Multa,Transportes,2020,12,0.1203,0.0
+5102006,Multa,Transportes,2021,12,0.1151,0.0
+5102006,Multa,Transportes,2022,12,0.1046,0.0
+5102006,Multa,Transportes,2023,12,0.0988,0.0
+5102006,Multa,Transportes,2024,12,0.0944,0.0
+5102006,Multa,Transportes,2025,12,0.0901,0.0
+5102007,Óleo lubrificante,Transportes,2020,12,0.1271,5.46
+5102007,Óleo lubrificante,Transportes,2021,12,0.1282,18.63
+5102007,Óleo lubrificante,Transportes,2022,12,0.1379,13.28
+5102007,Óleo lubrificante,Transportes,2023,12,0.1481,-0.19
+5102007,Óleo lubrificante,Transportes,2024,12,0.1414,-0.52
+5102007,Óleo lubrificante,Transportes,2025,12,0.1342,1.18
+5102009,Acessórios e peças,Transportes,2020,12,0.1775,4.43
+5102009,Acessórios e peças,Transportes,2021,12,0.1773,10.9
+5102009,Acessórios e peças,Transportes,2022,12,0.1784,8.11
+5102009,Acessórios e peças,Transportes,2023,12,0.1826,2.24
+5102009,Acessórios e peças,Transportes,2024,12,0.1784,2.62
+5102009,Acessórios e peças,Transportes,2025,12,0.1747,2.47
+5102010,Pneu,Transportes,2020,12,0.1982,16.37
+5102010,Pneu,Transportes,2021,12,0.2206,28.93
+5102010,Pneu,Transportes,2022,12,0.2579,8.41
+5102010,Pneu,Transportes,2023,12,0.2649,-6.43
+5102010,Pneu,Transportes,2024,12,0.237,-2.08
+5102010,Pneu,Transportes,2025,12,0.2214,0.78
+5102011,Conserto de automóvel,Transportes,2020,12,1.7045,2.96
+5102011,Conserto de automóvel,Transportes,2021,12,1.6789,6.44
+5102011,Conserto de automóvel,Transportes,2022,12,1.6205,10.9
+5102011,Conserto de automóvel,Transportes,2023,12,1.7007,6.9
+5102011,Conserto de automóvel,Transportes,2024,12,1.7379,5.87
+5102011,Conserto de automóvel,Transportes,2025,12,1.7552,6.95
+5102013,Estacionamento,Transportes,2020,12,0.068,1.07
+5102013,Estacionamento,Transportes,2021,12,0.0659,1.24
+5102013,Estacionamento,Transportes,2022,12,0.0605,7.17
+5102013,Estacionamento,Transportes,2023,12,0.0611,2.6
+5102013,Estacionamento,Transportes,2024,12,0.0598,6.81
+5102013,Estacionamento,Transportes,2025,12,0.061,6.4
+5102015,Pedágio,Transportes,2020,12,0.0948,4.37
+5102015,Pedágio,Transportes,2021,12,0.0949,5.94
+5102015,Pedágio,Transportes,2022,12,0.0912,3.44
+5102015,Pedágio,Transportes,2023,12,0.0888,12.2
+5102015,Pedágio,Transportes,2024,12,0.0951,4.09
+5102015,Pedágio,Transportes,2025,12,0.0944,-2.42
+5102020,Automóvel usado,Transportes,2020,12,1.9081,2.83
+5102020,Automóvel usado,Transportes,2021,12,1.8777,15.06
+5102020,Automóvel usado,Transportes,2022,12,1.96,2.31
+5102020,Automóvel usado,Transportes,2023,12,1.8982,-4.8
+5102020,Automóvel usado,Transportes,2024,12,1.7272,-1.08
+5102020,Automóvel usado,Transportes,2025,12,1.6291,-2.26
+5102037,Pintura de veículo,Transportes,2020,12,0.0146,2.41
+5102037,Pintura de veículo,Transportes,2021,12,0.0143,8.72
+5102037,Pintura de veículo,Transportes,2022,12,0.0141,12.57
+5102037,Pintura de veículo,Transportes,2023,12,0.0151,8.3
+5102037,Pintura de veículo,Transportes,2024,12,0.0156,7.08
+5102037,Pintura de veículo,Transportes,2025,12,0.0159,7.71
+5102051,Aluguel de veículo,Transportes,2020,12,0.0204,11.87
+5102051,Aluguel de veículo,Transportes,2021,12,0.0219,16.69
+5102051,Aluguel de veículo,Transportes,2022,12,0.0234,-10.25
+5102051,Aluguel de veículo,Transportes,2023,12,0.0197,6.5
+5102051,Aluguel de veículo,Transportes,2024,12,0.0201,16.61
+5102051,Aluguel de veículo,Transportes,2025,12,0.0224,4.28
+5102053,Motocicleta,Transportes,2020,12,0.5928,3.46
+5102053,Motocicleta,Transportes,2021,12,0.5861,12.64
+5102053,Motocicleta,Transportes,2022,12,0.5996,13.22
+5102053,Motocicleta,Transportes,2023,12,0.6422,4.05
+5102053,Motocicleta,Transportes,2024,12,0.6397,3.44
+5102053,Motocicleta,Transportes,2025,12,0.6305,0.41
+5104001,Gasolina,Transportes,2020,12,5.1495,-0.17
+5104001,Gasolina,Transportes,2021,12,4.9164,47.49
+5104001,Gasolina,Transportes,2022,12,6.5822,-25.78
+5104001,Gasolina,Transportes,2023,12,4.6249,12.09
+5104001,Gasolina,Transportes,2024,12,4.9556,9.7
+5104001,Gasolina,Transportes,2025,12,5.1882,1.86
+5104002,Etanol,Transportes,2020,12,0.6716,1.81
+5104002,Etanol,Transportes,2021,12,0.6547,62.24
+5104002,Etanol,Transportes,2022,12,0.9648,-25.43
+5104002,Etanol,Transportes,2023,12,0.6785,-8.26
+5104002,Etanol,Transportes,2024,12,0.5945,17.57
+5104002,Etanol,Transportes,2025,12,0.6655,7.15
+5104003,Óleo diesel,Transportes,2020,12,0.1997,-3.29
+5104003,Óleo diesel,Transportes,2021,12,0.1847,46.04
+5104003,Óleo diesel,Transportes,2022,12,0.2448,22.87
+5104003,Óleo diesel,Transportes,2023,12,0.2847,-7.84
+5104003,Óleo diesel,Transportes,2024,12,0.2508,0.67
+5104003,Óleo diesel,Transportes,2025,12,0.2408,0.76
+5104005,Gás veicular,Transportes,2020,12,0.0621,0.65
+5104005,Gás veicular,Transportes,2021,12,0.06,38.72
+5104005,Gás veicular,Transportes,2022,12,0.0766,10.26
+5104005,Gás veicular,Transportes,2023,12,0.0792,-7.96
+5104005,Gás veicular,Transportes,2024,12,0.0699,7.66
+5104005,Gás veicular,Transportes,2025,12,0.0718,-5.12
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2020,12,0.2512,-6.8
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2021,12,0.2239,7.5
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2022,12,0.2186,13.77
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2023,12,0.2354,4.6
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2024,12,0.2354,7.29
+6101001,Anti-infeccioso e antibiótico,Saúde e cuidados pessoais,2025,12,0.2407,4.92
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2020,12,0.5542,2.71
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2021,12,0.5446,7.95
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2022,12,0.5336,14.91
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2023,12,0.58,7.14
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2024,12,0.5942,5.95
+6101002,Analgésico e antitérmico,Saúde e cuidados pessoais,2025,12,0.6005,5.53
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2020,12,0.166,-4.17
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2021,12,0.1521,7.97
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2022,12,0.149,13.08
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2023,12,0.1596,4.24
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2024,12,0.1592,5.56
+6101003,Anti-inflamatório e antirreumático,Saúde e cuidados pessoais,2025,12,0.1603,5.73
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2020,12,0.2027,-3.25
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2021,12,0.1877,5.51
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2022,12,0.18,17.21
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2023,12,0.1995,11.16
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2024,12,0.2121,7.26
+6101004,Antigripal e antitussígeno,Saúde e cuidados pessoais,2025,12,0.217,5.85
+6101006,Dermatológico,Saúde e cuidados pessoais,2020,12,0.1296,4.49
+6101006,Dermatológico,Saúde e cuidados pessoais,2021,12,0.1296,7.25
+6101006,Dermatológico,Saúde e cuidados pessoais,2022,12,0.1263,14.36
+6101006,Dermatológico,Saúde e cuidados pessoais,2023,12,0.1363,10.27
+6101006,Dermatológico,Saúde e cuidados pessoais,2024,12,0.1437,6.58
+6101006,Dermatológico,Saúde e cuidados pessoais,2025,12,0.1462,7.15
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2020,12,0.1814,-4.17
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2021,12,0.1663,9.22
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2022,12,0.1652,11.86
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2023,12,0.1747,3.58
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2024,12,0.1729,5.59
+6101007,Antialérgico e broncodilatador,Saúde e cuidados pessoais,2025,12,0.1742,3.04
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2020,12,0.1416,-0.8
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2021,12,0.1343,7.14
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2022,12,0.1307,15.14
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2023,12,0.1424,8.27
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2024,12,0.1475,5.42
+6101009,Gastroprotetor,Saúde e cuidados pessoais,2025,12,0.1482,6.63
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2020,12,0.2285,1.5
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2021,12,0.2218,3.28
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2022,12,0.208,13.47
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2023,12,0.2234,9.56
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2024,12,0.2341,7.12
+6101010,Vitamina e fortificante,Saúde e cuidados pessoais,2025,12,0.2392,1.34
+6101011,Hormonal,Saúde e cuidados pessoais,2020,12,0.205,-2.43
+6101011,Hormonal,Saúde e cuidados pessoais,2021,12,0.1914,7.97
+6101011,Hormonal,Saúde e cuidados pessoais,2022,12,0.1877,11.58
+6101011,Hormonal,Saúde e cuidados pessoais,2023,12,0.1983,5.22
+6101011,Hormonal,Saúde e cuidados pessoais,2024,12,0.1993,5.65
+6101011,Hormonal,Saúde e cuidados pessoais,2025,12,0.201,4.57
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2020,12,0.3093,-2.77
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2021,12,0.2879,7.72
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2022,12,0.2817,14.79
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2023,12,0.306,6.65
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2024,12,0.3119,5.84
+6101013,Psicotrópico e anorexígeno,Saúde e cuidados pessoais,2025,12,0.3151,5.84
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2020,12,0.654,-4.09
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2021,12,0.6003,3.49
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2022,12,0.5646,11.62
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2023,12,0.5961,2.36
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2024,12,0.5836,4.64
+6101014,Hipotensor e hipocolesterolêmico,Saúde e cuidados pessoais,2025,12,0.5827,6.55
+6101051,Oftalmológico,Saúde e cuidados pessoais,2020,12,0.0957,1.09
+6101051,Oftalmológico,Saúde e cuidados pessoais,2021,12,0.0926,2.95
+6101051,Oftalmológico,Saúde e cuidados pessoais,2022,12,0.0868,16.01
+6101051,Oftalmológico,Saúde e cuidados pessoais,2023,12,0.0952,11.15
+6101051,Oftalmológico,Saúde e cuidados pessoais,2024,12,0.1012,11.04
+6101051,Oftalmológico,Saúde e cuidados pessoais,2025,12,0.1072,13.43
+6101064,Antidiabético,Saúde e cuidados pessoais,2020,12,0.1957,-6.25
+6101064,Antidiabético,Saúde e cuidados pessoais,2021,12,0.1756,6.67
+6101064,Antidiabético,Saúde e cuidados pessoais,2022,12,0.1705,11.4
+6101064,Antidiabético,Saúde e cuidados pessoais,2023,12,0.1793,3.95
+6101064,Antidiabético,Saúde e cuidados pessoais,2024,12,0.1782,5.23
+6101064,Antidiabético,Saúde e cuidados pessoais,2025,12,0.1789,3.58
+6101148,Neurológico,Saúde e cuidados pessoais,2020,12,0.1654,-7.48
+6101148,Neurológico,Saúde e cuidados pessoais,2021,12,0.1463,3.07
+6101148,Neurológico,Saúde e cuidados pessoais,2022,12,0.1372,12.02
+6101148,Neurológico,Saúde e cuidados pessoais,2023,12,0.1454,-0.41
+6101148,Neurológico,Saúde e cuidados pessoais,2024,12,0.1384,3.88
+6101148,Neurológico,Saúde e cuidados pessoais,2025,12,0.1372,3.29
+6102012,Óculos de grau,Saúde e cuidados pessoais,2020,12,0.3094,-3.13
+6102012,Óculos de grau,Saúde e cuidados pessoais,2021,12,0.2866,0.42
+6102012,Óculos de grau,Saúde e cuidados pessoais,2022,12,0.2616,0.59
+6102012,Óculos de grau,Saúde e cuidados pessoais,2023,12,0.2487,1.37
+6102012,Óculos de grau,Saúde e cuidados pessoais,2024,12,0.241,3.11
+6102012,Óculos de grau,Saúde e cuidados pessoais,2025,12,0.237,6.12
+6201002,Médico,Saúde e cuidados pessoais,2020,12,0.5614,2.37
+6201002,Médico,Saúde e cuidados pessoais,2021,12,0.5497,3.41
+6201002,Médico,Saúde e cuidados pessoais,2022,12,0.5162,7.33
+6201002,Médico,Saúde e cuidados pessoais,2023,12,0.5242,5.43
+6201002,Médico,Saúde e cuidados pessoais,2024,12,0.5285,6.17
+6201002,Médico,Saúde e cuidados pessoais,2025,12,0.5352,7.46
+6201003,Dentista,Saúde e cuidados pessoais,2020,12,0.525,5.48
+6201003,Dentista,Saúde e cuidados pessoais,2021,12,0.5301,4.88
+6201003,Dentista,Saúde e cuidados pessoais,2022,12,0.5051,8.72
+6201003,Dentista,Saúde e cuidados pessoais,2023,12,0.5193,7.67
+6201003,Dentista,Saúde e cuidados pessoais,2024,12,0.534,8.89
+6201003,Dentista,Saúde e cuidados pessoais,2025,12,0.5547,8.08
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2020,12,0.019,3.02
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2021,12,0.0187,3.66
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2022,12,0.0176,5.28
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2023,12,0.0177,6.13
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2024,12,0.0179,8.25
+6201005,Aparelho ortodôntico,Saúde e cuidados pessoais,2025,12,0.0183,7.06
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2020,12,0.0004,4.33
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2021,12,0.0004,1.93
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2022,12,0.0004,11.7
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2023,12,0.0004,3.25
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2024,12,0.0004,3.35
+6201007,Fisioterapeuta,Saúde e cuidados pessoais,2025,12,0.0004,25.51
+6201010,Psicólogo,Saúde e cuidados pessoais,2020,12,0.0478,1.36
+6201010,Psicólogo,Saúde e cuidados pessoais,2021,12,0.0464,3.96
+6201010,Psicólogo,Saúde e cuidados pessoais,2022,12,0.044,7.8
+6201010,Psicólogo,Saúde e cuidados pessoais,2023,12,0.0447,6.11
+6201010,Psicólogo,Saúde e cuidados pessoais,2024,12,0.0453,8.23
+6201010,Psicólogo,Saúde e cuidados pessoais,2025,12,0.0468,5.64
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2020,12,0.1128,3.0
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2021,12,0.111,4.27
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2022,12,0.1052,5.68
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2023,12,0.1052,4.55
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2024,12,0.1053,6.06
+6202003,Exame de laboratório,Saúde e cuidados pessoais,2025,12,0.1064,4.65
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2020,12,0.3738,1.57
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2021,12,0.3637,3.83
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2022,12,0.3438,8.05
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2023,12,0.351,5.64
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2024,12,0.3541,6.34
+6202004,Hospitalização e cirurgia,Saúde e cuidados pessoais,2025,12,0.3591,5.72
+6202006,Exame de imagem,Saúde e cuidados pessoais,2020,12,0.1396,1.55
+6202006,Exame de imagem,Saúde e cuidados pessoais,2021,12,0.1354,3.36
+6202006,Exame de imagem,Saúde e cuidados pessoais,2022,12,0.1271,5.48
+6202006,Exame de imagem,Saúde e cuidados pessoais,2023,12,0.127,3.38
+6202006,Exame de imagem,Saúde e cuidados pessoais,2024,12,0.1256,4.87
+6202006,Exame de imagem,Saúde e cuidados pessoais,2025,12,0.1256,5.66
+6203001,Plano de saúde,Saúde e cuidados pessoais,2020,12,4.0243,2.47
+6203001,Plano de saúde,Saúde e cuidados pessoais,2021,12,3.9462,2.33
+6203001,Plano de saúde,Saúde e cuidados pessoais,2022,12,3.6739,6.89
+6203001,Plano de saúde,Saúde e cuidados pessoais,2023,12,3.7091,11.5
+6203001,Plano de saúde,Saúde e cuidados pessoais,2024,12,3.9504,7.88
+6203001,Plano de saúde,Saúde e cuidados pessoais,2025,12,4.0661,6.44
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2020,12,0.6351,2.77
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2021,12,0.6242,2.86
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2022,12,0.5833,14.97
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2023,12,0.6345,2.67
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2024,12,0.623,5.79
+6301001,Produto para cabelo,Saúde e cuidados pessoais,2025,12,0.6284,7.74
+6301002,Fralda descartável,Saúde e cuidados pessoais,2020,12,0.2233,3.51
+6301002,Fralda descartável,Saúde e cuidados pessoais,2021,12,0.221,7.41
+6301002,Fralda descartável,Saúde e cuidados pessoais,2022,12,0.2154,10.09
+6301002,Fralda descartável,Saúde e cuidados pessoais,2023,12,0.2245,5.59
+6301002,Fralda descartável,Saúde e cuidados pessoais,2024,12,0.2267,4.19
+6301002,Fralda descartável,Saúde e cuidados pessoais,2025,12,0.2252,3.71
+6301004,Produto para barba,Saúde e cuidados pessoais,2020,12,0.1374,0.53
+6301004,Produto para barba,Saúde e cuidados pessoais,2021,12,0.1321,0.97
+6301004,Produto para barba,Saúde e cuidados pessoais,2022,12,0.1211,5.22
+6301004,Produto para barba,Saúde e cuidados pessoais,2023,12,0.1206,5.35
+6301004,Produto para barba,Saúde e cuidados pessoais,2024,12,0.1216,6.86
+6301004,Produto para barba,Saúde e cuidados pessoais,2025,12,0.1239,5.55
+6301006,Produto para pele,Saúde e cuidados pessoais,2020,12,0.3834,5.02
+6301006,Produto para pele,Saúde e cuidados pessoais,2021,12,0.3852,2.9
+6301006,Produto para pele,Saúde e cuidados pessoais,2022,12,0.3602,16.96
+6301006,Produto para pele,Saúde e cuidados pessoais,2023,12,0.3984,3.43
+6301006,Produto para pele,Saúde e cuidados pessoais,2024,12,0.394,7.15
+6301006,Produto para pele,Saúde e cuidados pessoais,2025,12,0.4025,5.29
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2020,12,0.2653,3.81
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2021,12,0.2634,6.46
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2022,12,0.2548,13.86
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2023,12,0.2743,6.06
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2024,12,0.2781,3.07
+6301007,Produto para higiene bucal,Saúde e cuidados pessoais,2025,12,0.2732,7.61
+6301010,Produto para unha,Saúde e cuidados pessoais,2020,12,0.0041,-1.71
+6301010,Produto para unha,Saúde e cuidados pessoais,2021,12,0.0039,-0.68
+6301010,Produto para unha,Saúde e cuidados pessoais,2022,12,0.0035,2.42
+6301010,Produto para unha,Saúde e cuidados pessoais,2023,12,0.0034,14.31
+6301010,Produto para unha,Saúde e cuidados pessoais,2024,12,0.0038,8.25
+6301010,Produto para unha,Saúde e cuidados pessoais,2025,12,0.0039,-4.65
+6301011,Perfume,Saúde e cuidados pessoais,2020,12,1.0523,3.37
+6301011,Perfume,Saúde e cuidados pessoais,2021,12,1.0395,-0.97
+6301011,Perfume,Saúde e cuidados pessoais,2022,12,0.9356,22.62
+6301011,Perfume,Saúde e cuidados pessoais,2023,12,1.0847,1.7
+6301011,Perfume,Saúde e cuidados pessoais,2024,12,1.0559,6.23
+6301011,Perfume,Saúde e cuidados pessoais,2025,12,1.07,1.14
+6301014,Desodorante,Saúde e cuidados pessoais,2020,12,0.4559,2.34
+6301014,Desodorante,Saúde e cuidados pessoais,2021,12,0.4463,1.0
+6301014,Desodorante,Saúde e cuidados pessoais,2022,12,0.4099,8.18
+6301014,Desodorante,Saúde e cuidados pessoais,2023,12,0.4192,4.9
+6301014,Desodorante,Saúde e cuidados pessoais,2024,12,0.4205,3.67
+6301014,Desodorante,Saúde e cuidados pessoais,2025,12,0.4159,4.63
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2020,12,0.1118,3.56
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2021,12,0.1106,7.33
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2022,12,0.1079,11.72
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2023,12,0.1139,6.17
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2024,12,0.1157,0.86
+6301015,Absorvente higiênico,Saúde e cuidados pessoais,2025,12,0.1113,3.3
+6301016,Sabonete,Saúde e cuidados pessoais,2020,12,0.2914,7.87
+6301016,Sabonete,Saúde e cuidados pessoais,2021,12,0.3006,14.65
+6301016,Sabonete,Saúde e cuidados pessoais,2022,12,0.3132,27.65
+6301016,Sabonete,Saúde e cuidados pessoais,2023,12,0.378,1.92
+6301016,Sabonete,Saúde e cuidados pessoais,2024,12,0.3683,-2.8
+6301016,Sabonete,Saúde e cuidados pessoais,2025,12,0.3413,5.21
+6301017,Papel higiênico,Saúde e cuidados pessoais,2020,12,0.2099,4.33
+6301017,Papel higiênico,Saúde e cuidados pessoais,2021,12,0.2096,6.1
+6301017,Papel higiênico,Saúde e cuidados pessoais,2022,12,0.202,14.06
+6301017,Papel higiênico,Saúde e cuidados pessoais,2023,12,0.2178,4.23
+6301017,Papel higiênico,Saúde e cuidados pessoais,2024,12,0.2169,-1.53
+6301017,Papel higiênico,Saúde e cuidados pessoais,2025,12,0.2038,1.85
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2020,12,0.1697,0.49
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2021,12,0.163,-0.37
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2022,12,0.1476,17.25
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2023,12,0.1638,1.12
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2024,12,0.1583,5.32
+6301020,Artigos de maquiagem,Saúde e cuidados pessoais,2025,12,0.159,3.27
+7101001,Costureira,Despesas pessoais,2020,12,0.0132,-0.63
+7101001,Costureira,Despesas pessoais,2021,12,0.0125,7.41
+7101001,Costureira,Despesas pessoais,2022,12,0.0122,12.23
+7101001,Costureira,Despesas pessoais,2023,12,0.013,11.0
+7101001,Costureira,Despesas pessoais,2024,12,0.0139,5.1
+7101001,Costureira,Despesas pessoais,2025,12,0.0139,5.03
+7101005,Manicure,Despesas pessoais,2020,12,0.3972,1.93
+7101005,Manicure,Despesas pessoais,2021,12,0.3873,8.25
+7101005,Manicure,Despesas pessoais,2022,12,0.3813,8.76
+7101005,Manicure,Despesas pessoais,2023,12,0.392,7.3
+7101005,Manicure,Despesas pessoais,2024,12,0.4019,10.1
+7101005,Manicure,Despesas pessoais,2025,12,0.4219,9.93
+7101010,Empregado doméstico,Despesas pessoais,2020,12,3.1209,1.75
+7101010,Empregado doméstico,Despesas pessoais,2021,12,3.04,1.35
+7101010,Empregado doméstico,Despesas pessoais,2022,12,2.802,4.66
+7101010,Empregado doméstico,Despesas pessoais,2023,12,2.7702,3.8
+7101010,Empregado doméstico,Despesas pessoais,2024,12,2.7472,3.36
+7101010,Empregado doméstico,Despesas pessoais,2025,12,2.7088,5.35
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2020,12,1.0848,-0.93
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2021,12,1.0282,5.86
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2022,12,0.9892,9.96
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2023,12,1.0288,7.88
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2024,12,1.0609,6.08
+7101011,Cabeleireiro e barbeiro,Despesas pessoais,2025,12,1.0735,8.07
+7101014,Depilação,Despesas pessoais,2020,12,0.0597,4.27
+7101014,Depilação,Despesas pessoais,2021,12,0.0596,7.13
+7101014,Depilação,Despesas pessoais,2022,12,0.058,8.71
+7101014,Depilação,Despesas pessoais,2023,12,0.0595,6.09
+7101014,Depilação,Despesas pessoais,2024,12,0.0603,7.36
+7101014,Depilação,Despesas pessoais,2025,12,0.0616,7.84
+7101034,Cartório,Despesas pessoais,2020,12,0.0218,3.17
+7101034,Cartório,Despesas pessoais,2021,12,0.0215,8.12
+7101034,Cartório,Despesas pessoais,2022,12,0.0209,9.87
+7101034,Cartório,Despesas pessoais,2023,12,0.0219,5.79
+7101034,Cartório,Despesas pessoais,2024,12,0.0223,7.51
+7101034,Cartório,Despesas pessoais,2025,12,0.0229,5.15
+7101036,Despachante,Despesas pessoais,2020,12,0.0966,2.13
+7101036,Despachante,Despesas pessoais,2021,12,0.0945,7.49
+7101036,Despachante,Despesas pessoais,2022,12,0.0921,5.55
+7101036,Despachante,Despesas pessoais,2023,12,0.0918,0.29
+7101036,Despachante,Despesas pessoais,2024,12,0.0878,3.51
+7101036,Despachante,Despesas pessoais,2025,12,0.0865,-0.32
+7101076,Serviço bancário,Despesas pessoais,2020,12,1.8249,1.51
+7101076,Serviço bancário,Despesas pessoais,2021,12,1.7729,2.1
+7101076,Serviço bancário,Despesas pessoais,2022,12,1.6451,6.93
+7101076,Serviço bancário,Despesas pessoais,2023,12,1.6627,4.12
+7101076,Serviço bancário,Despesas pessoais,2024,12,1.6546,8.04
+7101076,Serviço bancário,Despesas pessoais,2025,12,1.7054,3.22
+7101090,Conselho de classe,Despesas pessoais,2020,12,0.0563,1.57
+7101090,Conselho de classe,Despesas pessoais,2021,12,0.055,0.72
+7101090,Conselho de classe,Despesas pessoais,2022,12,0.0503,2.53
+7101090,Conselho de classe,Despesas pessoais,2023,12,0.0488,6.03
+7101090,Conselho de classe,Despesas pessoais,2024,12,0.0493,3.06
+7101090,Conselho de classe,Despesas pessoais,2025,12,0.0487,3.55
+7101144,Sobrancelha,Despesas pessoais,2020,12,0.112,1.84
+7101144,Sobrancelha,Despesas pessoais,2021,12,0.1091,7.09
+7101144,Sobrancelha,Despesas pessoais,2022,12,0.106,7.74
+7101144,Sobrancelha,Despesas pessoais,2023,12,0.1081,4.59
+7101144,Sobrancelha,Despesas pessoais,2024,12,0.108,6.91
+7101144,Sobrancelha,Despesas pessoais,2025,12,0.1101,6.79
+7201006,Clube,Despesas pessoais,2020,12,0.08,4.93
+7201006,Clube,Despesas pessoais,2021,12,0.0804,2.08
+7201006,Clube,Despesas pessoais,2022,12,0.0748,6.94
+7201006,Clube,Despesas pessoais,2023,12,0.0757,9.29
+7201006,Clube,Despesas pessoais,2024,12,0.0788,2.67
+7201006,Clube,Despesas pessoais,2025,12,0.0771,10.06
+7201010,Instrumento musical,Despesas pessoais,2020,12,0.0167,15.41
+7201010,Instrumento musical,Despesas pessoais,2021,12,0.0185,7.87
+7201010,Instrumento musical,Despesas pessoais,2022,12,0.0181,3.06
+7201010,Instrumento musical,Despesas pessoais,2023,12,0.0177,-1.61
+7201010,Instrumento musical,Despesas pessoais,2024,12,0.0167,4.68
+7201010,Instrumento musical,Despesas pessoais,2025,12,0.0166,5.49
+7201015,Tratamento de animais (clínica),Despesas pessoais,2020,12,0.3006,-0.83
+7201015,Tratamento de animais (clínica),Despesas pessoais,2021,12,0.2854,6.08
+7201015,Tratamento de animais (clínica),Despesas pessoais,2022,12,0.2751,5.26
+7201015,Tratamento de animais (clínica),Despesas pessoais,2023,12,0.2737,5.62
+7201015,Tratamento de animais (clínica),Despesas pessoais,2024,12,0.2762,2.61
+7201015,Tratamento de animais (clínica),Despesas pessoais,2025,12,0.2704,4.55
+7201019,Bicicleta,Despesas pessoais,2020,12,0.0959,14.21
+7201019,Bicicleta,Despesas pessoais,2021,12,0.1047,9.57
+7201019,Bicicleta,Despesas pessoais,2022,12,0.104,7.46
+7201019,Bicicleta,Despesas pessoais,2023,12,0.1058,-0.76
+7201019,Bicicleta,Despesas pessoais,2024,12,0.1003,-3.2
+7201019,Bicicleta,Despesas pessoais,2025,12,0.0926,1.77
+7201020,Alimento para animais,Despesas pessoais,2020,12,0.3443,3.1
+7201020,Alimento para animais,Despesas pessoais,2021,12,0.3397,23.7
+7201020,Alimento para animais,Despesas pessoais,2022,12,0.382,10.84
+7201020,Alimento para animais,Despesas pessoais,2023,12,0.4003,4.77
+7201020,Alimento para animais,Despesas pessoais,2024,12,0.4007,-0.03
+7201020,Alimento para animais,Despesas pessoais,2025,12,0.3822,-4.56
+7201023,Brinquedo,Despesas pessoais,2020,12,0.2294,-6.07
+7201023,Brinquedo,Despesas pessoais,2021,12,0.2062,8.83
+7201023,Brinquedo,Despesas pessoais,2022,12,0.2038,14.76
+7201023,Brinquedo,Despesas pessoais,2023,12,0.2212,3.93
+7201023,Brinquedo,Despesas pessoais,2024,12,0.2198,-3.21
+7201023,Brinquedo,Despesas pessoais,2025,12,0.2029,1.47
+7201054,Casa noturna,Despesas pessoais,2020,12,0.044,3.22
+7201054,Casa noturna,Despesas pessoais,2021,12,0.0435,-0.99
+7201054,Casa noturna,Despesas pessoais,2022,12,0.0394,1.02
+7201054,Casa noturna,Despesas pessoais,2023,12,0.0374,0.69
+7201054,Casa noturna,Despesas pessoais,2024,12,0.036,4.45
+7201054,Casa noturna,Despesas pessoais,2025,12,0.0357,9.61
+7201063,Jogos de azar,Despesas pessoais,2020,12,0.5335,0.0
+7201063,Jogos de azar,Despesas pessoais,2021,12,0.5104,0.0
+7201063,Jogos de azar,Despesas pessoais,2022,12,0.4635,0.0
+7201063,Jogos de azar,Despesas pessoais,2023,12,0.4387,12.86
+7201063,Jogos de azar,Despesas pessoais,2024,12,0.4737,0.0
+7201063,Jogos de azar,Despesas pessoais,2025,12,0.452,15.17
+7201067,Material de caça e pesca,Despesas pessoais,2020,12,0.01,-4.44
+7201067,Material de caça e pesca,Despesas pessoais,2021,12,0.0091,10.72
+7201067,Material de caça e pesca,Despesas pessoais,2022,12,0.0091,7.11
+7201067,Material de caça e pesca,Despesas pessoais,2023,12,0.0093,4.02
+7201067,Material de caça e pesca,Despesas pessoais,2024,12,0.0094,-1.27
+7201067,Material de caça e pesca,Despesas pessoais,2025,12,0.0088,-5.19
+7201090,Hospedagem,Despesas pessoais,2020,12,0.5801,-8.07
+7201090,Hospedagem,Despesas pessoais,2021,12,0.5108,9.13
+7201090,Hospedagem,Despesas pessoais,2022,12,0.5058,18.19
+7201090,Hospedagem,Despesas pessoais,2023,12,0.5659,11.57
+7201090,Hospedagem,Despesas pessoais,2024,12,0.6031,8.38
+7201090,Hospedagem,Despesas pessoais,2025,12,0.6238,9.59
+7201095,Pacote turístico,Despesas pessoais,2020,12,0.4737,11.24
+7201095,Pacote turístico,Despesas pessoais,2021,12,0.5044,12.61
+7201095,Pacote turístico,Despesas pessoais,2022,12,0.5164,17.17
+7201095,Pacote turístico,Despesas pessoais,2023,12,0.5712,5.97
+7201095,Pacote turístico,Despesas pessoais,2024,12,0.578,-3.83
+7201095,Pacote turístico,Despesas pessoais,2025,12,0.5296,7.1
+7201256,Serviço de higiene para animais,Despesas pessoais,2020,12,0.1451,-0.71
+7201256,Serviço de higiene para animais,Despesas pessoais,2021,12,0.138,7.74
+7201256,Serviço de higiene para animais,Despesas pessoais,2022,12,0.1349,9.02
+7201256,Serviço de higiene para animais,Despesas pessoais,2023,12,0.1391,5.3
+7201256,Serviço de higiene para animais,Despesas pessoais,2024,12,0.1399,4.59
+7201256,Serviço de higiene para animais,Despesas pessoais,2025,12,0.1396,7.66
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2020,12,0.5464,-1.68
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2021,12,0.5143,3.06
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2022,12,0.4819,9.35
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2023,12,0.4978,6.43
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2024,12,0.5063,3.22
+7201266,"Cinema, teatro e concertos",Despesas pessoais,2025,12,0.4987,7.02
+7202041,Cigarro,Despesas pessoais,2020,12,0.546,1.97
+7202041,Cigarro,Despesas pessoais,2021,12,0.5329,6.09
+7202041,Cigarro,Despesas pessoais,2022,12,0.5136,5.87
+7202041,Cigarro,Despesas pessoais,2023,12,0.5144,0.39
+7202041,Cigarro,Despesas pessoais,2024,12,0.4936,23.94
+7202041,Cigarro,Despesas pessoais,2025,12,0.5837,5.08
+8101001,Creche,Educação,2020,12,0.192,3.16
+8101001,Creche,Educação,2021,12,0.1898,4.09
+8101001,Creche,Educação,2022,12,0.1795,8.03
+8101001,Creche,Educação,2023,12,0.1833,9.19
+8101001,Creche,Educação,2024,12,0.1911,6.91
+8101001,Creche,Educação,2025,12,0.1952,5.95
+8101002,Pré-escola,Educação,2020,12,0.3217,-0.92
+8101002,Pré-escola,Educação,2021,12,0.3049,6.15
+8101002,Pré-escola,Educação,2022,12,0.2943,8.45
+8101002,Pré-escola,Educação,2023,12,0.3013,10.46
+8101002,Pré-escola,Educação,2024,12,0.3183,8.51
+8101002,Pré-escola,Educação,2025,12,0.3295,7.64
+8101003,Ensino fundamental,Educação,2020,12,1.4879,3.73
+8101003,Ensino fundamental,Educação,2021,12,1.4771,5.37
+8101003,Ensino fundamental,Educação,2022,12,1.4148,8.76
+8101003,Ensino fundamental,Educação,2023,12,1.4523,10.63
+8101003,Ensino fundamental,Educação,2024,12,1.5357,8.86
+8101003,Ensino fundamental,Educação,2025,12,1.5947,8.21
+8101004,Ensino médio,Educação,2020,12,0.3745,5.06
+8101004,Ensino médio,Educação,2021,12,0.3767,5.25
+8101004,Ensino médio,Educação,2022,12,0.3607,8.04
+8101004,Ensino médio,Educação,2023,12,0.3676,10.37
+8101004,Ensino médio,Educação,2024,12,0.3875,9.19
+8101004,Ensino médio,Educação,2025,12,0.4035,7.65
+8101005,Ensino superior,Educação,2020,12,1.8695,-0.73
+8101005,Ensino superior,Educação,2021,12,1.7764,-0.98
+8101005,Ensino superior,Educação,2022,12,1.5984,6.32
+8101005,Ensino superior,Educação,2023,12,1.6063,6.4
+8101005,Ensino superior,Educação,2024,12,1.6328,4.94
+8101005,Ensino superior,Educação,2025,12,1.6342,5.42
+8101006,Pós-graduação,Educação,2020,12,0.2979,-4.69
+8101006,Pós-graduação,Educação,2021,12,0.2715,3.48
+8101006,Pós-graduação,Educação,2022,12,0.2555,1.29
+8101006,Pós-graduação,Educação,2023,12,0.2443,2.63
+8101006,Pós-graduação,Educação,2024,12,0.2396,3.33
+8101006,Pós-graduação,Educação,2025,12,0.2362,1.07
+8101008,Educação de jovens e adultos,Educação,2020,12,0.042,4.67
+8101008,Educação de jovens e adultos,Educação,2021,12,0.0421,-0.5
+8101008,Educação de jovens e adultos,Educação,2022,12,0.0379,7.08
+8101008,Educação de jovens e adultos,Educação,2023,12,0.0383,2.18
+8101008,Educação de jovens e adultos,Educação,2024,12,0.0375,2.59
+8101008,Educação de jovens e adultos,Educação,2025,12,0.0368,3.48
+8101045,Curso técnico,Educação,2020,12,0.0317,1.41
+8101045,Curso técnico,Educação,2021,12,0.0307,2.25
+8101045,Curso técnico,Educação,2022,12,0.0285,5.37
+8101045,Curso técnico,Educação,2023,12,0.0286,6.34
+8101045,Curso técnico,Educação,2024,12,0.0292,5.74
+8101045,Curso técnico,Educação,2025,12,0.0294,3.09
+8102001,Jornal diário,Educação,2020,12,0.0308,5.51
+8102001,Jornal diário,Educação,2021,12,0.0312,5.04
+8102001,Jornal diário,Educação,2022,12,0.0298,14.86
+8102001,Jornal diário,Educação,2023,12,0.0326,20.43
+8102001,Jornal diário,Educação,2024,12,0.0376,7.57
+8102001,Jornal diário,Educação,2025,12,0.0388,8.38
+8102004,Revista,Educação,2020,12,0.028,0.23
+8102004,Revista,Educação,2021,12,0.0268,35.68
+8102004,Revista,Educação,2022,12,0.0332,-0.63
+8102004,Revista,Educação,2023,12,0.031,14.46
+8102004,Revista,Educação,2024,12,0.0338,5.61
+8102004,Revista,Educação,2025,12,0.034,9.82
+8102007,Livro didático,Educação,2020,12,0.3898,1.26
+8102007,Livro didático,Educação,2021,12,0.3776,1.77
+8102007,Livro didático,Educação,2022,12,0.3493,5.2
+8102007,Livro didático,Educação,2023,12,0.3473,9.03
+8102007,Livro didático,Educação,2024,12,0.3623,6.58
+8102007,Livro didático,Educação,2025,12,0.368,4.48
+8102008,Livro não didático,Educação,2020,12,0.0964,1.2
+8102008,Livro não didático,Educação,2021,12,0.0935,5.67
+8102008,Livro não didático,Educação,2022,12,0.0897,14.03
+8102008,Livro não didático,Educação,2023,12,0.0968,8.9
+8102008,Livro não didático,Educação,2024,12,0.1007,8.91
+8102008,Livro não didático,Educação,2025,12,0.1048,6.31
+8103001,Caderno,Educação,2020,12,0.0544,-6.23
+8103001,Caderno,Educação,2021,12,0.0487,9.42
+8103001,Caderno,Educação,2022,12,0.0484,11.82
+8103001,Caderno,Educação,2023,12,0.0513,13.24
+8103001,Caderno,Educação,2024,12,0.0556,6.15
+8103001,Caderno,Educação,2025,12,0.0563,-1.66
+8103014,Artigos de papelaria,Educação,2020,12,0.0903,2.08
+8103014,Artigos de papelaria,Educação,2021,12,0.0882,8.74
+8103014,Artigos de papelaria,Educação,2022,12,0.0871,9.83
+8103014,Artigos de papelaria,Educação,2023,12,0.0906,5.28
+8103014,Artigos de papelaria,Educação,2024,12,0.0911,3.75
+8103014,Artigos de papelaria,Educação,2025,12,0.0902,4.93
+8104001,Curso preparatório,Educação,2020,12,0.078,1.23
+8104001,Curso preparatório,Educação,2021,12,0.0756,-0.29
+8104001,Curso preparatório,Educação,2022,12,0.0685,7.1
+8104001,Curso preparatório,Educação,2023,12,0.0694,5.27
+8104001,Curso preparatório,Educação,2024,12,0.0701,5.4
+8104001,Curso preparatório,Educação,2025,12,0.0703,4.01
+8104003,Curso de idioma,Educação,2020,12,0.3092,-0.73
+8104003,Curso de idioma,Educação,2021,12,0.294,-0.5
+8104003,Curso de idioma,Educação,2022,12,0.2663,9.54
+8104003,Curso de idioma,Educação,2023,12,0.2752,6.21
+8104003,Curso de idioma,Educação,2024,12,0.279,5.31
+8104003,Curso de idioma,Educação,2025,12,0.2803,6.29
+8104004,Curso de informática,Educação,2020,12,0.0016,3.47
+8104004,Curso de informática,Educação,2021,12,0.0016,0.1
+8104004,Curso de informática,Educação,2022,12,0.0014,5.86
+8104004,Curso de informática,Educação,2023,12,0.0014,3.4
+8104004,Curso de informática,Educação,2024,12,0.0014,5.19
+8104004,Curso de informática,Educação,2025,12,0.0014,3.98
+8104005,Autoescola,Educação,2020,12,0.0509,2.33
+8104005,Autoescola,Educação,2021,12,0.0497,7.4
+8104005,Autoescola,Educação,2022,12,0.0483,19.93
+8104005,Autoescola,Educação,2023,12,0.055,3.17
+8104005,Autoescola,Educação,2024,12,0.0543,6.7
+8104005,Autoescola,Educação,2025,12,0.0552,6.63
+8104006,Atividades físicas,Educação,2020,12,0.402,2.71
+8104006,Atividades físicas,Educação,2021,12,0.3954,3.01
+8104006,Atividades físicas,Educação,2022,12,0.3701,7.04
+8104006,Atividades físicas,Educação,2023,12,0.3744,7.24
+8104006,Atividades físicas,Educação,2024,12,0.3834,5.58
+8104006,Atividades físicas,Educação,2025,12,0.3863,5.38
+9101001,Correio,Comunicação,2020,12,0.0582,18.31
+9101001,Correio,Comunicação,2021,12,0.066,1.82
+9101001,Correio,Comunicação,2022,12,0.061,7.94
+9101001,Correio,Comunicação,2023,12,0.0623,3.74
+9101001,Correio,Comunicação,2024,12,0.0616,4.49
+9101001,Correio,Comunicação,2025,12,0.0615,12.31
+9101002,Plano de telefonia fixa,Comunicação,2020,12,0.2592,3.86
+9101002,Plano de telefonia fixa,Comunicação,2021,12,0.2578,10.55
+9101002,Plano de telefonia fixa,Comunicação,2022,12,0.2595,2.35
+9101002,Plano de telefonia fixa,Comunicação,2023,12,0.2508,-4.46
+9101002,Plano de telefonia fixa,Comunicação,2024,12,0.2289,1.16
+9101002,Plano de telefonia fixa,Comunicação,2025,12,0.2208,0.0
+9101008,Plano de telefonia móvel,Comunicação,2020,12,1.6438,0.06
+9101008,Plano de telefonia móvel,Comunicação,2021,12,1.5736,0.16
+9101008,Plano de telefonia móvel,Comunicação,2022,12,1.4328,-3.28
+9101008,Plano de telefonia móvel,Comunicação,2023,12,1.3106,3.85
+9101008,Plano de telefonia móvel,Comunicação,2024,12,1.3005,3.93
+9101008,Plano de telefonia móvel,Comunicação,2025,12,1.2895,2.83
+9101010,Tv por assinatura,Comunicação,2020,12,0.4076,0.0
+9101010,Tv por assinatura,Comunicação,2021,12,0.39,0.0
+9101010,Tv por assinatura,Comunicação,2022,12,0.3551,4.0
+9101010,Tv por assinatura,Comunicação,2023,12,0.349,14.57
+9101010,Tv por assinatura,Comunicação,2024,12,0.3822,4.69
+9101010,Tv por assinatura,Comunicação,2025,12,0.3816,4.29
+9101018,Acesso à internet,Comunicação,2020,12,0.5533,8.51
+9101018,Acesso à internet,Comunicação,2021,12,0.5739,0.0
+9101018,Acesso à internet,Comunicação,2022,12,0.521,-12.08
+9101018,Acesso à internet,Comunicação,2023,12,0.4339,2.7
+9101018,Acesso à internet,Comunicação,2024,12,0.4264,0.0
+9101018,Acesso à internet,Comunicação,2025,12,0.4066,0.0
+9101019,Aparelho telefônico,Comunicação,2020,12,1.0192,6.87
+9101019,Aparelho telefônico,Comunicação,2021,12,1.0423,3.42
+9101019,Aparelho telefônico,Comunicação,2022,12,0.9803,-1.55
+9101019,Aparelho telefônico,Comunicação,2023,12,0.9123,-5.36
+9101019,Aparelho telefônico,Comunicação,2024,12,0.8257,-2.21
+9101019,Aparelho telefônico,Comunicação,2025,12,0.7706,-6.28
+9101115,Serviços de streaming,Comunicação,2020,12,0.0707,0.0
+9101115,Serviços de streaming,Comunicação,2021,12,0.0677,16.89
+9101115,Serviços de streaming,Comunicação,2022,12,0.0718,11.42
+9101115,Serviços de streaming,Comunicação,2023,12,0.0757,1.07
+9101115,Serviços de streaming,Comunicação,2024,12,0.0731,10.86
+9101115,Serviços de streaming,Comunicação,2025,12,0.0773,6.38
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2020,12,1.7024,3.34
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2021,12,1.6852,0.0
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2022,12,1.5328,2.55
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2023,12,1.485,5.71
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2024,12,1.4993,5.12
+9101116,"Combo de telefonia, internet e tv por assinatura",Comunicação,2025,12,1.5044,1.29
