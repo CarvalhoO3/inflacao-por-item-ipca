@@ -77,6 +77,7 @@ section { margin-top: clamp(3rem, 2rem + 4vw, 6rem); }
 .trilho .num { text-align: right; }
 .altas .barra { background: var(--tomate); }
 .pesos .barra { background: var(--petroleo); }
+.teto .barra { background: var(--apagado); }
 
 /* gráfico das janelas */
 .grafico { margin: 0; background: var(--nota); padding: 1rem; border: 1px solid var(--fio); }
@@ -166,21 +167,26 @@ footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 2px dashed var(--fi
   </div>
 
   <section aria-labelledby="altas-pesos">
-    <h2 id="altas-pesos">A lista das maiores altas explica pouco da inflação</h2>
-    <p>Comparei duas listas de 15 itens na mesma janela de 36 meses. A primeira junta os que mais subiram de preço, entre os que ocupam ao menos 0,2% do orçamento. A segunda junta os que mais contribuíram, pela conta de peso vezes alta.</p>
+    <h2 id="altas-pesos">Duas listas montadas antes, medidas depois</h2>
+    <p>Para a pergunta valer, a lista tem de ser escolhida antes de saber o resultado. Em out/2025 dava para montar duas: os 15 itens de maior peso naquele mês e os 15 que mais tinham subido nos 12 meses anteriores, entre os que ocupam ao menos 0,2% do orçamento. Abaixo, quanto cada uma explicou da inflação de nov/2025 a out/2026. A terceira lista, a das 15 maiores contribuições do próprio período, só se monta depois do resultado e marca o máximo que 15 itens conseguem explicar.</p>
     <div class="lista">
-      <div class="altas">
-        <h3>15 maiores altas de preço</h3>
-        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:6.7%"></div></div><span class="num">6,7%</span></div>
-        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:16.7%"></div></div><span class="num">16,7%</span></div>
-      </div>
       <div class="pesos">
-        <h3>15 maiores contribuições</h3>
-        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:37.0%"></div></div><span class="num">37,0%</span></div>
-        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:47.1%"></div></div><span class="num">47,1%</span></div>
+        <h3>15 de maior peso</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:42.0%"></div></div><span class="num">42,0%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:40.5%"></div></div><span class="num">40,5%</span></div>
+      </div>
+      <div class="altas">
+        <h3>15 maiores altas dos 12 meses anteriores</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:7.5%"></div></div><span class="num">7,5%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:13.9%"></div></div><span class="num">13,9%</span></div>
+      </div>
+      <div class="teto">
+        <h3>15 maiores contribuições, escolhidas depois (teto)</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:33.7%"></div></div><span class="num">33,7%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:49.0%"></div></div><span class="num">49,0%</span></div>
       </div>
     </div>
-    <p>O item café moído subiu 56,1% no período e ocupava menos de meio por cento da cesta. O item plano de saúde subiu 21,9% e ocupava 3,9%.</p>
+    <p>Refiz a escolha em cada um dos 59 meses possíveis, do período de jan/2021 a dez/2021 ao de nov/2025 a out/2026. A lista de maior peso explicou mais que a de maiores altas em 59 deles, com mediana de 43,6% contra 7,7%. Boa parte da diferença vem do tamanho: a lista de peso cobre cerca de 41,7% do orçamento e a de altas, 11,8%. Descontado o tamanho, quem tinha subido muito também não seguiu acima do índice: na mediana, a alta média da lista de altas foi 0,83 vez o IPCA do período seguinte, e a da lista de peso, 1,03 vez.</p>
   </section>
 
   <section aria-labelledby="janelas">

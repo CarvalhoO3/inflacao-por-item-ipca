@@ -184,6 +184,18 @@ def carregar_banco():
 
     BANCO.unlink(missing_ok=True)
     con = sqlite3.connect(BANCO)
+    # as consultas usam MATERIALIZED (SQLite 3.35 ou mais novo) e LN/EXP, que
+    # algumas compilações do SQLite deixam de fora
+    try:
+        con.execute("SELECT LN(1), EXP(0)")
+        tem_ln = True
+    except sqlite3.OperationalError:
+        tem_ln = False
+    versao = tuple(int(v) for v in sqlite3.sqlite_version.split("."))
+    print(f"  SQLite {sqlite3.sqlite_version}; LN e EXP disponíveis? {'sim' if tem_ln else 'NÃO'}")
+    if versao < (3, 35, 0) or not tem_ln:
+        sys.exit("As consultas de sql/ precisam do SQLite 3.35 ou mais novo, com LN e EXP. "
+                 "Rode com um Python cujo módulo sqlite3 atenda a isso.")
     df.to_sql("ipca", con, index=False)
     con.execute("CREATE INDEX idx_ipca ON ipca (regiao, codigo, mes)")
     con.commit()
@@ -202,7 +214,8 @@ def rodar_consultas(con):
         df.to_csv(RESULTADOS / f"{arquivo.stem}.csv", index=False, encoding="utf-8-sig")
         resultados[arquivo.stem] = df
         if arquivo.stem not in ("06_indice_mensal", "08_subitens_completo",
-                                "10_variacao_anual_subitens", "12_concentracao_janelas_moveis"):
+                                "10_variacao_anual_subitens", "12_concentracao_janelas_moveis",
+                                "13_altas_x_pesos"):
             print(f"\n{arquivo.name}\n{df.to_string(index=False)}")
     return resultados
 
@@ -593,13 +606,28 @@ def calcular_numeros(r, rho_recente, pares):
                                 f"{rotulo_mes(conc.loc[parte.idxmax(), 'fim'])}")
     t["janelas_com_item1"] = str(int(conc["top4_itens"].str.split("; ")
                                      .apply(lambda nomes: t["contrib_36m_1_nome"] in nomes).sum()))
-    # as 15 maiores altas contra as 15 maiores contribuições (consulta 13)
+    # listas de 15 itens montadas antes do período, medidas nos 12 meses seguintes (consulta 13)
     lx = r["13_altas_x_pesos"]
-    for janela, rotulo in ((12, "12m"), (36, "36m")):
-        for lista, chave in (("maiores altas", "altas15"), ("maiores contribuições", "contrib15")):
-            linha = lx[(lx["janela_meses"] == janela) & (lx["lista"] == lista)].iloc[0]
-            t[f"{chave}_peso_{rotulo}"] = br(linha["peso_somado_pct"])
-            t[f"{chave}_parte_{rotulo}"] = br(linha["parte_do_ipca_pct"])
+    parte = lx.pivot(index="mes_escolha", columns="lista", values="parte_do_ipca_pct")
+    vezes = lx.pivot(index="mes_escolha", columns="lista", values="alta_vezes_o_ipca")
+    ultimo = lx[lx["mes_escolha"] == lx["mes_escolha"].max()]
+    t["listas_n"] = str(len(parte))
+    t["listas_primeiro"] = (f"{rotulo_mes(lx['inicio_seguinte'].min())} a "
+                            f"{rotulo_mes(lx.loc[lx['inicio_seguinte'].idxmin(), 'fim_seguinte'])}")
+    t["listas_ultimo"] = (f"{rotulo_mes(ultimo['inicio_seguinte'].iloc[0])} a "
+                          f"{rotulo_mes(ultimo['fim_seguinte'].iloc[0])}")
+    t["listas_ultimo_escolha"] = rotulo_mes(ultimo["mes_escolha"].iloc[0])
+    t["listas_peso_vence"] = str(int((parte["maior peso"] > parte["maior alta anterior"]).sum()))
+    for lista, chave in (("maior peso", "lpeso"), ("maior alta anterior", "laltas"),
+                         ("maior contribuição (escolhida depois)", "lteto")):
+        linha = ultimo[ultimo["lista"] == lista].iloc[0]
+        t[f"{chave}_peso_ultimo"] = br(linha["peso_somado_pct"])
+        t[f"{chave}_parte_ultimo"] = br(linha["parte_do_ipca_pct"])
+        t[f"{chave}_parte_mediana"] = br(parte[lista].median())
+        t[f"{chave}_parte_min"] = br(parte[lista].min())
+        t[f"{chave}_parte_max"] = br(parte[lista].max())
+        t[f"{chave}_peso_mediana"] = br(lx.loc[lx["lista"] == lista, "peso_somado_pct"].median())
+        t[f"{chave}_vezes_mediana"] = br(vezes[lista].median(), 2)
     pers = r["09_persistencia"]
     virada = pers.loc[(pers["ano_anterior_pct"] - pers["ano_recente_pct"]).idxmax()]
     t["virada_item"] = minuscula(virada["subitem"])
@@ -644,9 +672,14 @@ def calcular_numeros(r, rho_recente, pares):
         + ("Nenhum deles está entre as 15 maiores altas: pesam porque ocupam uma parte grande do orçamento."
            if t["top4_contrib_entre_maiores_altas"] == "0" else
            f"{t['top4_contrib_entre_maiores_altas']} deles também estão entre as 15 maiores altas."),
-        f"Altas x pesos: em 36 meses, os 15 itens que mais subiram (peso de {t['peso_minimo']}% ou mais) "
-        f"ocupavam {t['altas15_peso_36m']}% do orçamento e explicam {t['altas15_parte_36m']}% da inflação; os 15 "
-        f"que mais pesaram ocupavam {t['contrib15_peso_36m']}% e explicam {t['contrib15_parte_36m']}%. Nas "
+        f"Listas montadas antes do período: em {t['listas_n']} períodos de 12 meses ({t['listas_primeiro']} até "
+        f"{t['listas_ultimo']}), os 15 itens de maior peso no mês anterior explicaram mais da inflação seguinte "
+        f"que os 15 que mais tinham subido nos 12 meses anteriores (peso de {t['peso_minimo']}% ou mais) em "
+        f"{t['listas_peso_vence']} deles; medianas de {t['lpeso_parte_mediana']}% e {t['laltas_parte_mediana']}%. "
+        f"A lista de peso ocupa cerca de {t['lpeso_peso_mediana']}% do orçamento e a de altas, "
+        f"{t['laltas_peso_mediana']}%. Na mediana, os itens da lista de altas subiram {t['laltas_vezes_mediana']} "
+        f"vez o IPCA do período seguinte. A lista das 15 maiores contribuições, escolhida depois de saber o "
+        f"resultado, explicou {t['lteto_parte_mediana']}% na mediana e serve só de teto. Nas "
         f"{t['janelas_n']} janelas móveis de 36 meses desde jan/2020, os 4 itens que mais pesaram em cada uma "
         f"explicaram entre {t['janelas_min']}% e {t['janelas_max']}% da alta (mediana de {t['janelas_mediana']}%); "
         f"{t['contrib_36m_1']} esteve entre os 4 em {t['janelas_com_item1']} delas.",

@@ -42,7 +42,12 @@ SELECT
     ROUND(g.ipca_pct, 2)                                                  AS ipca_36m_pct,
     ROUND(SUM(r.contribuicao_pp), 2)                                      AS top4_pp,
     ROUND(100.0 * SUM(r.contribuicao_pp) / g.ipca_pct, 1)                 AS top4_parte_do_ipca_pct,
-    GROUP_CONCAT(r.nome, '; ' ORDER BY r.posicao)                         AS top4_itens
+    -- nomes na ordem da posição, montados um a um: GROUP_CONCAT com ORDER BY
+    -- só existe a partir do SQLite 3.44, e sem ele a ordem não é garantida
+    MAX(CASE WHEN r.posicao = 1 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 2 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 3 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 4 THEN r.nome END)                          AS top4_itens
 FROM geral g
 JOIN ranking r ON r.fim = g.fim AND r.posicao <= 4
 GROUP BY g.inicio, g.fim, g.ipca_pct

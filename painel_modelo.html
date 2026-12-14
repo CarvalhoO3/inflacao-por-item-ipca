@@ -77,6 +77,7 @@ section { margin-top: clamp(3rem, 2rem + 4vw, 6rem); }
 .trilho .num { text-align: right; }
 .altas .barra { background: var(--tomate); }
 .pesos .barra { background: var(--petroleo); }
+.teto .barra { background: var(--apagado); }
 
 /* gráfico das janelas */
 .grafico { margin: 0; background: var(--nota); padding: 1rem; border: 1px solid var(--fio); }
@@ -166,21 +167,26 @@ footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 2px dashed var(--fi
   </div>
 
   <section aria-labelledby="altas-pesos">
-    <h2 id="altas-pesos">A lista das maiores altas explica pouco da inflação</h2>
-    <p>Comparei duas listas de 15 itens na mesma janela de 36 meses. A primeira junta os que mais subiram de preço, entre os que ocupam ao menos __T_peso_minimo__% do orçamento. A segunda junta os que mais contribuíram, pela conta de peso vezes alta.</p>
+    <h2 id="altas-pesos">Duas listas montadas antes, medidas depois</h2>
+    <p>Para a pergunta valer, a lista tem de ser escolhida antes de saber o resultado. Em __T_listas_ultimo_escolha__ dava para montar duas: os 15 itens de maior peso naquele mês e os 15 que mais tinham subido nos 12 meses anteriores, entre os que ocupam ao menos __T_peso_minimo__% do orçamento. Abaixo, quanto cada uma explicou da inflação de __T_listas_ultimo__. A terceira lista, a das 15 maiores contribuições do próprio período, só se monta depois do resultado e marca o máximo que 15 itens conseguem explicar.</p>
     <div class="lista">
-      <div class="altas">
-        <h3>15 maiores altas de preço</h3>
-        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:__C_altas15_peso_36m__%"></div></div><span class="num">__T_altas15_peso_36m__%</span></div>
-        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:__C_altas15_parte_36m__%"></div></div><span class="num">__T_altas15_parte_36m__%</span></div>
-      </div>
       <div class="pesos">
-        <h3>15 maiores contribuições</h3>
-        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:__C_contrib15_peso_36m__%"></div></div><span class="num">__T_contrib15_peso_36m__%</span></div>
-        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:__C_contrib15_parte_36m__%"></div></div><span class="num">__T_contrib15_parte_36m__%</span></div>
+        <h3>15 de maior peso</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:__C_lpeso_peso_ultimo__%"></div></div><span class="num">__T_lpeso_peso_ultimo__%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:__C_lpeso_parte_ultimo__%"></div></div><span class="num">__T_lpeso_parte_ultimo__%</span></div>
+      </div>
+      <div class="altas">
+        <h3>15 maiores altas dos 12 meses anteriores</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:__C_laltas_peso_ultimo__%"></div></div><span class="num">__T_laltas_peso_ultimo__%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:__C_laltas_parte_ultimo__%"></div></div><span class="num">__T_laltas_parte_ultimo__%</span></div>
+      </div>
+      <div class="teto">
+        <h3>15 maiores contribuições, escolhidas depois (teto)</h3>
+        <div class="trilho"><span>do orçamento</span><div class="fundo"><div class="barra" style="width:__C_lteto_peso_ultimo__%"></div></div><span class="num">__T_lteto_peso_ultimo__%</span></div>
+        <div class="trilho"><span>da inflação</span><div class="fundo"><div class="barra" style="width:__C_lteto_parte_ultimo__%"></div></div><span class="num">__T_lteto_parte_ultimo__%</span></div>
       </div>
     </div>
-    <p>O item __T_alta_36m_3__ subiu __T_alta_36m_3_pct__% no período e ocupava menos de meio por cento da cesta. O item __T_contrib_36m_1__ subiu __T_contrib_36m_1_alta__% e ocupava __T_contrib_36m_1_peso__%.</p>
+    <p>Refiz a escolha em cada um dos __T_listas_n__ meses possíveis, do período de __T_listas_primeiro__ ao de __T_listas_ultimo__. A lista de maior peso explicou mais que a de maiores altas em __T_listas_peso_vence__ deles, com mediana de __T_lpeso_parte_mediana__% contra __T_laltas_parte_mediana__%. Boa parte da diferença vem do tamanho: a lista de peso cobre cerca de __T_lpeso_peso_mediana__% do orçamento e a de altas, __T_laltas_peso_mediana__%. Descontado o tamanho, quem tinha subido muito também não seguiu acima do índice: na mediana, a alta média da lista de altas foi __T_laltas_vezes_mediana__ vez o IPCA do período seguinte, e a da lista de peso, __T_lpeso_vezes_mediana__ vez.</p>
   </section>
 
   <section aria-labelledby="janelas">

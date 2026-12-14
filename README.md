@@ -4,7 +4,9 @@ Português | [English](README.en.md)
 
 > Para conter o efeito da inflação no orçamento de uma casa ou de um pequeno negócio, vale mais vigiar os itens que mais sobem de preço ou os que mais pesam?
 
-Os que mais pesam. De nov/2023 a out/2026 o IPCA subiu 14,7% no Brasil, e plano de saúde, gasolina, energia elétrica residencial e refeição responderam por **20,2%** dessa alta. A conta foi refeita nas 47 janelas de 36 meses que cabem desde jan/2020: a parte dos quatro itens que mais pesaram em cada janela ficou entre **13,4% e 26,7%**. Os 15 itens que mais subiram de preço explicam 16,7% da inflação do período; os 15 que mais pesaram, 47,1%.
+Nos dados de 2020 a 2026, os que mais pesam. Montei as duas listas só com o que se sabia no mês da escolha e medi quanto cada uma explicou da inflação dos 12 meses seguintes, em 59 períodos (de jan/2021 a dez/2021 até nov/2025 a out/2026). Os 15 itens de maior peso explicaram mais que os 15 de maior alta nos 12 meses anteriores em **59 dos 59**, com mediana de **43,6% contra 7,7%**. Boa parte da diferença é tamanho: a lista de peso cobre cerca de 41,7% do orçamento e a de altas, 11,8%.
+
+De nov/2023 a out/2026 o IPCA subiu 14,7% no Brasil, e plano de saúde, gasolina, energia elétrica residencial e refeição responderam por **20,2%** dessa alta. A conta foi refeita nas 47 janelas de 36 meses que cabem desde jan/2020: a parte dos quatro itens de maior contribuição em cada janela ficou entre **13,4% e 26,7%**.
 
 Olhar a alta do ano passado ajuda pouco a prever a do próximo. A correlação de postos entre a alta de cada item em dois períodos seguidos de 12 meses foi 0,25, com intervalo de 95% de 0,03 a 0,46.
 
@@ -23,18 +25,27 @@ O café moído, que subiu 56,1% no mesmo período, está na linha dos outros 373
 
 ![Itens que mais pesaram na inflação de 36 meses](graficos/contribuicoes_36m.png)
 
-## Duas listas de 15 itens
+## Listas montadas antes do resultado
 
-A contribuição de um item é o peso dele no orçamento no começo da janela vezes a alta acumulada. Montei duas listas na mesma janela e com a mesma regra de soma. Na primeira entram os 15 itens que mais subiram de preço, entre os que ocupam ao menos 0,2% do orçamento. Na segunda, os 15 de maior contribuição.
+A contribuição de um item é o peso dele no orçamento no começo do período vezes a alta acumulada. Para comparar listas de vigilância, a lista tem de existir antes do período. Em out/2025 dava para montar duas: os 15 itens de maior peso naquele mês e os 15 que mais tinham subido nos 12 meses anteriores, entre os que ocupam ao menos 0,2% do orçamento. A terceira linha da tabela é outra coisa: os 15 de maior contribuição no próprio período, escolhidos depois de ver o resultado. Por construção nenhuma lista de 15 itens explica mais que ela, então ela serve só de teto.
 
-| Janela | Lista | Parte do orçamento | Parte da inflação |
-|---|---|---:|---:|
-| 36 meses | 15 maiores altas | 6,7% | 16,7% |
-| 36 meses | 15 maiores contribuições | 37,0% | 47,1% |
-| 12 meses | 15 maiores altas | 7,3% | 23,9% |
-| 12 meses | 15 maiores contribuições | 33,7% | 49,0% |
+| Lista, nov/2025 a out/2026 | Parte do orçamento em out/2025 | Parte da inflação |
+|---|---:|---:|
+| 15 de maior peso | 42,0% | 40,5% |
+| 15 maiores altas dos 12 meses anteriores | 7,5% | 13,9% |
+| 15 maiores contribuições, escolhidas depois (teto) | 33,7% | 49,0% |
 
-A consulta é [`sql/13_altas_x_pesos.sql`](sql/13_altas_x_pesos.sql), com uma CTE para cada lista e `ROW_NUMBER` para cortar no 15º.
+Um período só pode ser sorte, então repeti a escolha em cada mês possível, de dez/2020 a out/2025, e medi sempre os 12 meses seguintes:
+
+| Lista, 59 períodos de 12 meses | Parte do orçamento (mediana) | Parte da inflação (mediana) | Menor | Maior |
+|---|---:|---:|---:|---:|
+| 15 de maior peso | 41,7% | 43,6% | -1,7% | 66,5% |
+| 15 maiores altas dos 12 meses anteriores | 11,8% | 7,7% | -61,2% | 26,2% |
+| 15 maiores contribuições, escolhidas depois (teto) | 34,0% | 56,3% | 41,5% | 90,5% |
+
+A lista de peso explicou mais que a de altas nos 59 períodos, mas oscila bastante: parte negativa quer dizer que os itens da lista, somados, caíram enquanto o índice subiu. Descontado o tamanho, a lista de altas também perde. A alta média dos seus itens, ponderada pelo peso, foi 0,83 vez o IPCA do período seguinte na mediana; a da lista de peso, 1,03 vez. Quem tinha subido muito subiu, na mediana, menos que o índice no ano seguinte.
+
+A consulta é [`sql/13_altas_x_pesos.sql`](sql/13_altas_x_pesos.sql). O mesmo `EXP(SUM(LN(...)))` das outras consultas, sobre uma moldura móvel de 12 linhas, dá a alta anterior; `LEAD` busca o peso e a alta dos 12 meses seguintes na mesma série, e `ROW_NUMBER` corta cada lista no 15º item. O resultado, período a período, está em `resultados/13_altas_x_pesos.csv`.
 
 ## A mesma conta em 47 janelas
 
@@ -73,14 +84,17 @@ SELECT
     ROUND(g.ipca_pct, 2)                                    AS ipca_36m_pct,
     ROUND(SUM(r.contribuicao_pp), 2)                        AS top4_pp,
     ROUND(100.0 * SUM(r.contribuicao_pp) / g.ipca_pct, 1)   AS top4_parte_do_ipca_pct,
-    GROUP_CONCAT(r.nome, '; ' ORDER BY r.posicao)           AS top4_itens
+    MAX(CASE WHEN r.posicao = 1 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 2 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 3 THEN r.nome END) || '; ' ||
+    MAX(CASE WHEN r.posicao = 4 THEN r.nome END)            AS top4_itens
 FROM geral g
 JOIN ranking r ON r.fim = g.fim AND r.posicao <= 4
 GROUP BY g.inicio, g.fim, g.ipca_pct
 ORDER BY g.fim;
 ```
 
-O SQLite não tem função de produto, então a alta acumulada sai de `EXP(SUM(LN(1 + x)))` sobre a moldura de 36 linhas. `FIRST_VALUE` pega o peso do primeiro mês da mesma moldura, e o `COUNT` descarta as janelas incompletas do começo da série.
+O SQLite não tem função de produto, então a alta acumulada sai de `EXP(SUM(LN(1 + x)))` sobre a moldura de 36 linhas. `FIRST_VALUE` pega o peso do primeiro mês da mesma moldura, e o `COUNT` descarta as janelas incompletas do começo da série. Os quatro nomes de cada janela saem em ordem por `MAX(CASE ...)`; um `GROUP_CONCAT` com `ORDER BY` faria o mesmo em menos linhas, mas só existe a partir do SQLite 3.44.
 
 A menor parte foi 13,4% (fev/2020 a jan/2023) e a maior, 26,7% (nov/2022 a out/2025), com mediana de 19,5%. Os itens do topo mudam: nas primeiras janelas apareciam automóvel novo e emplacamento. O plano de saúde esteve entre os quatro em 38 das 47 janelas.
 
@@ -109,7 +123,7 @@ Em média, a alta em SP ficou 1,2 ponto acima da nacional. O intervalo de 95% po
 
 ## Até onde a fonte deixa ir
 
-O IBGE não publica margem de erro para o IPCA. Os 20,2% cobrem a cesta inteira, sem sorteio de itens, e por isso não ganharam intervalo de confiança. A faixa de 13,4% a 26,7% mostra quanto o número varia no tempo, que é a incerteza que dá para medir com esses dados.
+O IBGE não publica margem de erro para o IPCA. Os 20,2% descrevem a cesta inteira de um período e não ganharam intervalo de confiança. A faixa de 13,4% a 26,7% mostra quanto o número varia no tempo, que é a incerteza que dá para medir com esses dados.
 
 Os pesos partem da POF 2017-2018 e mudam mês a mês com os preços relativos. Uma família com gasto muito diferente da média (sem plano de saúde, sem carro) tem outra cesta, e a conta dela muda.
 
@@ -125,11 +139,13 @@ O recorte paulista é a região metropolitana inteira; Campinas não tem IPCA pr
 
 Escolhi o peso do próprio mês depois de testar as duas opções. Com ele, a soma de peso vezes variação dos subitens reproduz o índice geral com erro médio de 0,003 ponto; com o peso do mês anterior, o erro sobe para 0,021. O `analise.py` refaz esse teste toda vez que roda.
 
-Cortei os rankings de alta em 0,2% do orçamento. Sem o corte, o topo vira uma lista de itens que quase ninguém compra, e a comparação com a lista de contribuições ficaria injusta.
+Cortei os rankings de alta em 0,2% do orçamento. Sem o corte, o topo vira uma lista de itens que quase ninguém compra, e a lista de maiores altas perderia por falta de peso antes de qualquer conta.
+
+A versão anterior respondia à pergunta de abertura comparando, no mesmo período, as 15 maiores altas com as 15 maiores contribuições. Numa revisão apareceu o defeito: a segunda lista é escolhida pelo próprio resultado e ganha de qualquer outra lista de 15 itens, então a vitória dela estava garantida antes da conta. Refiz com listas que dava para montar no mês anterior ao período e mantive a lista das maiores contribuições só como teto.
 
 A primeira versão que publiquei trazia a correlação de Spearman sem intervalo e sem p-valor. Sem intervalo, uma correlação de 0,17 não diz se é diferente de zero; com ele, quatro dos cinco pares de anos passam pelo zero. Fiz o bootstrap e a permutação à mão, com numpy, para não depender do scipy.
 
-Quis dar um intervalo de confiança aos 20,2% e desisti. Sortear itens não faz sentido quando a conta já usa todos, e sortear meses quebraria a sequência que a janela de 36 meses precisa. Troquei pela faixa entre janelas móveis, que responde a uma pergunta mais útil: se o número se repete em outros períodos.
+Quis dar um intervalo de confiança aos 20,2% e desisti, e o motivo está na pergunta que cada número responde. Os 20,2% descrevem esta cesta neste período: quanto do IPCA medido veio de quatro itens. Ali não há amostra de itens, e sortear itens com reposição mediria como o número seria com outra cesta, coisa que ninguém perguntou. A correlação de Spearman e o teste SP x Brasil também usam todos os itens que passam no corte, mas perguntam por uma tendência: se a alta de um item costuma se repetir no ano seguinte, se os preços em SP costumam subir mais. Nesses testes a premissa é tratar os itens como amostra do processo que gera as variações de preço, e o bootstrap mede quanto a resposta mudaria com outros itens de comportamento parecido. A premissa tem um ponto fraco: se itens próximos andam juntos (carnes entre si, combustíveis entre si), eles não são independentes, e os intervalos saem estreitos demais. Sortear meses, no caso dos 20,2%, quebraria a sequência que a janela de 36 meses precisa. Troquei pela faixa entre janelas móveis, que mostra se o número se repete em outros períodos.
 
 Na comparação com São Paulo, a média sozinha passaria a ideia de uma diferença maior do que a típica. A mediana de 0,3 ponto mostra que ela depende de poucos itens, por isso as duas estão no texto.
 
@@ -149,6 +165,8 @@ E trocaria a aproximação do peso inicial pela decomposição exata, mês a mê
 python -m pip install pandas matplotlib
 python -I analise.py
 ```
+
+As consultas pedem o SQLite 3.35 ou mais novo, com as funções `LN` e `EXP`. O SQLite vem dentro do Python, e o script confere a versão e essas funções antes de rodar, parando com um aviso se faltar algo. Rodei com Python 3.12 e SQLite 3.49.
 
 Na primeira vez o script baixa da API do SIDRA cerca de 48 MB em JSON para `dados/` (pasta fora do Git). Depois monta o SQLite, roda as consultas de [`sql/`](sql/) e grava `resultados/`, `graficos/` e `painel.html`. Para pegar um mês novo, apague os arquivos de `dados/` e rode de novo.
 
