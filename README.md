@@ -58,7 +58,7 @@ Os arquivos baixados (cerca de 48 MB em JSON) ficam em `dados/` e não vão para
    - `07_brasil_vs_sao_paulo.sql`: diferença entre RM de São Paulo e Brasil em 36 meses
    - `08_subitens_completo.sql`: tabela completa para o painel
    - `09_persistencia.sql` e `10_variacao_anual_subitens.sql`: base do teste de persistência
-4. **Estatística em Python:** correlação de postos (Spearman) entre a alta de cada item num período de 12 meses e no seguinte, no par mais recente e em cada par de anos-calendário de 2020 a 2025 (`resultados/11_persistencia_pares_de_anos.csv`).
+4. **Estatística em Python:** correlação de postos (Spearman) entre a alta de cada item num período de 12 meses e no seguinte, no par mais recente e em cada par de anos-calendário de 2020 a 2025, com p-valor por permutação e intervalo de 95% por bootstrap feitos com numpy (`resultados/11_persistencia_pares_de_anos.csv`).
 5. **Gráficos** em [`graficos/`](graficos/), feitos com matplotlib.
 6. **Painel** de uma página ([`painel.html`](painel.html)), gerado pelo script a partir de `painel_modelo.html`: indicadores do topo, achados, tabela de todos os itens com escolha de região, janela e ordem (contribuição, alta ou peso) e busca, gráficos e a seção "Como foi feito". Os dados do painel ficam organizados em `resultados/painel_dados.json`.
 7. Os números citados no texto ficam em `resultados/numeros.json` e as conclusões em `resultados/conclusoes.md`.
@@ -82,11 +82,11 @@ A variação acumulada de cada janela (arquivo [`sql/00_tabela_acumulado.sql`](s
 
 Para cada par de períodos de 12 meses seguidos, o `analise.py` calcula a correlação de postos de Spearman entre a alta de cada item no primeiro período e no segundo. A correlação vai de -1 a 1: perto de 1, quem subiu mais num ano também subiria mais no seguinte; perto de 0, uma coisa não diz nada sobre a outra.
 
-- No par mais recente (nov/2024 a out/2025 contra nov/2025 a out/2026), deu 0,25 com 111 itens.
-- Nos 5 pares de anos-calendário de 2020 a 2025, ficou entre 0,05 e 0,22.
-- Dos itens no quarto de maior alta de um ano, entre 33,3% e 78,6% ficaram na metade de cima no ano seguinte, quando o acaso daria 50%.
+- No par mais recente (nov/2024 a out/2025 contra nov/2025 a out/2026), deu 0,25 com 111 itens. Para medir a incerteza, o script faz dois testes com 10.000 sorteios cada: embaralhando a alta do ano seguinte entre os itens (permutação), uma correlação desse tamanho aparece por acaso só em 0,8% das vezes (p = 0,008); sorteando os itens com reposição (bootstrap), o intervalo de 95% vai de 0,03 a 0,46.
+- Nos 5 pares de anos-calendário de 2020 a 2025, ficou entre 0,05 e 0,22, e só 1 dos 5 pares teve p abaixo de 0,05 (os p-valores vão de 0,023 a 0,606; os intervalos de 95%, de -0,18 a 0,42).
+- Dos itens no quarto de maior alta de um ano, entre 33,3% e 78,6% ficaram na metade de cima no ano seguinte, quando o acaso daria 50%. Essa faixa vem de grupos pequenos (26 a 28 itens por par), então varia muito de um ano para outro e serve só como ilustração.
 
-Em português simples: a alta do ano passado ajuda pouco a prever a deste ano. Os números ficam em `resultados/numeros.json` (chaves `rho_*`) e em `resultados/11_persistencia_pares_de_anos.csv`.
+Em português simples: a alta do ano passado ajuda pouco a prever a deste ano. No período mais recente a relação provavelmente existe, mas é fraca; nos anos-calendário, na maioria dos pares, não dá para distinguir de zero. Os números ficam em `resultados/numeros.json` (chaves `rho_*` e `pares_*`) e em `resultados/11_persistencia_pares_de_anos.csv` (com p-valor e intervalo de cada par).
 
 ## Cuidados nas contas
 
@@ -106,7 +106,7 @@ Números gerados pelo `analise.py` (também em `resultados/conclusoes.md`):
 3. O que mais pesou: em 36 meses, plano de saúde (0,86 ponto), gasolina (0,76), energia elétrica residencial (0,76) e refeição (0,60) somam 2,98 dos 14,7 pontos do IPCA, ou 20,2% da inflação do período. Nenhum deles está entre as 15 maiores altas: pesam porque ocupam uma parte grande do orçamento.
 4. Grupos em 36 meses (Brasil): alimentação no domicílio +18,5%, saúde e cuidados pessoais +18,0%, habitação +15,2% e transportes +9,7%, contra 14,7% do índice geral. Educação subiu 20,3% e comunicação só 6,9%. Desde jan/2020, a alimentação no domicílio subiu 67,2%, bem acima dos 44,9% do índice.
 5. São Paulo: em 36 meses a alimentação no domicílio subiu 22,1% na RM de São Paulo, contra 18,5% no Brasil. Entre os itens com peso de 0,2% ou mais nas duas cestas, seguro voluntário de veículo foi o que mais se descolou para cima (18,7% em SP contra -1,4% no Brasil), e café moído para baixo (49,5% contra 56,1%).
-6. Quedas e persistência: em 36 meses, refrigerador (-9,5%), automóvel usado (-6,9%) e aparelho telefônico (-6,5%) ficaram mais baratos. A alta de um ano diz pouco sobre a do ano seguinte: a correlação de postos entre os dois últimos períodos de 12 meses foi 0,25 (111 itens), e nos 5 pares de anos de 2020 a 2025 ficou entre 0,05 e 0,22 (correlação fraca). Dos itens no quarto de maior alta de um ano, entre 33,3% e 78,6% ficaram na metade de cima no ano seguinte (50% seria o esperado por acaso). Exemplo de virada: café moído subiu 48,1% de nov/2024 a out/2025 e caiu 18,4% de nov/2025 a out/2026.
+6. Quedas e persistência: em 36 meses, refrigerador (-9,5%), automóvel usado (-6,9%) e aparelho telefônico (-6,5%) ficaram mais baratos. A alta de um ano diz pouco sobre a do ano seguinte: a correlação de postos entre os dois últimos períodos de 12 meses foi 0,25 (111 itens; intervalo de 95% por bootstrap de 0,03 a 0,46, p = 0,008 por permutação), e nos 5 pares de anos de 2020 a 2025 ficou entre 0,05 e 0,22 (correlação fraca; só 1 dos 5 pares com p abaixo de 0,05). Dos itens no quarto de maior alta de um ano (26 a 28 itens por par, grupos pequenos e com muito ruído), entre 33,3% e 78,6% ficaram na metade de cima no ano seguinte (50% seria o esperado por acaso). Exemplo de virada: café moído subiu 48,1% de nov/2024 a out/2025 e caiu 18,4% de nov/2025 a out/2026.
 
 Mais gráficos:
 
@@ -141,4 +141,4 @@ O `-I` faz o Python ignorar pacotes instalados só para o seu usuário. Se apare
 
 ## Ferramentas
 
-SQL (SQLite, com CTE e funções de janela), Python, pandas, matplotlib, HTML/CSS/JavaScript.
+SQL (SQLite, com CTE e funções de janela), Python, pandas, numpy, matplotlib, HTML/CSS/JavaScript.

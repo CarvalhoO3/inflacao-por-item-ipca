@@ -27,6 +27,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -216,12 +217,31 @@ def spearman(x, y):
     return x.rank().corr(y.rank())
 
 
+def incerteza_spearman(x, y, n=10_000, semente=42):
+    """p-valor bilateral por permutação (embaralha a alta do ano seguinte entre os itens)
+    e intervalo de 95% por bootstrap (sorteia itens com reposição). Semente fixa."""
+    rx, ry = x.rank().to_numpy(), y.rank().to_numpy()
+    rho = np.corrcoef(rx, ry)[0, 1]
+    rng = np.random.default_rng(semente)
+    extremos = sum(abs(np.corrcoef(rx, rng.permutation(ry))[0, 1]) >= abs(rho) - 1e-12 for _ in range(n))
+    xs, ys = x.to_numpy(), y.to_numpy()
+    boot = []
+    for _ in range(n):
+        i = rng.integers(0, len(xs), len(xs))
+        boot.append(pd.Series(xs[i]).rank().corr(pd.Series(ys[i]).rank()))
+    ic = np.nanpercentile(boot, [2.5, 97.5])
+    return (extremos + 1) / (n + 1), ic[0], ic[1]
+
+
 def persistencia(r):
     """Correlação de postos (Spearman) entre a alta de um ano e a do ano seguinte,
     para os subitens com peso de 0,2% ou mais. Feita no par mais recente de
     12 meses (consulta 09) e em cada par de anos-calendário (consulta 10)."""
     recente = r["09_persistencia"]
     rho_recente = spearman(recente["ano_anterior_pct"], recente["ano_recente_pct"])
+    p, ic_min, ic_max = incerteza_spearman(recente["ano_anterior_pct"], recente["ano_recente_pct"])
+    CONFERENCIA.update({"sorteios_incerteza": br(10_000, 0), "rho_recente_p": br(p, 3), "rho_recente_ic_min": br(ic_min, 2),
+                        "rho_recente_ic_max": br(ic_max, 2)})
 
     anual = r["10_variacao_anual_subitens"]
     var = anual.pivot(index="codigo", columns="ano", values="variacao_ano_pct")
@@ -236,10 +256,19 @@ def persistencia(r):
             "par": f"{a}->{b}",
             "subitens": len(x),
             "spearman": round(spearman(x[a], x[b]), 2),
+            **dict(zip(["p_valor_permutacao", "ic95_min", "ic95_max"],
+                       [round(v, 3) for v in incerteza_spearman(x[a], x[b])])),
             "topo_quartil": int(topo.sum()),
             "topo_acima_mediana_no_ano_seguinte_pct": round(100 * (x.loc[topo, b] > x[b].median()).mean(), 1),
         })
     pares = pd.DataFrame(pares)
+    CONFERENCIA.update({"pares_p_min": br(pares["p_valor_permutacao"].min(), 3),
+                        "pares_p_max": br(pares["p_valor_permutacao"].max(), 3),
+                        "pares_ic_min": br(pares["ic95_min"].min(), 2),
+                        "pares_ic_max": br(pares["ic95_max"].max(), 2),
+                        "pares_signif_5pct": str(int((pares["p_valor_permutacao"] < 0.05).sum())),
+                        "topo_n_min": str(int(pares["topo_quartil"].min())),
+                        "topo_n_max": str(int(pares["topo_quartil"].max()))})
     pares.to_csv(RESULTADOS / "11_persistencia_pares_de_anos.csv", index=False, encoding="utf-8-sig")
     print(f"\nPersistência (Spearman)\n  últimos 24 meses: {rho_recente:.2f} ({len(recente)} subitens)\n"
           f"{pares.to_string(index=False)}")
@@ -553,8 +582,11 @@ def calcular_numeros(r, rho_recente, pares):
         f"{t['queda_36m_2']} ({t['queda_36m_2_pct']}%) e {t['queda_36m_3']} ({t['queda_36m_3_pct']}%) "
         f"ficaram mais baratos. A alta de um ano diz pouco sobre a do ano seguinte: a correlação de postos "
         f"entre os dois últimos períodos de 12 meses foi {t['rho_recente']} ({t['subitens_persistencia']} "
-        f"itens), e nos {t['n_pares']} pares de anos de {t['pares_anos']} ficou entre {t['rho_min']} e "
-        f"{t['rho_max']} (correlação fraca). Dos itens no quarto de maior alta de um ano, entre "
+        f"itens; intervalo de 95% por bootstrap de {t['rho_recente_ic_min']} a {t['rho_recente_ic_max']}, "
+        f"p = {t['rho_recente_p']} por permutação), e nos {t['n_pares']} pares de anos de {t['pares_anos']} "
+        f"ficou entre {t['rho_min']} e {t['rho_max']} (correlação fraca; só {t['pares_signif_5pct']} dos "
+        f"{t['n_pares']} pares com p abaixo de 0,05). Dos itens no quarto de maior alta de um ano "
+        f"({t['topo_n_min']} a {t['topo_n_max']} itens por par, grupos pequenos e com muito ruído), entre "
         f"{t['topo_fica_min']}% e {t['topo_fica_max']}% ficaram na metade de cima no ano seguinte "
         f"(50% seria o esperado por acaso). Exemplo de virada: {t['virada_item']} subiu "
         f"{t['virada_antes']}% de {t['ano_anterior_periodo']} e {t['virada_verbo']} {t['virada_depois']}% "

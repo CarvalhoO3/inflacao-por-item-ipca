@@ -148,7 +148,7 @@ __ACHADOS__
                        AND CURRENT ROW) AS contribuicao_acumulada_pp
   FROM contrib
 )</code></pre></dd></div>
-      <div><dt>Estatística</dt><dd>Correlação de postos (Spearman) entre a alta de cada item num ano e no seguinte: __T_rho_recente__ no par mais recente e entre __T_rho_min__ e __T_rho_max__ nos __T_n_pares__ pares de anos de __T_pares_anos__. Associação fraca: a alta passada ajuda pouco a prever a próxima.</dd></div>
+      <div><dt>Estatística</dt><dd>Correlação de postos (Spearman) entre a alta de cada item num ano e no seguinte: __T_rho_recente__ no par mais recente (intervalo de 95% por bootstrap de __T_rho_recente_ic_min__ a __T_rho_recente_ic_max__; p = __T_rho_recente_p__ por permutação) e entre __T_rho_min__ e __T_rho_max__ nos __T_n_pares__ pares de anos de __T_pares_anos__, com só __T_pares_signif_5pct__ par com p abaixo de 0,05. Associação fraca: a alta passada ajuda pouco a prever a próxima.</dd></div>
     </dl>
     <div class="acoes">
       <a class="botao botao-principal" href="https://github.com/CarvalhoO3/inflacao-por-item-ipca">Ver o código no GitHub</a>
