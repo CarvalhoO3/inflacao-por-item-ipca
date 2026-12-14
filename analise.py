@@ -52,21 +52,21 @@ NIVEIS = {1: "grupo", 2: "subgrupo", 4: "item", 7: "subitem"}
 PESO_MINIMO = 0.2  # % do orçamento para um subitem contar como "do dia a dia"
 CONFERENCIA = {}  # números da conferência que o README cita
 
-AZUL = "#257de0"
-LARANJA = "#f47230"
+AZUL = "#1F6F6B"     # petróleo: Brasil, barras neutras
+LARANJA = "#C43D24"  # tomate: RM São Paulo, destaque
 AQUA = "#00b894"
 AMARELO = "#f2a600"
 MAGENTA = "#ee7fac"
 CINZA = "#9aa5b1"
-TEXTO = "#222222"
+TEXTO = "#14261F"
 MESES = "jan fev mar abr mai jun jul ago set out nov dez".split()
 
-# identidade do portfólio (painel e imagem do LinkedIn)
-PAPEL = "#ECEEE9"
-TINTA = "#18202D"
-GRAFITE = "#475163"
-COBALTO = "#2B45D8"
-MARCA_TEXTO = "#F2C230"
+# identidade deste projeto (painel e imagem do LinkedIn): papel de cupom fiscal,
+# tinta verde-escura e tomate para o destaque
+PAPEL = "#F6F1E7"
+TINTA = "#14261F"
+GRAFITE = "#5E584C"
+COBALTO = "#C43D24"
 
 plt.rcParams.update({
     "font.size": 11,
@@ -202,7 +202,7 @@ def rodar_consultas(con):
         df.to_csv(RESULTADOS / f"{arquivo.stem}.csv", index=False, encoding="utf-8-sig")
         resultados[arquivo.stem] = df
         if arquivo.stem not in ("06_indice_mensal", "08_subitens_completo",
-                                "10_variacao_anual_subitens"):
+                                "10_variacao_anual_subitens", "12_concentracao_janelas_moveis"):
             print(f"\n{arquivo.name}\n{df.to_string(index=False)}")
     return resultados
 
@@ -273,6 +273,41 @@ def persistencia(r):
     print(f"\nPersistência (Spearman)\n  últimos 24 meses: {rho_recente:.2f} ({len(recente)} subitens)\n"
           f"{pares.to_string(index=False)}")
     return rho_recente, pares
+
+
+def comparar_sp_brasil(r, n=10_000, semente=42):
+    """São Paulo subiu mais que o Brasil nos mesmos itens? Comparação pareada:
+    mesmo subitem, mesma janela de 36 meses, peso de 0,2% ou mais nas duas cestas.
+    Estatística: diferença média (SP menos Brasil) em pontos percentuais.
+    Intervalo de 95% por bootstrap (sorteia itens) e p-valor bilateral por
+    troca de sinal (sob a hipótese de nenhuma diferença, SP e Brasil são
+    intercambiáveis dentro de cada item). Semente fixa."""
+    c = r["08_subitens_completo"]
+    c = c[c["janela_meses"] == 36].pivot(index="codigo", columns="regiao",
+                                         values=["acumulado_pct", "peso_inicio_pct"]).dropna()
+    c = c[(c["peso_inicio_pct"]["Brasil"] >= PESO_MINIMO) & (c["peso_inicio_pct"]["RM São Paulo"] >= PESO_MINIMO)]
+    d = (c["acumulado_pct"]["RM São Paulo"] - c["acumulado_pct"]["Brasil"]).to_numpy()
+    media = d.mean()
+    rng = np.random.default_rng(semente)
+    boot = np.array([rng.choice(d, len(d)).mean() for _ in range(n)])
+    sinais = rng.choice([-1, 1], size=(n, len(d)))
+    extremos = (np.abs((sinais * d).mean(axis=1)) >= abs(media) - 1e-12).sum()
+    p = (extremos + 1) / (n + 1)
+    ic_min, ic_max = np.percentile(boot, [2.5, 97.5])
+    resultado = pd.DataFrame([{
+        "janela_meses": 36, "subitens": len(d), "sp_maior": int((d > 0).sum()),
+        "sp_menor": int((d < 0).sum()), "diferenca_media_pp": round(media, 2),
+        "diferenca_mediana_pp": round(float(np.median(d)), 2),
+        "ic95_min": round(ic_min, 2), "ic95_max": round(ic_max, 2), "p_valor_troca_de_sinal": round(p, 4),
+    }])
+    resultado.to_csv(RESULTADOS / "14_sp_x_brasil_teste.csv", index=False, encoding="utf-8-sig")
+    CONFERENCIA.update({
+        "sp_teste_n": str(len(d)), "sp_teste_maior": str(int((d > 0).sum())),
+        "sp_teste_media": br(media, 1), "sp_teste_mediana": br(float(np.median(d)), 1),
+        "sp_teste_ic_min": br(ic_min, 1), "sp_teste_ic_max": br(ic_max, 1),
+        "sp_teste_p": br(p, 3) if p >= 0.001 else "< 0,001",
+    })
+    print(f"\nSP x Brasil, mesmos itens em 36 meses\n{resultado.to_string(index=False)}")
 
 
 # ---------- 3. gráficos ----------
@@ -414,6 +449,26 @@ def grafico_persistencia(recente, rho):
     salvar(fig, "persistencia.png")
 
 
+def grafico_concentracao(conc):
+    fig, ax = plt.subplots(figsize=(10, 4.6))
+    x = range(len(conc))
+    ax.plot(x, conc["top4_parte_do_ipca_pct"], color=LARANJA, linewidth=2.2)
+    ax.scatter([len(conc) - 1], [conc["top4_parte_do_ipca_pct"].iloc[-1]], color=LARANJA, zorder=3, s=30)
+    ax.text(len(conc) - 1, conc["top4_parte_do_ipca_pct"].iloc[-1] - 1.6,
+            f"{br(conc['top4_parte_do_ipca_pct'].iloc[-1])}%", ha="center", va="top", fontsize=9.5)
+    marcas = [i for i, f in enumerate(conc["fim"]) if f.endswith("-12") or i == len(conc) - 1]
+    ax.set_xticks(marcas)
+    ax.set_xticklabels([rotulo_curto(conc["fim"].iloc[i]) for i in marcas])
+    ax.set_ylim(0, conc["top4_parte_do_ipca_pct"].max() * 1.25)
+    ax.grid(axis="y", color="#e6e1d6")
+    ax.set_axisbelow(True)
+    ax.set_ylabel("% da alta do IPCA")
+    ax.set_xlabel("Mês final da janela de 36 meses")
+    ax.set_title("Parte da inflação de 36 meses explicada pelos 4 itens que mais pesaram\n"
+                 f"Brasil, {len(conc)} janelas móveis desde jan/2020 (os 4 itens mudam de janela para janela)")
+    salvar(fig, "concentracao_janelas.png")
+
+
 def grafico_sp(comp, n=8):
     df = pd.concat([comp.head(n), comp.tail(n)])
     fig, ax = plt.subplots(figsize=(10, 6.6))
@@ -493,6 +548,7 @@ def calcular_numeros(r, rho_recente, pares):
             t[f"alta_{rotulo}_{i + 1}"] = minuscula(linha["subitem"])
             t[f"alta_{rotulo}_{i + 1}_pct"] = br(linha["acumulado_pct"])
             t[f"alta_{rotulo}_{i + 1}_vezes"] = br(linha["vezes_o_geral"])
+            t[f"alta_{rotulo}_{i + 1}_peso"] = br(linha["peso_inicio_pct"], 2)
     for i in range(4):
         linha = c36.iloc[i]
         t[f"contrib_36m_{i + 1}"] = minuscula(linha["subitem"])
@@ -524,6 +580,26 @@ def calcular_numeros(r, rho_recente, pares):
     # algum dos 4 que mais pesaram está entre as 15 maiores altas de 36 meses?
     t["top4_contrib_entre_maiores_altas"] = str(int(top4["codigo"].isin(a36["codigo"]).sum()))
     # item com a maior virada: subiu muito no ano anterior e caiu no recente
+    # concentração em todas as janelas móveis de 36 meses (consulta 12)
+    conc = r["12_concentracao_janelas_moveis"]
+    parte = conc["top4_parte_do_ipca_pct"]
+    t["janelas_n"] = str(len(conc))
+    t["janelas_min"] = br(parte.min())
+    t["janelas_max"] = br(parte.max())
+    t["janelas_mediana"] = br(parte.median())
+    t["janelas_min_periodo"] = (f"{rotulo_mes(conc.loc[parte.idxmin(), 'inicio'])} a "
+                                f"{rotulo_mes(conc.loc[parte.idxmin(), 'fim'])}")
+    t["janelas_max_periodo"] = (f"{rotulo_mes(conc.loc[parte.idxmax(), 'inicio'])} a "
+                                f"{rotulo_mes(conc.loc[parte.idxmax(), 'fim'])}")
+    t["janelas_com_item1"] = str(int(conc["top4_itens"].str.split("; ")
+                                     .apply(lambda nomes: t["contrib_36m_1_nome"] in nomes).sum()))
+    # as 15 maiores altas contra as 15 maiores contribuições (consulta 13)
+    lx = r["13_altas_x_pesos"]
+    for janela, rotulo in ((12, "12m"), (36, "36m")):
+        for lista, chave in (("maiores altas", "altas15"), ("maiores contribuições", "contrib15")):
+            linha = lx[(lx["janela_meses"] == janela) & (lx["lista"] == lista)].iloc[0]
+            t[f"{chave}_peso_{rotulo}"] = br(linha["peso_somado_pct"])
+            t[f"{chave}_parte_{rotulo}"] = br(linha["parte_do_ipca_pct"])
     pers = r["09_persistencia"]
     virada = pers.loc[(pers["ano_anterior_pct"] - pers["ano_recente_pct"]).idxmax()]
     t["virada_item"] = minuscula(virada["subitem"])
@@ -568,13 +644,22 @@ def calcular_numeros(r, rho_recente, pares):
         + ("Nenhum deles está entre as 15 maiores altas: pesam porque ocupam uma parte grande do orçamento."
            if t["top4_contrib_entre_maiores_altas"] == "0" else
            f"{t['top4_contrib_entre_maiores_altas']} deles também estão entre as 15 maiores altas."),
+        f"Altas x pesos: em 36 meses, os 15 itens que mais subiram (peso de {t['peso_minimo']}% ou mais) "
+        f"ocupavam {t['altas15_peso_36m']}% do orçamento e explicam {t['altas15_parte_36m']}% da inflação; os 15 "
+        f"que mais pesaram ocupavam {t['contrib15_peso_36m']}% e explicam {t['contrib15_parte_36m']}%. Nas "
+        f"{t['janelas_n']} janelas móveis de 36 meses desde jan/2020, os 4 itens que mais pesaram em cada uma "
+        f"explicaram entre {t['janelas_min']}% e {t['janelas_max']}% da alta (mediana de {t['janelas_mediana']}%); "
+        f"{t['contrib_36m_1']} esteve entre os 4 em {t['janelas_com_item1']} delas.",
         f"Grupos em 36 meses (Brasil): alimentação no domicílio +{t['alim_dom_br_36m']}%, saúde e cuidados "
         f"pessoais +{t['saude_br_36m']}%, habitação +{t['habitacao_br_36m']}% e transportes "
         f"+{t['transportes_br_36m']}%, contra {t['ipca_br_36m']}% do índice geral. Educação subiu "
         f"{t['educacao_br_36m']}% e comunicação só {t['comunicacao_br_36m']}%. Desde jan/2020, a "
         f"alimentação no domicílio subiu {t['alim_dom_br_total']}%, bem acima dos {t['ipca_br_total']}% do índice.",
         f"São Paulo: em 36 meses a alimentação no domicílio subiu {t['alim_dom_sp_36m']}% na RM de São "
-        f"Paulo, contra {t['alim_dom_br_36m']}% no Brasil. Entre os itens com peso de {t['peso_minimo']}% "
+        f"Paulo, contra {t['alim_dom_br_36m']}% no Brasil. Comparando os mesmos {t['sp_teste_n']} itens do dia a dia "
+        f"nas duas cestas, a alta em SP ficou em média {t['sp_teste_media']} ponto acima (intervalo de 95% por "
+        f"bootstrap de {t['sp_teste_ic_min']} a {t['sp_teste_ic_max']}; p = {t['sp_teste_p']} por troca de sinal), "
+        f"e SP subiu mais em {t['sp_teste_maior']} deles. Entre os itens com peso de {t['peso_minimo']}% "
         f"ou mais nas duas cestas, {t['sp_mais']} foi o que mais se descolou para cima "
         f"({t['sp_mais_sp']}% em SP contra {t['sp_mais_br']}% no Brasil), e {t['sp_menos']} para baixo "
         f"({t['sp_menos_sp']}% contra {t['sp_menos_br']}%).",
@@ -597,8 +682,16 @@ def calcular_numeros(r, rho_recente, pares):
 
 # ---------- 5. painel ----------
 
-def gerar_painel(t, conclusoes, r):
+def gerar_painel(t, conclusoes, r, pares):
     completo = r["08_subitens_completo"]
+    conc = r["12_concentracao_janelas_moveis"]
+    # pares de anos (consulta 10 + persistencia) e o par mais recente de 12 meses, em destaque
+    pares = [{"rotulo": p["par"].replace("->", " para "), "rho": p["spearman"], "ic_min": p["ic95_min"],
+              "ic_max": p["ic95_max"]} for p in pares.to_dict("records")]
+    pares.append({"rotulo": "últimos 2 períodos de 12 meses", "destaque": True,
+                  "rho": float(t["rho_recente"].replace(",", ".")),
+                  "ic_min": float(t["rho_recente_ic_min"].replace(",", ".")),
+                  "ic_max": float(t["rho_recente_ic_max"].replace(",", "."))})
     dados = {
         "ultimo_mes": t["ultimo_mes"],
         "geral": r["01_visao_geral"].to_dict("records"),
@@ -608,6 +701,9 @@ def gerar_painel(t, conclusoes, r):
         "subitens": completo.to_dict("records"),
         "brasil_vs_sp_36m": r["07_brasil_vs_sao_paulo"].to_dict("records"),
         "persistencia_recente": r["09_persistencia"].to_dict("records"),
+        "janelas": [{"fim": f, "parte": v} for f, v in
+                    zip(conc["fim"], conc["top4_parte_do_ipca_pct"])],
+        "pares": pares,
         "conclusoes": conclusoes,
     }
     (RESULTADOS / "painel_dados.json").write_text(
@@ -618,10 +714,13 @@ def gerar_painel(t, conclusoes, r):
                   .replace("__IPCA_36M__", t["ipca_br_36m"])
                   .replace("__ACHADOS__", achados)
                   .replace("__DADOS__", json.dumps(
-                      {"subitens": dados["subitens"], "geral": dados["geral"]},
+                      {"subitens": dados["subitens"], "geral": dados["geral"],
+                       "janelas": dados["janelas"], "pares": dados["pares"]},
                       ensure_ascii=False).replace("</", "<\\/")))
     # __T_chave__ no modelo recebe o número de mesmo nome de numeros.json
     texto = re.sub(r"__T_(\w+?)__", lambda m: html.escape(t[m.group(1)]), texto)
+    # __C_chave__ = o mesmo número com ponto decimal, para largura de barra no CSS
+    texto = re.sub(r"__C_(\w+?)__", lambda m: t[m.group(1)].replace(".", "").replace(",", "."), texto)
     (PASTA / "painel.html").write_text(texto, encoding="utf-8")
 
 
@@ -665,6 +764,7 @@ def main():
     r = rodar_consultas(con)
     con.close()
     rho_recente, pares = persistencia(r)
+    comparar_sp_brasil(r)
 
     grafico_altas(r["02_maiores_altas"], 36, "altas_36m.png")
     grafico_altas(r["02_maiores_altas"], 12, "altas_12m.png", n=10)
@@ -674,6 +774,7 @@ def main():
     grafico_indice(r["06_indice_mensal"])
     grafico_persistencia(r["09_persistencia"], rho_recente)
     grafico_sp(r["07_brasil_vs_sao_paulo"])
+    grafico_concentracao(r["12_concentracao_janelas_moveis"])
 
     t, conclusoes = calcular_numeros(r, rho_recente, pares)
     (RESULTADOS / "numeros.json").write_text(
@@ -681,7 +782,7 @@ def main():
         encoding="utf-8")
     (RESULTADOS / "conclusoes.md").write_text(
         "\n".join(f"{i}. {c}" for i, c in enumerate(conclusoes, start=1)) + "\n", encoding="utf-8")
-    gerar_painel(t, conclusoes, r)
+    gerar_painel(t, conclusoes, r, pares)
     imagem_linkedin(r["04_maiores_contribuicoes"], t)
 
     print("\nConclusões")

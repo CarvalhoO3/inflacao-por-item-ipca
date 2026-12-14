@@ -1,0 +1,48 @@
+﻿inicio,fim,ipca_36m_pct,top4_pp,top4_parte_do_ipca_pct,top4_itens
+2020-01,2022-12,21.69,2.95,13.6,Automóvel novo; Aluguel residencial; Emplacamento e licença; Refeição
+2020-02,2023-01,22.08,2.96,13.4,Automóvel novo; Aluguel residencial; Emplacamento e licença; Refeição
+2020-03,2023-02,22.79,3.04,13.4,Automóvel novo; Emplacamento e licença; Aluguel residencial; Refeição
+2020-04,2023-03,23.58,3.61,15.3,Gasolina; Automóvel novo; Emplacamento e licença; Aluguel residencial
+2020-05,2023-04,24.72,4.15,16.8,Gasolina; Automóvel novo; Emplacamento e licença; Aluguel residencial
+2020-06,2023-05,25.48,4.3,16.9,Gasolina; Automóvel novo; Emplacamento e licença; Aluguel residencial
+2020-07,2023-06,25.06,4.04,16.1,Gasolina; Emplacamento e licença; Automóvel novo; Aluguel residencial
+2020-08,2023-07,24.76,4.23,17.1,Gasolina; Emplacamento e licença; Automóvel novo; Aluguel residencial
+2020-09,2023-08,24.75,4.24,17.1,Gasolina; Emplacamento e licença; Automóvel novo; Aluguel residencial
+2020-10,2023-09,24.28,4.37,18.0,Gasolina; Emplacamento e licença; Automóvel novo; Plano de saúde
+2020-11,2023-10,23.51,4.25,18.1,Gasolina; Emplacamento e licença; Automóvel novo; Plano de saúde
+2020-12,2023-11,22.77,4.08,17.9,Gasolina; Emplacamento e licença; Automóvel novo; Plano de saúde
+2021-01,2023-12,21.81,4.0,18.3,Emplacamento e licença; Gasolina; Plano de saúde; Automóvel novo
+2021-02,2024-01,22.01,3.85,17.5,Emplacamento e licença; Gasolina; Plano de saúde; Automóvel novo
+2021-03,2024-02,21.98,3.64,16.6,Emplacamento e licença; Plano de saúde; Automóvel novo; Gasolina
+2021-04,2024-03,21.05,3.52,16.7,Emplacamento e licença; Plano de saúde; Automóvel novo; Aluguel residencial
+2021-05,2024-04,21.13,3.48,16.5,Emplacamento e licença; Plano de saúde; Automóvel novo; Aluguel residencial
+2021-06,2024-05,20.69,3.46,16.7,Emplacamento e licença; Plano de saúde; Automóvel novo; Aluguel residencial
+2021-07,2024-06,20.3,3.4,16.8,Emplacamento e licença; Plano de saúde; Aluguel residencial; Automóvel novo
+2021-08,2024-07,19.61,3.42,17.4,Emplacamento e licença; Plano de saúde; Automóvel novo; Aluguel residencial
+2021-09,2024-08,18.56,3.37,18.2,Emplacamento e licença; Plano de saúde; Aluguel residencial; Automóvel novo
+2021-10,2024-09,17.71,3.3,18.6,Emplacamento e licença; Plano de saúde; Aluguel residencial; Refeição
+2021-11,2024-10,16.91,3.26,19.3,Emplacamento e licença; Plano de saúde; Aluguel residencial; Refeição
+2021-12,2024-11,16.26,3.23,19.9,Plano de saúde; Emplacamento e licença; Aluguel residencial; Refeição
+2022-01,2024-12,16.02,3.24,20.2,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-02,2025-01,15.58,3.24,20.8,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-03,2025-02,15.93,3.26,20.5,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-04,2025-03,14.72,3.25,22.1,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-05,2025-04,14.0,3.23,23.1,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-06,2025-05,13.76,3.24,23.5,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-07,2025-06,13.28,3.06,23.1,Plano de saúde; Emplacamento e licença; Refeição; Aluguel residencial
+2022-08,2025-07,14.35,3.32,23.2,Plano de saúde; Energia elétrica residencial; Emplacamento e licença; Refeição
+2022-09,2025-08,14.64,3.26,22.3,Plano de saúde; Gasolina; Emplacamento e licença; Energia elétrica residencial
+2022-10,2025-09,15.52,4.12,26.6,Gasolina; Plano de saúde; Energia elétrica residencial; Emplacamento e licença
+2022-11,2025-10,14.95,3.99,26.7,Gasolina; Plano de saúde; Energia elétrica residencial; Emplacamento e licença
+2022-12,2025-11,14.68,3.8,25.9,Gasolina; Plano de saúde; Energia elétrica residencial; Emplacamento e licença
+2023-01,2025-12,14.35,3.65,25.5,Gasolina; Plano de saúde; Energia elétrica residencial; Emplacamento e licença
+2023-02,2026-01,14.13,3.56,25.2,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-03,2026-02,13.97,3.39,24.3,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-04,2026-03,14.16,3.15,22.3,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-05,2026-04,14.23,3.27,23.0,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-06,2026-05,14.63,3.38,23.1,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-07,2026-06,14.9,3.44,23.1,Gasolina; Plano de saúde; Energia elétrica residencial; Refeição
+2023-08,2026-07,14.84,3.43,23.1,Energia elétrica residencial; Plano de saúde; Gasolina; Refeição
+2023-09,2026-08,14.21,2.77,19.5,Plano de saúde; Gasolina; Refeição; Energia elétrica residencial
+2023-10,2026-09,14.85,3.02,20.3,Plano de saúde; Energia elétrica residencial; Gasolina; Refeição
+2023-11,2026-10,14.74,2.98,20.2,Plano de saúde; Gasolina; Energia elétrica residencial; Refeição
